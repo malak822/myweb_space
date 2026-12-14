@@ -96,6 +96,25 @@ export default function DesignGallery({
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
+          {/* Left & Right ‹ › Arrows on the Carousel */}
+          <button
+            type="button"
+            className="coverflow__arrow coverflow__arrow--prev"
+            aria-label="Previous design"
+            onClick={goPrev}
+          >
+            <ChevronLeft size={24} />
+          </button>
+
+          <button
+            type="button"
+            className="coverflow__arrow coverflow__arrow--next"
+            aria-label="Next design"
+            onClick={goNext}
+          >
+            <ChevronRight size={24} />
+          </button>
+
           <div className="coverflow__stage">
             {WEBSITE_TEMPLATES.map((template, idx) => {
               const offset = getCircularOffset(idx, activeIndex, total);
@@ -220,40 +239,6 @@ export default function DesignGallery({
                 </article>
               );
             })}
-          </div>
-
-          {/* Single Unified Floating Control Pill Dock */}
-          <div className="coverflow__dock">
-            <button
-              type="button"
-              className="coverflow__dock-btn"
-              aria-label="Previous design"
-              onClick={goPrev}
-            >
-              <ChevronLeft size={18} />
-            </button>
-
-            <div className="coverflow__dock-info" dir={isRtl ? 'rtl' : 'ltr'}>
-              <img
-                src={activeTemplate.image}
-                alt=""
-                aria-hidden="true"
-                className="coverflow__dock-thumb"
-              />
-              <div className="coverflow__dock-text">
-                <strong>{activeTemplate.name}</strong>
-                <span>{activeLocalizedCat}</span>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              className="coverflow__dock-btn"
-              aria-label="Next design"
-              onClick={goNext}
-            >
-              <ChevronRight size={18} />
-            </button>
           </div>
 
           {/* Indicator Dots */}

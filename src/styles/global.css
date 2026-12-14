@@ -1251,11 +1251,21 @@ html[dir='rtl'] .service-tab {
 
 @media (max-width: 780px) {
   .coverflow__stage {
-    height: 510px;
+    height: 490px;
   }
 
   .coverflow__arrow {
-    display: none;
+    width: 40px;
+    height: 40px;
+    top: 32%;
+  }
+
+  .coverflow__arrow--prev {
+    left: 0.25rem;
+  }
+
+  .coverflow__arrow--next {
+    right: 0.25rem;
   }
 
   .coverflow-card--left-1,
