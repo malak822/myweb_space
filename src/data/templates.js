@@ -7,6 +7,7 @@ export const TEMPLATE_CATEGORIES = [
   { id: 'beauty', label: 'Beauty & Nails' },
   { id: 'gifts', label: 'Chocolate Favors & Gifts' },
   { id: 'restaurant', label: 'Pizza & Tacos' },
+  { id: 'travel', label: 'Travel & Tourism' },
 ];
 
 export const WEBSITE_TEMPLATES = [
@@ -216,6 +217,35 @@ export const WEBSITE_TEMPLATES = [
         { name: 'Tacos Poulet Grillé', meta: 'Marinated chicken, fries & creamy cheese sauce', price: '550 DA' },
       ],
       highlightLabel: 'Hot in 20 min • Digital QR menu + direct delivery ordering',
+    },
+  },
+  {
+    id: 'horizon-voyages',
+    name: 'Horizon Voyages',
+    category: 'travel',
+    categoryLabel: 'Travel & Tourism',
+    styleTag: 'Travel & Tourism Agency',
+    image: '/images/template-travel-agency.jpg',
+    description:
+      'Inspiring website for travel & tourism agencies showcasing organized trips (Istanbul, Dubai, Sahara), hotels, Omra & visa services with clear prices and instant booking.',
+    palette: ['#0E3B4E', '#FAF8F4', '#D49A3A'],
+    features: ['Organized Trip Packages', 'Hotels & Flight Deals', 'Omra & Visa Services', 'Direct Booking Inquiry'],
+    demo: {
+      brand: 'Horizon Voyages',
+      tagline: 'Explore the World With Peace of Mind',
+      subcopy: 'Organized trips to Istanbul, Dubai, Tunisia & Algerian Sahara, plus hotels, Omra packages and visa assistance.',
+      cta: 'Book a Trip',
+      secondaryCta: 'Omra & Visa',
+      accentBg: '#FAF8F4',
+      accentText: '#0E3B4E',
+      accentButton: '#0E3B4E',
+      accentSoft: '#EFE7D6',
+      items: [
+        { name: 'Istanbul & Bosphore (7 Jours)', meta: 'Vol A/R + Hôtel 4★ + Excursions incluses', price: '118 000 DA' },
+        { name: 'Dubaï Prestige (6 Nuits)', meta: 'Visa inclus + Hôtel centre-ville + Safari', price: '169 000 DA' },
+        { name: 'Sahara Algérien • Taghit', meta: 'Pension complète • Bivouac & guide local', price: '38 000 DA' },
+      ],
+      highlightLabel: 'Voyages organisés, Hôtels, Omra & Visa • Devis rapide par Telegram',
     },
   },
 ];

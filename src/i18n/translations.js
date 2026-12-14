@@ -153,6 +153,7 @@ export const TRANSLATIONS = {
         beauty: 'Nails & Beauty',
         gifts: 'Chocolates & Gifts',
         restaurant: 'Pizza & Tacos',
+        travel: 'Travel & Tourism',
       },
       customCta: 'Have another business (flowers, gold, superette, travel, gym, wedding hall, play park)? I build custom designs for any niche →',
       templates: {
@@ -592,6 +593,7 @@ export const TRANSLATIONS = {
         beauty: 'Onglerie & Beauté',
         gifts: 'Chocolats & Cadeaux',
         restaurant: 'Pizza & Tacos',
+        travel: 'Tourisme & Voyages',
       },
       customCta: 'Un autre domaine (fleurs, bijouterie or, supérette, voyage, salle de sport, salle des fêtes, parc de jeux) ? Je crée votre site sur mesure →',
       templates: {
@@ -1031,6 +1033,7 @@ export const TRANSLATIONS = {
         beauty: 'أظافر وتجميل',
         gifts: 'توزيعات شوكولاتة وهدايا',
         restaurant: 'بيتزا وطاكوس',
+        travel: 'سياحة وأسفار',
       },
       customCta: 'لديك مجال آخر (زهور، ذهب، سوبيرات، سياحة، صالة رياضة، قاعة أعراس، حديقة ألعاب)؟ أطلب تصميماً خاصاً لمشروعك ←',
       templates: {
