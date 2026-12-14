@@ -75,7 +75,7 @@ export const WEBSITE_TEMPLATES = [
     category: 'tech',
     categoryLabel: 'Computers & Tech',
     styleTag: 'Smartphones, PC & Kitman Audio',
-    image: '/images/template-phone-store.svg',
+    image: '/images/template-phone-store.jpg',
     description:
       'Clean, bright e-commerce store for smartphones, laptops, and wireless earbuds/headphones (kitman) showing clear brand specs, prices, and 58-wilaya delivery.',
     palette: ['#FFFFFF', '#0E110F', '#82AD8C'],
