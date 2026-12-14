@@ -197,9 +197,9 @@ export const TRANSLATIONS = {
             'Inviting restaurant and specialty café website with categorized interactive menus, dish highlights, opening hours, and direct table reservations.',
         },
         'le-four-tacos': {
-          styleTag: 'Pizzeria & Tacos (No Paper Menu)',
+          styleTag: 'Digital QR Menu (No Paper Menu)',
           description:
-            'Visual fast-food ordering site showing Pizza Viande Hachée (750 DA), Pizza Thon (650 DA), and Tacos Poulet (550 DA) with photos and instant order.',
+            'Skip printed paper menus—customers just scan a QR code at the table to view all your dishes with real photos, ingredients, and clear prices (Pizza Viande Hachée 750 DA, Pizza Thon 650 DA, Tacos Poulet 550 DA).',
         },
         'cabinet-sante': {
           styleTag: 'Doctor & Medical Clinic',
@@ -636,9 +636,9 @@ export const TRANSLATIONS = {
             'Site accueillant pour restaurants et cafés de spécialité avec menu interactif, plats signatures, horaires et réservation de table.',
         },
         'le-four-tacos': {
-          styleTag: 'Pizzeria & Tacos (Sans Menu Papier)',
+          styleTag: 'Menu QR Digital (Sans Menu Papier)',
           description:
-            'Commande visuelle en 1 clic : Pizza Viande Hachée (750 DA), Pizza Thon (650 DA) et Tacos Poulet (550 DA) directement en photos avec prix.',
+            'Plus besoin de menu papier ! Il suffit de scanner un QR Code à table pour afficher tous vos plats en vraies photos, ingrédients et prix (Pizza Viande Hachée 750 DA, Pizza Thon 650 DA, Tacos Poulet 550 DA).',
         },
         'cabinet-sante': {
           styleTag: 'Médecin & Cabinet Médical',
@@ -1075,9 +1075,9 @@ export const TRANSLATIONS = {
             'موقع جذاب للمطاعم والمقاهي المختصة مع قائمة طعام تفاعلية، أشهر الأطباق، أوقات العمل وحجز الطاولات.',
         },
         'le-four-tacos': {
-          styleTag: 'بيتزا وطاكوس (بدون ورقة Menu)',
+          styleTag: 'قائمة QR ذكية (بدون ورقة Menu)',
           description:
-            'موقع طلب مرئي بالصور والأسعار: بيتزا باللحم المفروم (750 دج)، بيتزا تونة (650 دج) وطاكوس بالدجاج (550 دج) بضغطة زر.',
+            'بدون استعمال ورقة Menu في المطعم! أسهل وأرقى: يمسح الزبون كود QR على الطاولة فتظهر له فوراً كل الأطباق بالصور الحقيقية، المكونات والأسعار (بيتزا لحم مفروم 750 دج، بيتزا تونة 650 دج، طاكوس دجاج 550 دج).',
         },
         'cabinet-sante': {
           styleTag: 'طبيب وعيادة طبية',

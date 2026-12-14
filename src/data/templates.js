@@ -189,10 +189,10 @@ export const WEBSITE_TEMPLATES = [
     name: 'Le Four & Tacos',
     category: 'restaurant',
     categoryLabel: 'Pizza & Tacos',
-    styleTag: 'Pizzeria & Tacos Visual Order',
-    image: '/images/template-pizza-tacos.svg',
+    styleTag: 'QR Digital Menu — Pizza & Tacos',
+    image: '/images/template-pizza-tacos.jpg',
     description:
-      'Visual digital fast-food & pizzeria website—no paper menu needed! Customers browse appetizing photos of Pizza Viande Hachée, Pizza Thon, and Tacos Poulet with clear prices and 1-click ordering.',
+      'No need for paper menus! Customers simply scan a QR code at the table to immediately see real photos, ingredients, and prices of all your dishes (Pizza Viande Hachée 750 DA, Pizza Thon 650 DA, Tacos Poulet 550 DA).',
     palette: ['#FFFDF9', '#1D1610', '#C83E2B'],
     features: ['Visual Photo Menu (No Paper)', 'Clear Dish Prices & Sauces', '1-Click Order Basket', 'Dine-in QR & Delivery'],
     demo: {
