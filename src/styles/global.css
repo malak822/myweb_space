@@ -272,7 +272,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .brand-mark {
@@ -328,7 +328,7 @@ button {
 .navbar__links {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.2rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -337,11 +337,12 @@ button {
 .navbar__link {
   display: inline-flex;
   align-items: center;
-  padding: 0.5rem 0.9rem;
+  padding: 0.45rem 0.72rem;
   border-radius: var(--radius-pill);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--ink-secondary);
+  white-space: nowrap;
   transition: color 0.18s ease, background-color 0.18s ease;
 }
 
@@ -353,20 +354,22 @@ button {
 .navbar__actions {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.55rem;
+  flex-shrink: 0;
 }
 
 .selected-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.48rem 0.95rem;
+  gap: 0.4rem;
+  padding: 0.42rem 0.82rem;
   border-radius: var(--radius-pill);
   background: var(--green-mist);
   border: 1px solid var(--green-border);
   color: var(--green-deep);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .navbar__toggle {
@@ -405,6 +408,12 @@ button {
   font-weight: 600;
   background: var(--bg-subtle);
   color: var(--ink-primary);
+}
+
+@media (max-width: 1120px) {
+  .selected-pill {
+    display: none;
+  }
 }
 
 @media (max-width: 960px) {
@@ -747,105 +756,156 @@ button {
 }
 
 /* =========================================================
-   SERVICES SECTION — LARGE, CLEAN & FRAMELESS (3 + 2)
+   SERVICES SECTION — INTERACTIVE LARGE VISUAL SHOWCASE
    ========================================================= */
-.services-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
+.services-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.38fr);
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: start;
 }
 
-.service-card {
-  flex: 0 1 calc(33.333% - 1.35rem);
-  min-width: 280px;
+.services-list {
   display: flex;
   flex-direction: column;
-  background: transparent;
-  border: none;
-  border-radius: var(--radius-md);
-  overflow: visible;
-  box-shadow: none;
 }
 
-.service-card__media {
-  position: relative;
-  aspect-ratio: 16 / 10;
+.service-tab {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.05rem 1rem;
+  border: none;
+  border-bottom: 1px solid var(--border-light);
+  border-inline-start: 3px solid transparent;
+  background: transparent;
+  text-align: start;
+  border-radius: 0 12px 12px 0;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+html[dir='rtl'] .service-tab {
+  border-radius: 12px 0 0 12px;
+}
+
+.service-tab:hover {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.service-tab--active {
+  background: #ffffff;
+  border-inline-start-color: var(--green-vibrant);
+  box-shadow: var(--shadow-xs);
+}
+
+.service-tab__num {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  padding-top: 2px;
+}
+
+.service-tab--active .service-tab__num {
+  color: var(--green-vibrant);
+}
+
+.service-tab__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.service-tab__text strong {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.service-tab__text span {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.service-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.service-stage__media {
+  width: 100%;
+  aspect-ratio: 16 / 9.5;
+  border-radius: var(--radius-lg);
   overflow: hidden;
   background: #ffffff;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  margin-bottom: 0.95rem;
+  box-shadow: var(--shadow-md);
 }
 
-.service-card__media img {
+.service-stage__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .service-card__media {
-    transition: transform 0.22s ease, box-shadow 0.22s ease;
-  }
-
-  .service-card:hover .service-card__media {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
-  }
+.service-stage__content {
+  padding-inline: 0.25rem;
 }
 
-.service-card__body {
+.service-stage__head {
   display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: 0 0.15rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
 }
 
-.service-card__title {
+.service-stage__title {
   margin: 0 0 0.35rem;
   font-family: var(--font-display);
-  font-size: 1.12rem;
+  font-size: 1.38rem;
   font-weight: 700;
-  letter-spacing: -0.01em;
 }
 
-.service-card__desc {
-  margin: 0 0 0.75rem;
-  font-size: 0.9rem;
+.service-stage__desc {
+  margin: 0;
+  font-size: 0.94rem;
   color: var(--ink-secondary);
-  line-height: 1.55;
+  line-height: 1.6;
 }
 
-.service-card__link {
-  margin-top: auto;
+.service-stage__deliverables {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.35rem;
+}
+
+.service-stage__deliverables li {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  background: transparent;
-  border: none;
-  padding: 0;
-  font-family: var(--font-display);
+  gap: 0.45rem;
   font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--green-deep);
-  width: fit-content;
-}
-
-.service-card__link:hover {
+  font-weight: 600;
   color: var(--ink-primary);
 }
 
-@media (max-width: 980px) {
-  .service-card {
-    flex: 0 1 calc(50% - 1rem);
-  }
+.service-stage__deliverables svg {
+  color: var(--green-vibrant);
+  flex-shrink: 0;
 }
 
-@media (max-width: 620px) {
-  .service-card {
-    flex: 1 1 100%;
-    min-width: 0;
+@media (max-width: 900px) {
+  .services-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .service-stage__head {
+    flex-direction: column;
   }
 }
 
@@ -899,19 +959,14 @@ button {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2.15rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
 }
 
-@media (max-width: 1080px) {
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 680px) {
+@media (max-width: 780px) {
   .gallery-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
 }
 
