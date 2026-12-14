@@ -177,9 +177,9 @@ export const TRANSLATIONS = {
             'Warm, tactile shop design for handmade ceramics, hand-poured soy candles, macramé, and small-batch craft makers.',
         },
         'nacre-studio': {
-          styleTag: 'Nail & Beauty Salon',
+          styleTag: 'Press-On Nails & Custom Kits',
           description:
-            'Serene, chic website for nail artists, lash technicians, and beauty studios with transparent treatment pricing, lookbook gallery, and easy appointment booking.',
+            'Custom Press-On Nails shop: choose shape & length (Almond, Stiletto, Coffin, Square — S/M/L) and pick your glue option (Solid Tip Gel or reusable Gel Pads stickers) with full box kit.',
         },
         'maison-ligne': {
           styleTag: 'Minimal Fashion Store',
@@ -616,9 +616,9 @@ export const TRANSLATIONS = {
             'Vitrine chaleureuse pour céramiques artisanales, bougies parfumées, macramé et créations faites à la main en petite série.',
         },
         'nacre-studio': {
-          styleTag: 'Salon Beauté & Ongles',
+          styleTag: 'Press-On Nails • Formes & Colle',
           description:
-            'Site chic et apaisant pour salons d’onglerie et instituts de beauté avec carte des soins, galerie et prise de rendez-vous simple.',
+            'Boutique Press-On Nails sur mesure : choix de la forme et longueur (Almond, Stiletto, Coffin, Square — S / M / L) et option fixation au choix (Colle Solid Gel en boîte ou Stickers Gel Pads réutilisables).',
         },
         'maison-ligne': {
           styleTag: 'Boutique Mode & Vêtements',
@@ -1055,9 +1055,9 @@ export const TRANSLATIONS = {
             'متجر دافئ للشموع المعطّرة، الفخار اليدوي، المكرمية والمنتجات الحرفية المصنوعة بحب.',
         },
         'nacre-studio': {
-          styleTag: 'صالون تجميل وأظافر',
+          styleTag: 'أظافر تركيب (Press-On) بالمقاس والغراء',
           description:
-            'موقع هادئ وراقٍ لصالونات الأظافر والرموش والتجميل مع قائمة الأسعار، معرض الأعمال وحجز المواعيد بسهولة.',
+            'متجر أظافر تركيب مخصّصة: تختار الزبونة الشكل والطول (Almond، Stiletto، Coffin، Square — S / M / L) وتختار التثبيت بين علبة غراء Solid Gel أو لصقات Gel Pads سهلة الاستعمال مع العلبة والمبرد.',
         },
         'maison-ligne': {
           styleTag: 'متجر ملابس وأزياء',

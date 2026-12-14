@@ -21,6 +21,9 @@ export default function TemplateDemoModal({
   const [viewport, setViewport] = useState('desktop');
   const [customAccent, setCustomAccent] = useState(null);
   const [demoNotice, setDemoNotice] = useState('');
+  const [nailShape, setNailShape] = useState('Almond');
+  const [nailLength, setNailLength] = useState('M');
+  const [nailGlue, setNailGlue] = useState('Gel Pads (Stickers réutilisables)');
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -253,6 +256,94 @@ export default function TemplateDemoModal({
                     </button>
                   </div>
                 </div>
+
+                {template.demo.nailConfigurator && (
+                  <div
+                    style={{
+                      marginTop: '1.25rem',
+                      padding: '1rem 1.15rem',
+                      borderRadius: '16px',
+                      background: '#ffffff',
+                      border: `1.5px solid ${template.demo.accentSoft}`,
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '0.85rem',
+                    }}
+                  >
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
+                      <strong style={{ fontSize: '0.82rem', marginInlineEnd: '0.35rem' }}>
+                        Forme / الشكل:
+                      </strong>
+                      {template.demo.nailConfigurator.shapes.map((shape) => (
+                        <button
+                          key={shape}
+                          type="button"
+                          className="btn btn--sm"
+                          style={{
+                            minHeight: '34px',
+                            padding: '0.3rem 0.85rem',
+                            backgroundColor: nailShape === shape ? activeButtonColor : template.demo.accentSoft,
+                            color: nailShape === shape ? '#ffffff' : template.demo.accentText,
+                          }}
+                          onClick={() => {
+                            setNailShape(shape);
+                            setDemoNotice(`Sélection : ${shape} (${nailLength}) • ${nailGlue}`);
+                          }}
+                        >
+                          {shape}
+                        </button>
+                      ))}
+                      <strong style={{ fontSize: '0.82rem', marginInlineStart: '0.6rem' }}>
+                        Taille:
+                      </strong>
+                      {template.demo.nailConfigurator.lengths.map((len) => (
+                        <button
+                          key={len}
+                          type="button"
+                          className="btn btn--sm"
+                          style={{
+                            minHeight: '34px',
+                            padding: '0.3rem 0.7rem',
+                            backgroundColor: nailLength === len ? template.demo.accentText : '#f5f2fa',
+                            color: nailLength === len ? '#ffffff' : template.demo.accentText,
+                          }}
+                          onClick={() => {
+                            setNailLength(len);
+                            setDemoNotice(`Sélection : ${nailShape} (${len}) • ${nailGlue}`);
+                          }}
+                        >
+                          {len}
+                        </button>
+                      ))}
+                    </div>
+
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
+                      <strong style={{ fontSize: '0.82rem', marginInlineEnd: '0.35rem' }}>
+                        Fixation / الغراء:
+                      </strong>
+                      {template.demo.nailConfigurator.glues.map((glue) => (
+                        <button
+                          key={glue}
+                          type="button"
+                          className="btn btn--sm"
+                          style={{
+                            minHeight: '34px',
+                            padding: '0.3rem 0.85rem',
+                            backgroundColor: nailGlue === glue ? activeButtonColor : '#f8f5fc',
+                            color: nailGlue === glue ? '#ffffff' : template.demo.accentText,
+                            border: `1px solid ${activeButtonColor}`,
+                          }}
+                          onClick={() => {
+                            setNailGlue(glue);
+                            setDemoNotice(`Sélection : ${nailShape} (${nailLength}) • ${glue}`);
+                          }}
+                        >
+                          {glue}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 {demoNotice && (
                   <div
