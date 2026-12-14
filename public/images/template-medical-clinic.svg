@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="clinicBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F6FC"/>
+    </linearGradient>
+    <linearGradient id="navyHero" x1="510" y1="90" x2="915" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C2340"/>
+      <stop offset="55%" stop-color="#153B6B"/>
+      <stop offset="100%" stop-color="#1D4E89"/>
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="cardDrop" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0C2340" flood-opacity="0.1"/>
+    </filter>
+    <filter id="floatDrop" x="-15%" y="-15%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0C2340" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#clinicBg)"/>
+
+  <!-- Subtle architectural background glow -->
+  <circle cx="880" cy="120" r="170" fill="#2563EB" opacity="0.06"/>
+  <circle cx="90" cy="520" r="140" fill="#1D4E89" opacity="0.05"/>
+
+  <!-- Crisp White Top Navigation Bar -->
+  <rect width="960" height="66" fill="#FFFFFF"/>
+  <line x1="0" y1="66" x2="960" y2="66" stroke="#E2EBF5" stroke-width="1.5"/>
+
+  <!-- Brand Emblem -->
+  <rect x="44" y="18" width="30" height="30" rx="9" fill="#0C2340"/>
+  <rect x="56" y="25" width="6" height="16" rx="2" fill="#FFFFFF"/>
+  <rect x="51" y="30" width="16" height="6" rx="2" fill="#60A5FA"/>
+  <text x="84" y="39" font-family="system-ui, sans-serif" font-weight="800" font-size="18" fill="#0C2340">Cabinet <tspan fill="#2563EB">Santé+</tspan></text>
+
+  <text x="366" y="38" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C2340">Accueil</text>
+  <text x="444" y="38" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#526984">Spécialités</text>
+  <text x="538" y="38" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#526984">Médecins</text>
+  <text x="626" y="38" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#526984">Horaires</text>
+
+  <rect x="752" y="16" width="164" height="34" rx="17" fill="#0C2340"/>
+  <text x="834" y="37" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12.5" fill="#FFFFFF">Prendre Rendez-vous</text>
+
+  <!-- Hero Left Column -->
+  <rect x="44" y="100" width="232" height="28" rx="14" fill="#EBF3FC" stroke="#C5DCF7"/>
+  <circle cx="62" cy="114" r="4.5" fill="#2563EB"/>
+  <text x="75" y="118" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#153B6B">CABINET MÉDICAL &amp; CLINIQUE</text>
+
+  <text x="44" y="176" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#0C2340">Des Soins Modernes,</text>
+  <text x="44" y="220" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#1D4E89">Une Écoute Humaine.</text>
+  <text x="44" y="256" font-family="system-ui, sans-serif" font-size="14.5" fill="#4D6580">Consultations médicales, bilans complets et soins</text>
+  <text x="44" y="278" font-family="system-ui, sans-serif" font-size="14.5" fill="#4D6580">spécialisés avec prise de rendez-vous en ligne rapide.</text>
+
+  <!-- Hero CTAs -->
+  <rect x="44" y="302" width="190" height="44" rx="22" fill="url(#blueAccent)"/>
+  <text x="139" y="329" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13.5" fill="#FFFFFF">Réserver un Créneau</text>
+  <rect x="246" y="302" width="166" height="44" rx="22" fill="#FFFFFF" stroke="#C6D7EC" stroke-width="1.5"/>
+  <text x="329" y="329" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#0C2340">Appeler le Cabinet</text>
+
+  <!-- Subtle Trust Metrics -->
+  <line x1="44" y1="366" x2="450" y2="366" stroke="#DFE9F5" stroke-width="1.5"/>
+  <text x="44" y="392" font-family="system-ui, sans-serif" font-weight="800" font-size="14.5" fill="#0C2340">15+ ans</text>
+  <text x="108" y="392" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A728D">d’expérience</text>
+  <text x="208" y="392" font-family="system-ui, sans-serif" font-weight="800" font-size="14.5" fill="#2563EB">Sam–Jeu</text>
+  <text x="278" y="392" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A728D">08:30 – 18:00</text>
+  <text x="376" y="392" font-family="system-ui, sans-serif" font-weight="800" font-size="14.5" fill="#0C2340">RDV 24/7</text>
+
+  <!-- Hero Right: Deep Navy Luxury Doctor & Booking Panel -->
+  <g filter="url(#floatDrop)">
+    <rect x="506" y="96" width="410" height="296" rx="24" fill="url(#navyHero)"/>
+    <!-- Subtle ECG line art in navy panel -->
+    <path d="M510 176 H598 L612 152 L626 196 L640 166 L652 176 H912" stroke="rgba(96,165,250,0.18)" stroke-width="2" fill="none"/>
+
+    <!-- Doctor Avatar + Info -->
+    <circle cx="562" cy="152" r="28" fill="rgba(255,255,255,0.12)" stroke="rgba(147,197,253,0.45)" stroke-width="1.5"/>
+    <!-- Clean stylized doctor silhouette -->
+    <circle cx="562" cy="144" r="9.5" fill="#DBEAFE"/>
+    <path d="M544 171 C544 160 552 156 562 156 C572 156 580 160 580 171" fill="#DBEAFE"/>
+    <path d="M557 160 L562 167 L567 160" stroke="#1D4E89" stroke-width="2" fill="none"/>
+
+    <text x="604" y="144" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">Dr. Amine Mansouri</text>
+    <text x="604" y="166" font-family="system-ui, sans-serif" font-size="12.5" fill="#BFDBFE">Médecine Générale • Échographie &amp; Suivi</text>
+    <rect x="604" y="176" width="136" height="22" rx="11" fill="rgba(96,165,250,0.18)"/>
+    <text x="672" y="191" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#93C5FD">● DISPONIBLE AUJOURD’HUI</text>
+
+    <!-- Floating Crisp White Booking Card Inside -->
+    <rect x="530" y="216" width="362" height="154" rx="18" fill="#FFFFFF"/>
+    <text x="550" y="242" font-family="system-ui, sans-serif" font-weight="800" font-size="13" fill="#0C2340">Choisir un créneau disponible</text>
+    <text x="872" y="242" text-anchor="end" font-family="monospace" font-size="11" font-weight="700" fill="#2563EB">Déc. 2026</text>
+
+    <!-- Day Pills -->
+    <rect x="550" y="254" width="100" height="30" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="600" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#1E40AF">Lun 14</text>
+    <rect x="660" y="254" width="100" height="30" rx="10" fill="#0C2340"/>
+    <text x="710" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#FFFFFF">Mar 15</text>
+    <rect x="770" y="254" width="102" height="30" rx="10" fill="#F8FAFC" stroke="#DCE6F2"/>
+    <text x="821" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="11.5" fill="#4D6580">Mer 16</text>
+
+    <!-- Time Slots -->
+    <rect x="550" y="294" width="76" height="30" rx="9" fill="#F1F6FC" stroke="#CFE0F5"/>
+    <text x="588" y="313" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11.5" fill="#0C2340">09:30</text>
+    <rect x="634" y="294" width="76" height="30" rx="9" fill="#2563EB"/>
+    <text x="672" y="313" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11.5" fill="#FFFFFF">11:00</text>
+    <rect x="718" y="294" width="76" height="30" rx="9" fill="#F1F6FC" stroke="#CFE0F5"/>
+    <text x="756" y="313" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11.5" fill="#0C2340">14:30</text>
+    <rect x="802" y="294" width="70" height="30" rx="9" fill="#F1F6FC" stroke="#CFE0F5"/>
+    <text x="837" y="313" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11.5" fill="#0C2340">16:00</text>
+
+    <text x="550" y="350" font-family="system-ui, sans-serif" font-size="11.5" fill="#526984">✓ Confirmation immédiate par téléphone ou Telegram</text>
+  </g>
+
+  <!-- Bottom 3 Practical Real-Clinic Cards: Hours, Visit Prep, and Mini GPS Map -->
+  <g filter="url(#cardDrop)">
+    <rect x="44" y="424" width="276" height="140" rx="20" fill="#FFFFFF" stroke="#DFE9F5" stroke-width="1.5"/>
+    <rect x="66" y="442" width="112" height="24" rx="12" fill="#E8F5EC"/>
+    <circle cx="80" cy="454" r="3.5" fill="#16A34A"/>
+    <text x="90" y="458" font-family="system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#15803D">OUVERT AUJ.</text>
+    <text x="66" y="492" font-family="system-ui, sans-serif" font-weight="800" font-size="15.5" fill="#0C2340">Horaires &amp; Accueil</text>
+    <text x="66" y="514" font-family="system-ui, sans-serif" font-size="12.5" fill="#526984">Sam–Jeu : 08:30 – 17:30 • Ven : Fermé</text>
+    <text x="66" y="538" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2563EB">Sur rendez-vous &amp; urgences acceptées</text>
+  </g>
+
+  <g filter="url(#cardDrop)">
+    <rect x="342" y="424" width="276" height="140" rx="20" fill="#FFFFFF" stroke="#DFE9F5" stroke-width="1.5"/>
+    <rect x="364" y="442" width="128" height="24" rx="12" fill="#EBF3FC"/>
+    <text x="428" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#1D4E89">INFOS PATIENTS</text>
+    <text x="364" y="492" font-family="system-ui, sans-serif" font-weight="800" font-size="15.5" fill="#0C2340">Préparer votre Visite</text>
+    <text x="364" y="514" font-family="system-ui, sans-serif" font-size="12.5" fill="#526984">✓ Carte Chifa &amp; anciennes analyses</text>
+    <text x="364" y="536" font-family="system-ui, sans-serif" font-size="12.5" fill="#526984">✓ Échographie &amp; ECG sur place</text>
+  </g>
+
+  <g filter="url(#cardDrop)">
+    <rect x="640" y="424" width="276" height="140" rx="20" fill="#0C2340"/>
+    <!-- Subtle Stylized Mini Map Block on Right -->
+    <rect x="816" y="442" width="82" height="104" rx="12" fill="#173A66" stroke="rgba(147,197,253,0.3)"/>
+    <path d="M816 474 H898 M848 442 V546 M816 512 L898 494" stroke="rgba(147,197,253,0.28)" stroke-width="2"/>
+    <circle cx="857" cy="488" r="10" fill="rgba(59,130,246,0.35)"/>
+    <circle cx="857" cy="488" r="5" fill="#60A5FA"/>
+
+    <text x="662" y="458" font-family="monospace" font-weight="700" font-size="10.5" fill="#93C5FD">ADRESSE &amp; GPS</text>
+    <text x="662" y="488" font-family="system-ui, sans-serif" font-weight="800" font-size="15.5" fill="#FFFFFF">Localisation</text>
+    <text x="662" y="510" font-family="system-ui, sans-serif" font-size="12" fill="#BFDBFE">Rue Didouche, 1er ét.</text>
+    <text x="662" y="528" font-family="system-ui, sans-serif" font-size="12" fill="#BFDBFE">Parking à proximité</text>
+    <text x="662" y="548" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#93C5FD">Ouvrir Google Maps →</text>
+  </g>
+</svg>

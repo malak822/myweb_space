@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="parkBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FAF8"/>
+      <stop offset="100%" stop-color="#EAF4EE"/>
+    </linearGradient>
+    <linearGradient id="parkHero" x1="520" y1="98" x2="912" y2="374" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142A22"/>
+      <stop offset="100%" stop-color="#1E4B39"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#parkBg)"/>
+
+  <!-- Navbar -->
+  <rect width="960" height="68" fill="#FFFFFF"/>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#DFECE4" stroke-width="1.5"/>
+  <rect x="48" y="19" width="30" height="30" rx="10" fill="#1E5E42"/>
+  <path d="M56 38 Q63 24 70 38" stroke="#F8C957" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <text x="88" y="40" font-family="system-ui, sans-serif" font-weight="900" font-size="18.5" fill="#11241C">TRIJUMP<tspan fill="#2D8659">.PARK</tspan></text>
+
+  <text x="382" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4E6359">Trampoline</text>
+  <text x="482" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4E6359">Espace Enfants</text>
+  <text x="602" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4E6359">Anniversaires</text>
+  <rect x="758" y="17" width="154" height="34" rx="17" fill="#11241C"/>
+  <text x="835" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12.5" fill="#FFFFFF">Réserver Billets</text>
+
+  <!-- Hero Left -->
+  <rect x="48" y="106" width="246" height="28" rx="14" fill="#FFF4D4" stroke="#F1D384"/>
+  <text x="171" y="124" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#8A5F0B">PARC DE JEUX &amp; TRAMPOLINE</text>
+
+  <text x="48" y="182" font-family="system-ui, sans-serif" font-weight="900" font-size="38" fill="#11241C">Sautez, Jouez &amp;</text>
+  <text x="48" y="226" font-family="system-ui, sans-serif" font-weight="900" font-size="38" fill="#23704B">Fêtez en Famille !</text>
+  <text x="48" y="264" font-family="system-ui, sans-serif" font-size="15" fill="#4D6157">Zone trampoline géante, parcours ninja, aire de jeux</text>
+  <text x="48" y="286" font-family="system-ui, sans-serif" font-size="15" fill="#4D6157">sécurisée pour enfants et anniversaires clé en main.</text>
+
+  <rect x="48" y="314" width="180" height="44" rx="22" fill="#23704B"/>
+  <text x="138" y="341" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13.5" fill="#FFFFFF">Réserver une Session</text>
+  <rect x="242" y="314" width="166" height="44" rx="22" fill="#FFFFFF" stroke="#C5DACD" stroke-width="1.5"/>
+  <text x="325" y="341" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#11241C">Pack Anniversaire</text>
+
+  <!-- Hero Right: Live Ticket & Bounce Visual Card -->
+  <rect x="524" y="98" width="388" height="278" rx="24" fill="url(#parkHero)"/>
+  <!-- Playful trampoline bounce arcs -->
+  <circle cx="852" cy="146" r="56" fill="#F8C957" opacity="0.16"/>
+  <path d="M560 226 Q645 140 730 226 T880 206" stroke="#7AE0A8" stroke-width="3" stroke-dasharray="6 6" fill="none" opacity="0.7"/>
+  <circle cx="730" cy="168" r="14" fill="#F8C957"/>
+
+  <rect x="552" y="124" width="164" height="24" rx="12" fill="rgba(255,255,255,0.14)"/>
+  <text x="634" y="140" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#B5F2CF">OUVERT 7J/7 • 10:00 – 22:00</text>
+
+  <rect x="552" y="230" width="332" height="120" rx="16" fill="#FFFFFF"/>
+  <text x="572" y="258" font-family="system-ui, sans-serif" font-weight="800" font-size="14.5" fill="#11241C">Pass Jump 1 Heure + Chaussettes</text>
+  <text x="572" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#5A6F64">Accès libre trampoline, fosse mousse &amp; ninja</text>
+  <text x="572" y="324" font-family="monospace" font-weight="800" font-size="20" fill="#23704B">1 200 DA</text>
+  <rect x="748" y="302" width="116" height="32" rx="16" fill="#11241C"/>
+  <text x="806" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Prendre Ticket</text>
+
+  <!-- Bottom 3 Zone Cards -->
+  <rect x="48" y="414" width="272" height="144" rx="18" fill="#FFFFFF" stroke="#DCEADF" stroke-width="1.5"/>
+  <rect x="70" y="434" width="96" height="24" rx="12" fill="#E8F6EE"/>
+  <text x="118" y="450" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10.5" fill="#1E5E42">ZONE JUMP</text>
+  <text x="70" y="486" font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#11241C">Trampoline &amp; Ninja</text>
+  <text x="70" y="510" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A6E64">Dès 5 ans • Encadré par animateurs</text>
+  <text x="70" y="538" font-family="monospace" font-weight="700" font-size="13.5" fill="#23704B">1 200 DA / 1h</text>
+
+  <rect x="344" y="414" width="272" height="144" rx="18" fill="#FFFFFF" stroke="#DCEADF" stroke-width="1.5"/>
+  <rect x="366" y="434" width="98" height="24" rx="12" fill="#FFF4D4"/>
+  <text x="415" y="450" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10.5" fill="#8A5F0B">KIDS PARK</text>
+  <text x="366" y="486" font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#11241C">Aire de Jeux Enfants</text>
+  <text x="366" y="510" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A6E64">Toboggans, piscine à balles &amp; café parents</text>
+  <text x="366" y="538" font-family="monospace" font-weight="700" font-size="13.5" fill="#23704B">900 DA / 1h</text>
+
+  <rect x="640" y="414" width="272" height="144" rx="18" fill="#FFFFFF" stroke="#DCEADF" stroke-width="1.5"/>
+  <rect x="662" y="434" width="112" height="24" rx="12" fill="#E8F6EE"/>
+  <text x="718" y="450" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10.5" fill="#1E5E42">ANNIVERSAIRE</text>
+  <text x="662" y="486" font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#11241C">Pack Fête Anniversaire</text>
+  <text x="662" y="510" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A6E64">Salle privée, gâteau, animation &amp; 10 enfants</text>
+  <text x="662" y="538" font-family="monospace" font-weight="700" font-size="13.5" fill="#23704B">Sur réservation</text>
+</svg>

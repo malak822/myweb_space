@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5F7F6"/>
+    </linearGradient>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F8F7"/>
+      <stop offset="100%" stop-color="#ECEFED"/>
+    </linearGradient>
+    <!-- Smartphone metallic & glass gradients -->
+    <linearGradient id="tiFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D5CFC7"/>
+      <stop offset="50%" stop-color="#9A938A"/>
+      <stop offset="100%" stop-color="#6B655E"/>
+    </linearGradient>
+    <linearGradient id="phoneBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8C2B9"/>
+      <stop offset="100%" stop-color="#9F9990"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#193A2E"/>
+      <stop offset="48%" stop-color="#2D6A52"/>
+      <stop offset="100%" stop-color="#0E1513"/>
+    </linearGradient>
+    <!-- Laptop aluminum & screen gradients -->
+    <linearGradient id="aluMetal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE1E5"/>
+      <stop offset="50%" stop-color="#F4F6F8"/>
+      <stop offset="100%" stop-color="#B9C1C8"/>
+    </linearGradient>
+    <linearGradient id="macScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172A24"/>
+      <stop offset="45%" stop-color="#3E8266"/>
+      <stop offset="100%" stop-color="#0E1412"/>
+    </linearGradient>
+    <!-- AirPods glossy white shading -->
+    <linearGradient id="podCase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F2F4F3"/>
+      <stop offset="100%" stop-color="#DCE1DF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0E110F" flood-opacity="0.12"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0E110F" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#pageBg)"/>
+
+  <!-- Clean Minimal Store Header -->
+  <rect width="960" height="62" fill="#FFFFFF"/>
+  <line x1="0" y1="62" x2="960" y2="62" stroke="#E7ECE9" stroke-width="1.5"/>
+  <rect x="40" y="18" width="26" height="26" rx="7" fill="#0E110F"/>
+  <circle cx="53" cy="31" r="5" fill="#82AD8C"/>
+  <text x="76" y="37" font-family="system-ui, sans-serif" font-weight="800" font-size="17" fill="#0E110F">PULSE<tspan fill="#2F5E41">.TECH</tspan></text>
+
+  <text x="330" y="36" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0E110F">Smartphones</text>
+  <text x="438" y="36" font-family="system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#5A645E">PC Portables</text>
+  <text x="546" y="36" font-family="system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#5A645E">Kitman &amp; Audio</text>
+  <text x="666" y="36" font-family="system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#5A645E">Garantie</text>
+
+  <rect x="784" y="15" width="136" height="32" rx="16" fill="#0E110F"/>
+  <text x="852" y="35" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Panier (2)</text>
+
+  <!-- Minimal Compact Store Hero Strip -->
+  <text x="40" y="106" font-family="system-ui, sans-serif" font-weight="800" font-size="28" fill="#0E110F">Boutique High-Tech &amp; Accessoires</text>
+  <text x="40" y="131" font-family="system-ui, sans-serif" font-size="13.5" fill="#5C6660">Smartphones, PC Portables &amp; Kitman originaux — Garantie 12 mois &amp; livraison 58 wilayas.</text>
+
+  <rect x="704" y="88" width="102" height="30" rx="15" fill="#EAF4ED" stroke="#C5DFCC"/>
+  <text x="755" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#244C34">Neuf Scellé</text>
+  <rect x="816" y="88" width="104" height="30" rx="15" fill="#F2F4F3" stroke="#DCE2DE"/>
+  <text x="868" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#0E110F">58 Wilayas</text>
+
+  <!-- =========================================================
+       CARD 1: SMARTPHONE (iPhone 16 Pro)
+       ========================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#E4EAE6" stroke-width="1.5"/>
+  </g>
+  <rect x="54" y="170" width="252" height="206" rx="16" fill="url(#stageBg)"/>
+
+  <!-- Brand & Stock Pill -->
+  <rect x="66" y="182" width="62" height="22" rx="11" fill="#0E110F"/>
+  <text x="97" y="197" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#FFFFFF">APPLE</text>
+  <rect x="234" y="182" width="60" height="22" rx="11" fill="#E8F5EC"/>
+  <text x="264" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10" fill="#1F5B3A">En stock</text>
+
+  <!-- Detailed Smartphone Front + Back Pair -->
+  <g filter="url(#softShadow)">
+    <!-- Back Titanium Body -->
+    <rect x="116" y="206" width="76" height="152" rx="16" fill="url(#phoneBack)" stroke="url(#tiFrame)" stroke-width="2.5"/>
+    <!-- Camera Island -->
+    <rect x="123" y="213" width="36" height="36" rx="10" fill="#B5AFA6" stroke="#8F8980" stroke-width="1"/>
+    <circle cx="133" cy="223" r="6.5" fill="#181C1F" stroke="#5A5D60" stroke-width="1.5"/>
+    <circle cx="133" cy="223" r="2.5" fill="#2A4A6A"/>
+    <circle cx="133" cy="239" r="6.5" fill="#181C1F" stroke="#5A5D60" stroke-width="1.5"/>
+    <circle cx="133" cy="239" r="2.5" fill="#2A4A6A"/>
+    <circle cx="149" cy="231" r="6.5" fill="#181C1F" stroke="#5A5D60" stroke-width="1.5"/>
+    <circle cx="149" cy="231" r="2.5" fill="#2A4A6A"/>
+    <circle cx="149" cy="220" r="2.5" fill="#FFF7DF"/>
+    <!-- Front Display Body -->
+    <rect x="168" y="216" width="78" height="148" rx="16" fill="#111514" stroke="url(#tiFrame)" stroke-width="2.5"/>
+    <rect x="173" y="221" width="68" height="138" rx="12" fill="url(#phoneScreen)"/>
+    <rect x="195" y="226" width="24" height="6" rx="3" fill="#0A0D0C"/>
+    <circle cx="207" cy="285" r="24" fill="#82AD8C" opacity="0.28"/>
+    <text x="207" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">14:10</text>
+    <rect x="193" y="348" width="28" height="3" rx="1.5" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+
+  <!-- Card 1 Info -->
+  <text x="60" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#2F5E41">SMARTPHONE • NEUF SCELLÉ</text>
+  <text x="60" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">iPhone 16 Pro</text>
+  <text x="60" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A645E">256GB • Titane Naturel • 5G</text>
+  <text x="60" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#6F7973">Écran 120Hz • Caméra 48MP • Gar. 12M</text>
+
+  <line x1="60" y1="494" x2="300" y2="494" stroke="#ECEFED" stroke-width="1.5"/>
+  <text x="60" y="528" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">198 000 <tspan font-size="13" fill="#2F5E41">DA</tspan></text>
+  <rect x="196" y="505" width="106" height="36" rx="18" fill="#0E110F"/>
+  <text x="249" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander</text>
+
+  <!-- =========================================================
+       CARD 2: LAPTOP / COMPUTER (MacBook Air M3)
+       ========================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="340" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#E4EAE6" stroke-width="1.5"/>
+  </g>
+  <rect x="354" y="170" width="252" height="206" rx="16" fill="url(#stageBg)"/>
+
+  <rect x="366" y="182" width="84" height="22" rx="11" fill="#0E110F"/>
+  <text x="408" y="197" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#FFFFFF">PC PORTABLE</text>
+  <rect x="534" y="182" width="60" height="22" rx="11" fill="#E8F5EC"/>
+  <text x="564" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10" fill="#1F5B3A">Promo</text>
+
+  <!-- Detailed Silver Laptop Illustration -->
+  <g filter="url(#softShadow)">
+    <!-- Screen Lid -->
+    <rect x="396" y="218" width="168" height="112" rx="10" fill="#161A1D" stroke="#AEB6BD" stroke-width="2.5"/>
+    <rect x="403" y="225" width="154" height="98" rx="5" fill="url(#macScreen)"/>
+    <!-- Wallpaper highlight & dock -->
+    <circle cx="516" cy="256" r="32" fill="#92D1A5" opacity="0.28"/>
+    <circle cx="446" cy="296" r="28" fill="#6EB588" opacity="0.22"/>
+    <rect x="454" y="311" width="52" height="6" rx="3" fill="rgba(255,255,255,0.45)"/>
+    <!-- Aluminum Base Deck -->
+    <path d="M374 332 H586 L576 346 H384 Z" fill="url(#aluMetal)" stroke="#B8C0C7" stroke-width="1.2"/>
+    <rect x="462" y="332" width="36" height="4" rx="2" fill="#8C959C"/>
+  </g>
+
+  <!-- Card 2 Info -->
+  <text x="360" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#2F5E41">APPLE • ULTRABOOK M3</text>
+  <text x="360" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">MacBook Air M3</text>
+  <text x="360" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A645E">16GB RAM • 512GB SSD • 13.6"</text>
+  <text x="360" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#6F7973">Autonomie 18h • Clavier AZERTY • Gar. 12M</text>
+
+  <line x1="360" y1="494" x2="600" y2="494" stroke="#ECEFED" stroke-width="1.5"/>
+  <text x="360" y="528" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">215 000 <tspan font-size="13" fill="#2F5E41">DA</tspan></text>
+  <rect x="496" y="505" width="106" height="36" rx="18" fill="#0E110F"/>
+  <text x="549" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander</text>
+
+  <!-- =========================================================
+       CARD 3: KITMAN / WIRELESS EARBUDS (AirPods Pro 2)
+       ========================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="640" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#E4EAE6" stroke-width="1.5"/>
+  </g>
+  <rect x="654" y="170" width="252" height="206" rx="16" fill="url(#stageBg)"/>
+
+  <rect x="666" y="182" width="106" height="22" rx="11" fill="#0E110F"/>
+  <text x="719" y="197" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#FFFFFF">KITMAN / AUDIO</text>
+  <rect x="834" y="182" width="60" height="22" rx="11" fill="#E8F5EC"/>
+  <text x="864" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10" fill="#1F5B3A">Original</text>
+
+  <!-- Detailed AirPods Pro Case + 2 Earbuds Illustration -->
+  <g filter="url(#softShadow)">
+    <!-- Charging Case -->
+    <rect x="700" y="238" width="96" height="84" rx="24" fill="url(#podCase)" stroke="#CFD6D2" stroke-width="1.8"/>
+    <line x1="702" y1="264" x2="794" y2="264" stroke="#D2D8D5" stroke-width="1.5"/>
+    <circle cx="748" cy="282" r="3.5" fill="#4BA86E"/>
+
+    <!-- Left Earbud -->
+    <path d="M812 246 C812 232 828 226 838 234 C846 240 845 256 835 262 L833 306 C833 311 826 313 823 309 L821 264 C814 261 812 254 812 246 Z" fill="url(#podCase)" stroke="#C9D0CC" stroke-width="1.6"/>
+    <ellipse cx="814" cy="248" rx="6" ry="9" fill="#EDF0EE" stroke="#BDC5C1" stroke-width="1.2"/>
+    <rect x="826" y="242" width="6" height="10" rx="3" fill="#2A302D"/>
+
+    <!-- Right Earbud -->
+    <path d="M880 264 C880 250 864 244 854 252 C846 258 847 274 857 280 L859 324 C859 329 866 331 869 327 L871 282 C878 279 880 272 880 264 Z" fill="url(#podCase)" stroke="#C9D0CC" stroke-width="1.6"/>
+    <ellipse cx="878" cy="266" rx="6" ry="9" fill="#EDF0EE" stroke="#BDC5C1" stroke-width="1.2"/>
+    <rect x="860" y="260" width="6" height="10" rx="3" fill="#2A302D"/>
+  </g>
+
+  <!-- Card 3 Info -->
+  <text x="660" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#2F5E41">APPLE • KITMAN SANS FIL</text>
+  <text x="660" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">AirPods Pro 2</text>
+  <text x="660" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5A645E">Réduction bruit ANC • USB-C</text>
+  <text x="660" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#6F7973">Son Spatial • Autonomie 30h • MagSafe</text>
+
+  <line x1="660" y1="494" x2="900" y2="494" stroke="#ECEFED" stroke-width="1.5"/>
+  <text x="660" y="528" font-family="system-ui, sans-serif" font-weight="800" font-size="19" fill="#0E110F">39 500 <tspan font-size="13" fill="#2F5E41">DA</tspan></text>
+  <rect x="796" y="505" width="106" height="36" rx="18" fill="#0E110F"/>
+  <text x="849" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander</text>
+</svg>

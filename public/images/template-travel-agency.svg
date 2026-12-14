@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="68" x2="960" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E3B4E"/>
+      <stop offset="55%" stop-color="#1E6C7A"/>
+      <stop offset="100%" stop-color="#E5B97B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="#FAF9F6"/>
+
+  <!-- Navbar -->
+  <rect width="960" height="68" fill="#FFFFFF"/>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#E8E4DC" stroke-width="1.5"/>
+  <text x="48" y="41" font-family="Georgia, serif" font-weight="700" font-size="21" fill="#0E3B4E">Horizon <tspan font-style="italic" fill="#C48B3B">Voyages</tspan></text>
+  <text x="392" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4F5E64">Voyages Organisés</text>
+  <text x="536" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4F5E64">Hôtels</text>
+  <text x="608" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#4F5E64">Omra &amp; Visa</text>
+  <rect x="760" y="17" width="152" height="34" rx="17" fill="#0E3B4E"/>
+  <text x="836" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12.5" fill="#FFFFFF">Réserver un voyage</text>
+
+  <!-- Hero Banner -->
+  <rect x="36" y="88" width="888" height="270" rx="26" fill="url(#skyGrad)"/>
+  <!-- Sun & Stylized Horizon Waves -->
+  <circle cx="786" cy="186" r="54" fill="#FFF0C8" opacity="0.88"/>
+  <path d="M36 312 Q280 250 520 296 T924 274 L924 358 L36 358 Z" fill="#0B2E3D" opacity="0.55"/>
+
+  <rect x="74" y="118" width="212" height="26" rx="13" fill="rgba(255,255,255,0.18)"/>
+  <text x="180" y="135" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#FFF5DF">AGENCE DE TOURISME &amp; VOYAGES</text>
+
+  <text x="74" y="186" font-family="Georgia, serif" font-weight="700" font-size="40" fill="#FFFFFF">Explorez le Monde</text>
+  <text x="74" y="230" font-family="Georgia, serif" font-weight="700" font-size="40" fill="#FFE6B3">En Toute Sérénité.</text>
+  <text x="74" y="264" font-family="system-ui, sans-serif" font-size="14.5" fill="#E6F1F3">Séjours organisés, billets d’avion, hôtels et assistance visa sur mesure.</text>
+
+  <!-- Floating Search Bar -->
+  <rect x="74" y="286" width="560" height="52" rx="26" fill="#FFFFFF"/>
+  <text x="102" y="317" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E3B4E">Istanbul • Dubaï • Tunisie • Omra • Sahara</text>
+  <rect x="502" y="294" width="124" height="36" rx="18" fill="#C48B3B"/>
+  <text x="564" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12.5" fill="#FFFFFF">Rechercher</text>
+
+  <!-- 3 Destination Cards -->
+  <rect x="36" y="384" width="282" height="178" rx="20" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.5"/>
+  <rect x="52" y="400" width="250" height="72" rx="12" fill="#184C61"/>
+  <circle cx="256" cy="434" r="18" fill="#F2C97D"/>
+  <text x="68" y="442" font-family="Georgia, serif" font-weight="700" font-size="19" fill="#FFFFFF">Istanbul &amp; Bosphore</text>
+  <text x="52" y="498" font-family="system-ui, sans-serif" font-weight="700" font-size="14.5" fill="#0E3B4E">Séjour 7 Jours / Hôtel 4★</text>
+  <text x="52" y="519" font-family="system-ui, sans-serif" font-size="12" fill="#637277">Vol A/R + Transfert + Excursions</text>
+  <text x="52" y="546" font-family="monospace" font-weight="700" font-size="14" fill="#C48B3B">Dès 118 000 DA</text>
+
+  <rect x="339" y="384" width="282" height="178" rx="20" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.5"/>
+  <rect x="355" y="400" width="250" height="72" rx="12" fill="#2A6660"/>
+  <circle cx="560" cy="434" r="18" fill="#F5DFB0"/>
+  <text x="371" y="442" font-family="Georgia, serif" font-weight="700" font-size="19" fill="#FFFFFF">Dubaï &amp; Désert</text>
+  <text x="355" y="498" font-family="system-ui, sans-serif" font-weight="700" font-size="14.5" fill="#0E3B4E">Pack Prestige 6 Nuits</text>
+  <text x="355" y="519" font-family="system-ui, sans-serif" font-size="12" fill="#637277">Visa inclus • Hôtel centre-ville</text>
+  <text x="355" y="546" font-family="monospace" font-weight="700" font-size="14" fill="#C48B3B">Dès 169 000 DA</text>
+
+  <rect x="642" y="384" width="282" height="178" rx="20" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.5"/>
+  <rect x="658" y="400" width="250" height="72" rx="12" fill="#8C6239"/>
+  <circle cx="862" cy="434" r="18" fill="#FFE6B3"/>
+  <text x="674" y="442" font-family="Georgia, serif" font-weight="700" font-size="19" fill="#FFFFFF">Sahara • Taghit</text>
+  <text x="658" y="498" font-family="system-ui, sans-serif" font-weight="700" font-size="14.5" fill="#0E3B4E">Circuit Dunes &amp; Bivouac</text>
+  <text x="658" y="519" font-family="system-ui, sans-serif" font-size="12" fill="#637277">Pension complète • Guide local</text>
+  <text x="658" y="546" font-family="monospace" font-weight="700" font-size="14" fill="#C48B3B">Dès 38 000 DA</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="gymBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D100E"/>
+      <stop offset="100%" stop-color="#171E1A"/>
+    </linearGradient>
+    <linearGradient id="gymCard" x1="540" y1="100" x2="910" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#203227"/>
+      <stop offset="100%" stop-color="#121A15"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#gymBg)"/>
+  <circle cx="810" cy="175" r="185" fill="#82D49C" opacity="0.1"/>
+
+  <!-- Navbar -->
+  <rect width="960" height="66" fill="rgba(255,255,255,0.03)"/>
+  <line x1="0" y1="66" x2="960" y2="66" stroke="rgba(255,255,255,0.09)"/>
+  <rect x="48" y="21" width="26" height="24" rx="6" fill="#82D49C"/>
+  <rect x="53" y="30" width="16" height="6" rx="3" fill="#0D100E"/>
+  <text x="84" y="40" font-family="system-ui, sans-serif" font-weight="900" font-size="18.5" fill="#FFFFFF">APEX<tspan fill="#82D49C">.FIT</tspan></text>
+
+  <text x="394" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#AEBBB2">Programmes</text>
+  <text x="498" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#AEBBB2">Planning</text>
+  <text x="580" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#AEBBB2">Tarifs</text>
+  <text x="646" y="39" font-family="system-ui, sans-serif" font-size="13" fill="#AEBBB2">Espace Femmes</text>
+  <rect x="768" y="16" width="144" height="34" rx="17" fill="#82D49C"/>
+  <text x="840" y="37" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="12.5" fill="#0D100E">Séance d’Essai</text>
+
+  <!-- Hero Left -->
+  <rect x="48" y="106" width="214" height="26" rx="13" fill="rgba(130,212,156,0.14)" stroke="rgba(130,212,156,0.4)"/>
+  <text x="155" y="123" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#9DE3B3">SALLE DE SPORT &amp; FITNESS CLUB</text>
+
+  <text x="48" y="182" font-family="system-ui, sans-serif" font-weight="900" font-size="40" fill="#FFFFFF">Dépassez Vos Limites</text>
+  <text x="48" y="228" font-family="system-ui, sans-serif" font-weight="900" font-size="40" fill="#82D49C">Chaque Jour.</text>
+  <text x="48" y="266" font-family="system-ui, sans-serif" font-size="15" fill="#AEBBB2">Musculation, cardio, cours collectifs, coaching privé et</text>
+  <text x="48" y="288" font-family="system-ui, sans-serif" font-size="15" fill="#AEBBB2">horaires dédiés hommes &amp; femmes avec inscription rapide.</text>
+
+  <rect x="48" y="316" width="184" height="44" rx="22" fill="#FFFFFF"/>
+  <text x="140" y="343" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="13.5" fill="#0D100E">Voir les Abonnements</text>
+  <rect x="246" y="316" width="150" height="44" rx="22" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)"/>
+  <text x="321" y="343" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#FFFFFF">Planning Cours</text>
+
+  <!-- Right Membership Card Showcase -->
+  <rect x="546" y="102" width="366" height="266" rx="22" fill="url(#gymCard)" stroke="rgba(130,212,156,0.35)" stroke-width="1.5"/>
+  <text x="574" y="136" font-family="monospace" font-size="11" font-weight="700" fill="#82D49C">OUVERT 7J/7 • 07:00 – 23:00</text>
+  <text x="574" y="172" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">Pass Club Illimité</text>
+  <text x="574" y="198" font-family="system-ui, sans-serif" font-size="13" fill="#B8C7BD">Accès musculation, cardio &amp; cours collectifs</text>
+
+  <rect x="574" y="220" width="310" height="68" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <text x="594" y="248" font-family="system-ui, sans-serif" font-size="12" fill="#AEBBB2">Abonnement Mensuel</text>
+  <text x="594" y="274" font-family="monospace" font-weight="800" font-size="22" fill="#82D49C">4 500 DA / mois</text>
+  <rect x="786" y="238" width="82" height="30" rx="15" fill="#82D49C"/>
+  <text x="827" y="257" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="11.5" fill="#0D100E">S’inscrire</text>
+
+  <text x="574" y="320" font-family="system-ui, sans-serif" font-size="12" fill="#D2DFD6">✓ Coaching personnalisé   ✓ Vestiaires &amp; Douches   ✓ Parking</text>
+
+  <!-- Bottom 3 Cards -->
+  <rect x="48" y="416" width="272" height="140" rx="18" fill="#151C18" stroke="rgba(255,255,255,0.1)"/>
+  <text x="70" y="450" font-family="monospace" font-size="11" fill="#82D49C">ZONE 01</text>
+  <text x="70" y="480" font-family="system-ui, sans-serif" font-weight="800" font-size="16.5" fill="#FFFFFF">Musculation &amp; Force</text>
+  <text x="70" y="506" font-family="system-ui, sans-serif" font-size="12.5" fill="#9FB0A5">Machines pro &amp; poids libres complets</text>
+  <text x="70" y="534" font-family="monospace" font-size="12" fill="#82D49C">Coachs certifiés</text>
+
+  <rect x="344" y="416" width="272" height="140" rx="18" fill="#151C18" stroke="rgba(255,255,255,0.1)"/>
+  <text x="366" y="450" font-family="monospace" font-size="11" fill="#82D49C">ZONE 02</text>
+  <text x="366" y="480" font-family="system-ui, sans-serif" font-weight="800" font-size="16.5" fill="#FFFFFF">Fitness &amp; Espace Femmes</text>
+  <text x="366" y="506" font-family="system-ui, sans-serif" font-size="12.5" fill="#9FB0A5">Pilates, cardio, zumba &amp; horaires privés</text>
+  <text x="366" y="534" font-family="monospace" font-size="12" fill="#82D49C">100% dédié &amp; encadré</text>
+
+  <rect x="640" y="416" width="272" height="140" rx="18" fill="#151C18" stroke="rgba(255,255,255,0.1)"/>
+  <text x="662" y="450" font-family="monospace" font-size="11" fill="#82D49C">ZONE 03</text>
+  <text x="662" y="480" font-family="system-ui, sans-serif" font-weight="800" font-size="16.5" fill="#FFFFFF">Boxe &amp; CrossTraining</text>
+  <text x="662" y="506" font-family="system-ui, sans-serif" font-size="12.5" fill="#9FB0A5">Séances haute intensité en petits groupes</text>
+  <text x="662" y="534" font-family="monospace" font-size="12" fill="#82D49C">Planning hebdo live</text>
+</svg>

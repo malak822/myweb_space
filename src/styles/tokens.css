@@ -1,0 +1,58 @@
+:root {
+  /* Core Palette — Black, White & Vibrant Emerald/Mint Green (Matched to Official Logo) */
+  --bg-page: #ffffff;
+  --bg-subtle: #f6faf7;
+  --bg-elevated: #ffffff;
+  --bg-dark: #0b0e0d;
+  --bg-dark-elevated: #121715;
+
+  /* Official Brand Green Accent System */
+  --green-neon: #4ade80;
+  --green-soft: #3ee885;
+  --green-mid: #22c55e;
+  --green-deep: #15803d;
+  --green-vibrant: #16a34a;
+  --green-mist: #ecfdf3;
+  --green-border: #86efac;
+
+  /* Ink & Borders */
+  --ink-primary: #0b0e0d;
+  --ink-secondary: #434d47;
+  --ink-muted: #65716a;
+  --ink-on-dark: #f5f9f6;
+  --ink-on-dark-muted: #a3b3aa;
+
+  --border-light: #e3ece6;
+  --border-strong: #c3d6c9;
+  --border-dark: rgba(74, 222, 128, 0.16);
+
+  /* Semantic Feedback */
+  --error-text: #b42318;
+  --error-bg: #fef3f2;
+  --error-border: #f04438;
+  --success-text: #15803d;
+  --success-bg: #ecfdf3;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 14, 13, 0.04);
+  --shadow-sm: 0 6px 20px rgba(11, 14, 13, 0.05);
+  --shadow-md: 0 14px 36px rgba(11, 14, 13, 0.09);
+  --shadow-lg: 0 24px 60px rgba(11, 14, 13, 0.16);
+  --shadow-green: 0 8px 24px rgba(34, 197, 94, 0.28);
+
+  /* Layout */
+  --container-max: 1240px;
+  --nav-height: 76px;
+}
