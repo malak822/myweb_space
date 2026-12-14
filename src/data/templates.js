@@ -242,8 +242,8 @@ export const WEBSITE_TEMPLATES = [
       accentSoft: '#EFE7D6',
       items: [
         { name: 'Istanbul & Bosphore (7 Jours)', meta: 'Vol A/R + Hôtel 4★ + Excursions incluses', price: '118 000 DA' },
+        { name: 'Omra Prestige • La Mecque (15 Jours)', meta: 'Vol direct + Hôtel proche Haram + Visa', price: '215 000 DA' },
         { name: 'Dubaï Prestige (6 Nuits)', meta: 'Visa inclus + Hôtel centre-ville + Safari', price: '169 000 DA' },
-        { name: 'Sahara Algérien • Taghit', meta: 'Pension complète • Bivouac & guide local', price: '38 000 DA' },
       ],
       highlightLabel: 'Voyages organisés, Hôtels, Omra & Visa • Devis rapide par Telegram',
     },
