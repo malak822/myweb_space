@@ -9,6 +9,7 @@ export const TEMPLATE_CATEGORIES = [
   { id: 'restaurant', label: 'Pizza & Tacos' },
   { id: 'travel', label: 'Travel & Tourism' },
   { id: 'photographer', label: 'Photographer & Studio' },
+  { id: 'candles', label: 'Floral Candles & Favors' },
 ];
 
 export const WEBSITE_TEMPLATES = [
@@ -276,6 +277,35 @@ export const WEBSITE_TEMPLATES = [
         { name: 'Shooting Produits & Marques', meta: 'Mise en scène studio • Pack réseaux sociaux', price: '12 000 DA' },
       ],
       highlightLabel: 'Galerie privée HD en ligne • Vérification de date directe',
+    },
+  },
+  {
+    id: 'cire-fleurs',
+    name: 'Cire & Fleurs',
+    category: 'candles',
+    categoryLabel: 'Floral Candles & Favors',
+    styleTag: 'Artisan Flower Candles & Favors',
+    image: '/images/template-candles-atelier.jpg',
+    description:
+      'Delicate boutique for handcrafted floral wax bouquets, shaped scented candles, and personalized wedding, baby shower & BAC candle favors.',
+    palette: ['#FDF7F5', '#5B2333', '#C46C7A'],
+    features: ['Custom Scent & Color Picker', 'Event Favors Bulk Pricing', 'Personalized Ribbon & Tags', 'Direct Telegram Ordering'],
+    demo: {
+      brand: 'Cire & Fleurs',
+      tagline: 'Handcrafted Floral Candles & Scented Favors',
+      subcopy: 'Artisan wax rose bouquets, baby shower cradles, wedding & graduation candle favors with custom scents and ribbons.',
+      cta: 'Order Custom Candles',
+      secondaryCta: 'Scents & Colors',
+      accentBg: '#FDF7F5',
+      accentText: '#3B1722',
+      accentButton: '#5B2333',
+      accentSoft: '#F6E6E3',
+      items: [
+        { name: 'Bouquet Fleurs Pastel', meta: 'Couleurs & parfum au choix (Vanille, Musc, Rose)', price: '3 200 DA' },
+        { name: 'Dragées Bougies (x20)', meta: 'Mariage, BAC & Fêtes • Étiquette prénom incluse', price: '5 800 DA' },
+        { name: 'Coffret Berceau Bébé', meta: 'Naissance / Baby Shower • Bleu, rose ou beige', price: '3 900 DA' },
+      ],
+      highlightLabel: '100% cire parfumée • Choix de la forme, couleur, parfum et ruban',
     },
   },
 ];

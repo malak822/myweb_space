@@ -155,6 +155,7 @@ export const TRANSLATIONS = {
         restaurant: 'Pizza & Tacos',
         travel: 'Travel & Tourism',
         photographer: 'Photographer & Studio',
+        candles: 'Floral Candles & Favors',
       },
       customCta: 'Have another business (flowers, gold, superette, travel, gym, wedding hall, play park)? I build custom designs for any niche →',
       templates: {
@@ -227,6 +228,11 @@ export const TRANSLATIONS = {
           styleTag: 'Photographer & Video Studio',
           description:
             'Editorial portfolio for photographers & videographers showcasing weddings, studio portraits, product shoots, clear packages, and online date booking.',
+        },
+        'cire-fleurs': {
+          styleTag: 'Floral Candles & Event Favors',
+          description:
+            'Boutique design for handcrafted floral wax bouquets, shaped scented candles, and wedding, baby shower & BAC candle favors with custom scent and color choices.',
         },
         'trijump-park': {
           styleTag: 'Trampoline & Kids Play Park',
@@ -396,6 +402,7 @@ export const TRANSLATIONS = {
         'Clothing & Fashion Store',
         'Handmade Products & Crafts',
         'Restaurant / Café',
+        'Floral Scented Candles & Event Favors',
         'Personal Brand / Other Business',
       ],
       featuresList: [
@@ -602,6 +609,7 @@ export const TRANSLATIONS = {
         restaurant: 'Pizza & Tacos',
         travel: 'Tourisme & Voyages',
         photographer: 'Photographe & Studio',
+        candles: 'Bougies Fleurs & Dragées',
       },
       customCta: 'Un autre domaine (fleurs, bijouterie or, supérette, voyage, salle de sport, salle des fêtes, parc de jeux) ? Je crée votre site sur mesure →',
       templates: {
@@ -674,6 +682,11 @@ export const TRANSLATIONS = {
           styleTag: 'Photographe & Vidéaste Studio',
           description:
             'Portfolio élégant pour photographes et vidéastes : mariages, portraits studio, shooting produits, tarifs clairs et réservation de date en ligne.',
+        },
+        'cire-fleurs': {
+          styleTag: 'Bougies Fleurs & Dragées Parfumées',
+          description:
+            'Boutique raffinée pour bouquets de bougies en forme de fleurs, bougies sculptées et dragées (mariage, naissance, BAC) avec choix de couleurs, parfums et rubans.',
         },
         'trijump-park': {
           styleTag: 'Parc de Jeux & Trampoline',
@@ -843,6 +856,7 @@ export const TRANSLATIONS = {
         'Boutique Mode & Vêtements',
         'Produits Faits Main & Artisanat',
         'Restaurant / Café',
+        'Bougies Fleurs, Formes & Dragées Parfumées',
         'Marque Personnelle / Autre activité',
       ],
       featuresList: [
@@ -1049,6 +1063,7 @@ export const TRANSLATIONS = {
         restaurant: 'بيتزا وطاكوس',
         travel: 'سياحة وأسفار',
         photographer: 'مصور فوتوغرافي وستوديو',
+        candles: 'شموع الورد وتوزيعات',
       },
       customCta: 'لديك مجال آخر (زهور، ذهب، سوبيرات، سياحة، صالة رياضة، قاعة أعراس، حديقة ألعاب)؟ أطلب تصميماً خاصاً لمشروعك ←',
       templates: {
@@ -1121,6 +1136,11 @@ export const TRANSLATIONS = {
           styleTag: 'مصور فوتوغرافي وستوديو فيديو',
           description:
             'موقع معرض أعمال راقٍ للمصورين وستوديوهات التصوير: حفلات الأعراس، جلسات البورتريه، تصوير المنتجات، باقات الأسعار وحجز التواريخ مباشرة.',
+        },
+        'cire-fleurs': {
+          styleTag: 'توزيعات شموع الورد والأشكال المعطّرة',
+          description:
+            'متجر أنيق لبوكيهات شموع الورد، الشموع المعطّرة بأشكال متنوعة وتوزيعات الأعراس والمواليد والنجاح (BAC) مع اختيار الألوان والعطر والشريط حسب الطلب.',
         },
         'trijump-park': {
           styleTag: 'حديقة ألعاب وترامبولين (مثل Tri Park)',
@@ -1290,6 +1310,7 @@ export const TRANSLATIONS = {
         'متجر ملابس وأزياء',
         'منتجات وأشغال يدوية',
         'مطعم أو مقهى',
+        'توزيعات شموع الورد والأشكال المعطّرة',
         'علامة شخصية / مشروع آخر',
       ],
       featuresList: [

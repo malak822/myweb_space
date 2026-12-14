@@ -28,6 +28,7 @@ const CATEGORY_TO_INDEX = {
   beauty: '12',
   fashion: '13',
   restaurant: '15',
+  candles: '16',
 };
 
 export default function App() {
