@@ -747,15 +747,18 @@ button {
 }
 
 /* =========================================================
-   SERVICES SECTION — COMPACT & FRAMELESS
+   SERVICES SECTION — LARGE, CLEAN & FRAMELESS (3 + 2)
    ========================================================= */
 .services-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
 }
 
 .service-card {
+  flex: 0 1 calc(33.333% - 1.35rem);
+  min-width: 280px;
   display: flex;
   flex-direction: column;
   background: transparent;
@@ -772,7 +775,7 @@ button {
   background: #ffffff;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.95rem;
 }
 
 .service-card__media img {
@@ -802,16 +805,16 @@ button {
 .service-card__title {
   margin: 0 0 0.35rem;
   font-family: var(--font-display);
-  font-size: 1.02rem;
+  font-size: 1.12rem;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 
 .service-card__desc {
   margin: 0 0 0.75rem;
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   color: var(--ink-secondary);
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .service-card__link {
@@ -823,7 +826,7 @@ button {
   border: none;
   padding: 0;
   font-family: var(--font-display);
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   font-weight: 700;
   color: var(--green-deep);
   width: fit-content;
@@ -833,21 +836,16 @@ button {
   color: var(--ink-primary);
 }
 
-@media (max-width: 1100px) {
-  .services-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+@media (max-width: 980px) {
+  .service-card {
+    flex: 0 1 calc(50% - 1rem);
   }
 }
 
-@media (max-width: 720px) {
-  .services-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 480px) {
-  .services-grid {
-    grid-template-columns: 1fr;
+@media (max-width: 620px) {
+  .service-card {
+    flex: 1 1 100%;
+    min-width: 0;
   }
 }
 
