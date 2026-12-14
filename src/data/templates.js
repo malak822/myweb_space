@@ -8,6 +8,7 @@ export const TEMPLATE_CATEGORIES = [
   { id: 'gifts', label: 'Chocolate Favors & Gifts' },
   { id: 'restaurant', label: 'Pizza & Tacos' },
   { id: 'travel', label: 'Travel & Tourism' },
+  { id: 'photographer', label: 'Photographer & Studio' },
 ];
 
 export const WEBSITE_TEMPLATES = [
@@ -246,6 +247,35 @@ export const WEBSITE_TEMPLATES = [
         { name: 'Dubaï Prestige (6 Nuits)', meta: 'Visa inclus + Hôtel centre-ville + Safari', price: '169 000 DA' },
       ],
       highlightLabel: 'Voyages organisés, Hôtels, Omra & Visa • Devis rapide par Telegram',
+    },
+  },
+  {
+    id: 'lumiere-studio',
+    name: 'Lumière Studio',
+    category: 'photographer',
+    categoryLabel: 'Photographer & Studio',
+    styleTag: 'Photography & Video Portfolio',
+    image: '/images/template-photographer.jpg',
+    description:
+      'Editorial dark-luxury portfolio for photographers & videographers: wedding coverage, studio portraits, product shoots, clear packages in DA, and date booking.',
+    palette: ['#111110', '#F8F6F1', '#DFBE84'],
+    features: ['HD Photo & Video Portfolio', 'Wedding & Shooting Packages', 'Date Availability Booking', 'Private Client Gallery'],
+    demo: {
+      brand: 'Lumière Studio',
+      tagline: 'Capture Your Most Precious Moments',
+      subcopy: 'Weddings, studio portraits, brand product shoots, and 4K cinematic films with private online galleries.',
+      cta: 'Book a Shoot',
+      secondaryCta: 'View Gallery',
+      accentBg: '#161614',
+      accentText: '#F8F6F1',
+      accentButton: '#DFBE84',
+      accentSoft: '#252420',
+      items: [
+        { name: 'Mariage & Fiançailles (4K)', meta: 'Reportage complet + Album luxe + Film 4K', price: '45 000 DA' },
+        { name: 'Shooting Portrait Studio', meta: '15 photos HD retouchées • Éclairage studio pro', price: '8 500 DA' },
+        { name: 'Shooting Produits & Marques', meta: 'Mise en scène studio • Pack réseaux sociaux', price: '12 000 DA' },
+      ],
+      highlightLabel: 'Galerie privée HD en ligne • Vérification de date directe',
     },
   },
 ];

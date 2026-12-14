@@ -154,6 +154,7 @@ export const TRANSLATIONS = {
         gifts: 'Chocolates & Gifts',
         restaurant: 'Pizza & Tacos',
         travel: 'Travel & Tourism',
+        photographer: 'Photographer & Studio',
       },
       customCta: 'Have another business (flowers, gold, superette, travel, gym, wedding hall, play park)? I build custom designs for any niche →',
       templates: {
@@ -221,6 +222,11 @@ export const TRANSLATIONS = {
           styleTag: 'Travel & Tourism Agency',
           description:
             'Inspiring travel agency website for organized trips, hotels, flights, Omra & visa services with instant quote requests.',
+        },
+        'lumiere-studio': {
+          styleTag: 'Photographer & Video Studio',
+          description:
+            'Editorial portfolio for photographers & videographers showcasing weddings, studio portraits, product shoots, clear packages, and online date booking.',
         },
         'trijump-park': {
           styleTag: 'Trampoline & Kids Play Park',
@@ -381,6 +387,7 @@ export const TRANSLATIONS = {
         'Phone & Electronics Store',
         'Superette / Mini-Market',
         'Travel & Tourism Agency',
+        'Photographer / Photo & Video Studio',
         'Trampoline & Kids Play Park (Tri Park / Tri Jump)',
         'Gym / Fitness Club',
         'Wedding & Events Hall',
@@ -594,6 +601,7 @@ export const TRANSLATIONS = {
         gifts: 'Chocolats & Cadeaux',
         restaurant: 'Pizza & Tacos',
         travel: 'Tourisme & Voyages',
+        photographer: 'Photographe & Studio',
       },
       customCta: 'Un autre domaine (fleurs, bijouterie or, supérette, voyage, salle de sport, salle des fêtes, parc de jeux) ? Je crée votre site sur mesure →',
       templates: {
@@ -661,6 +669,11 @@ export const TRANSLATIONS = {
           styleTag: 'Agence de Tourisme & Voyages',
           description:
             'Site inspirant pour agences de voyages : séjours organisés, hôtels, vols, Omra et visa avec demande de réservation directe.',
+        },
+        'lumiere-studio': {
+          styleTag: 'Photographe & Vidéaste Studio',
+          description:
+            'Portfolio élégant pour photographes et vidéastes : mariages, portraits studio, shooting produits, tarifs clairs et réservation de date en ligne.',
         },
         'trijump-park': {
           styleTag: 'Parc de Jeux & Trampoline',
@@ -821,6 +834,7 @@ export const TRANSLATIONS = {
         'Boutique Téléphones & Accessoires',
         'Supérette / Alimentation Générale',
         'Agence de Tourisme & Voyages',
+        'Photographe / Studio Photo & Vidéo',
         'Parc de Jeux & Trampoline (Tri Park / Tri Jump)',
         'Salle de Sport / Club de Fitness',
         'Salle des Fêtes / Mariages',
@@ -1034,6 +1048,7 @@ export const TRANSLATIONS = {
         gifts: 'توزيعات شوكولاتة وهدايا',
         restaurant: 'بيتزا وطاكوس',
         travel: 'سياحة وأسفار',
+        photographer: 'مصور فوتوغرافي وستوديو',
       },
       customCta: 'لديك مجال آخر (زهور، ذهب، سوبيرات، سياحة، صالة رياضة، قاعة أعراس، حديقة ألعاب)؟ أطلب تصميماً خاصاً لمشروعك ←',
       templates: {
@@ -1101,6 +1116,11 @@ export const TRANSLATIONS = {
           styleTag: 'وكالة سياحة وأسفار',
           description:
             'موقع مميز لوكالات السياحة والأسفار لعرض الرحلات المنظمة، الفنادق، العمرة والتأشيرات مع طلب حجز فوري.',
+        },
+        'lumiere-studio': {
+          styleTag: 'مصور فوتوغرافي وستوديو فيديو',
+          description:
+            'موقع معرض أعمال راقٍ للمصورين وستوديوهات التصوير: حفلات الأعراس، جلسات البورتريه، تصوير المنتجات، باقات الأسعار وحجز التواريخ مباشرة.',
         },
         'trijump-park': {
           styleTag: 'حديقة ألعاب وترامبولين (مثل Tri Park)',
@@ -1261,6 +1281,7 @@ export const TRANSLATIONS = {
         'محل هواتف وإكسسوارات',
         'سوبيرات / مواد غذائية',
         'وكالة سياحة وأسفار',
+        'مصور فوتوغرافي / ستوديو تصوير وفيديو',
         'حديقة ألعاب وترامبولين (مثل Tri Park / Tri Jump)',
         'صالة رياضة / نادي لياقة بدنية',
         'قاعة أعراس وحفلات',

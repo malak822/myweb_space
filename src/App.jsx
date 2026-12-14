@@ -21,12 +21,13 @@ const CATEGORY_TO_INDEX = {
   tech: '4',
   market: '5',
   travel: '6',
-  gaming: '7',
-  fitness: '8',
-  events: '9',
-  beauty: '11',
-  fashion: '12',
-  restaurant: '14',
+  photographer: '7',
+  gaming: '8',
+  fitness: '9',
+  events: '10',
+  beauty: '12',
+  fashion: '13',
+  restaurant: '15',
 };
 
 export default function App() {
