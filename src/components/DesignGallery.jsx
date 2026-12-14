@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Eye, Check, Sparkles, ChevronLeft, ChevronRight } from 'lucide-react';
-import { TEMPLATE_CATEGORIES, WEBSITE_TEMPLATES } from '../data/templates';
+import { WEBSITE_TEMPLATES } from '../data/templates';
 import { useLanguage } from '../i18n/LanguageContext';
 
 function getCircularOffset(index, activeIndex, total) {
@@ -13,7 +13,6 @@ function getCircularOffset(index, activeIndex, total) {
 
 export default function DesignGallery({
   activeCategory,
-  onCategoryChange,
   selectedTemplateId,
   onSelectTemplate,
   onPreviewTemplate,
@@ -23,7 +22,6 @@ export default function DesignGallery({
   const [activeIndex, setActiveIndex] = useState(0);
   const touchStartX = useRef(null);
 
-  // When a category filter is triggered (e.g. from pill click), rotate smoothly to that category's template
   useEffect(() => {
     if (activeCategory === 'all') return;
     const matchIdx = WEBSITE_TEMPLATES.findIndex((tpl) => tpl.category === activeCategory);
@@ -38,14 +36,6 @@ export default function DesignGallery({
 
   const goNext = () => {
     setActiveIndex((prev) => (prev + 1) % total);
-  };
-
-  const handleCategoryClick = (catId) => {
-    onCategoryChange(catId);
-    if (catId !== 'all') {
-      const idx = WEBSITE_TEMPLATES.findIndex((tpl) => tpl.category === catId);
-      if (idx !== -1) setActiveIndex(idx);
-    }
   };
 
   const handleTouchStart = (e) => {
@@ -86,32 +76,7 @@ export default function DesignGallery({
           <p className="section-lead">{t.gallery.lead}</p>
         </div>
 
-        {/* Category Quick-Jump Pills */}
-        <div
-          className="filter-pills filter-pills--center"
-          role="group"
-          aria-label={t.gallery.eyebrow}
-        >
-          {TEMPLATE_CATEGORIES.map((cat) => {
-            const isCurrent =
-              cat.id === 'all'
-                ? activeCategory === 'all'
-                : activeTemplate.category === cat.id;
-            return (
-              <button
-                key={cat.id}
-                type="button"
-                className={`filter-pill ${isCurrent ? 'filter-pill--active' : ''}`}
-                aria-pressed={isCurrent}
-                onClick={() => handleCategoryClick(cat.id)}
-              >
-                {t.gallery.categories[cat.id] || cat.label}
-              </button>
-            );
-          })}
-        </div>
-
-        {/* 3D Coverflow Stage */}
+        {/* Clean 3D Coverflow Carousel with Single Unified Bottom Control Dock */}
         <div
           className="coverflow"
           dir="ltr"
@@ -131,25 +96,6 @@ export default function DesignGallery({
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
-          {/* Side Prev/Next Floating Arrows */}
-          <button
-            type="button"
-            className="coverflow__arrow coverflow__arrow--prev"
-            aria-label="Previous design"
-            onClick={goPrev}
-          >
-            <ChevronLeft size={24} />
-          </button>
-
-          <button
-            type="button"
-            className="coverflow__arrow coverflow__arrow--next"
-            aria-label="Next design"
-            onClick={goNext}
-          >
-            <ChevronRight size={24} />
-          </button>
-
           <div className="coverflow__stage">
             {WEBSITE_TEMPLATES.map((template, idx) => {
               const offset = getCircularOffset(idx, activeIndex, total);
@@ -207,7 +153,6 @@ export default function DesignGallery({
                     )}
                   </div>
 
-                  {/* Card Footer Info (Full details on center, compact title on side peeks) */}
                   <div className="coverflow-card__body" dir={isRtl ? 'rtl' : 'ltr'}>
                     <div className="coverflow-card__meta-row">
                       <span className="template-card__cat-inline">{localizedCat}</span>
@@ -277,7 +222,7 @@ export default function DesignGallery({
             })}
           </div>
 
-          {/* Floating Bottom Control Pill Dock (Inspired by Reference!) */}
+          {/* Single Unified Floating Control Pill Dock */}
           <div className="coverflow__dock">
             <button
               type="button"
