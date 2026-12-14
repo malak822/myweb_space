@@ -193,7 +193,7 @@ export const WEBSITE_TEMPLATES = [
     image: '/images/template-pizza-tacos.jpg',
     description:
       'No need for paper menus! Customers simply scan a QR code at the table to immediately see real photos, ingredients, and prices of all your dishes (Pizza Viande Hachée 750 DA, Pizza Thon 650 DA, Tacos Poulet 550 DA).',
-    palette: ['#FFFDF9', '#1D1610', '#C83E2B'],
+    palette: ['#191B1E', '#FAF5EA', '#F5C531'],
     features: ['Visual Photo Menu (No Paper)', 'Clear Dish Prices & Sauces', '1-Click Order Basket', 'Dine-in QR & Delivery'],
     demo: {
       brand: 'Le Four & Tacos',
@@ -201,10 +201,10 @@ export const WEBSITE_TEMPLATES = [
       subcopy: 'Browse fresh pizzas and creamy grilled tacos directly by photo with clear prices—no paper menu required.',
       cta: 'Order Now',
       secondaryCta: 'Sauces & Extras',
-      accentBg: '#FFFDF9',
-      accentText: '#1D1610',
-      accentButton: '#C83E2B',
-      accentSoft: '#F9EFE1',
+      accentBg: '#FAF5EA',
+      accentText: '#191B1E',
+      accentButton: '#191B1E',
+      accentSoft: '#F6E8BE',
       items: [
         { name: 'Pizza Viande Hachée & Fromage', meta: 'Seasoned beef, double mozzarella & tomato sauce', price: '750 DA' },
         { name: 'Pizza Thon & Fromage', meta: 'Fresh tuna, melted mozzarella, peppers & olives', price: '650 DA' },
