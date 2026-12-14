@@ -1,4 +1,4 @@
-import { Check, ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { SERVICES } from '../data/services';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -18,7 +18,6 @@ export default function ServicesSection({ onSelectService }) {
             <em>{t.services.titleEm}</em>
             {t.services.titleEnd}
           </h2>
-          <p className="section-lead">{t.services.lead}</p>
         </div>
 
         <div className="services-grid">
@@ -31,36 +30,16 @@ export default function ServicesSection({ onSelectService }) {
                 </div>
 
                 <div className="service-card__body">
-                  <span className="service-card__sub">{localized.subtitle}</span>
                   <h3 className="service-card__title">{localized.title}</h3>
-                  <p className="service-card__desc">{localized.description}</p>
-
-                  <ul className="service-card__list">
-                    {localized.deliverables.map((item) => (
-                      <li key={item}>
-                        <Check size={16} aria-hidden="true" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div className="service-card__footer">
-                    <div className="service-card__tags">
-                      {localized.idealFor.slice(0, 2).map((tag) => (
-                        <span key={tag} className="mini-tag">
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                    <button
-                      type="button"
-                      className="btn btn--soft btn--sm"
-                      onClick={() => onSelectService(service.id, localized.title)}
-                    >
-                      {t.services.requestBtn}
-                      <ArrowUpRight size={15} aria-hidden="true" />
-                    </button>
-                  </div>
+                  <p className="service-card__desc">{localized.subtitle}</p>
+                  <button
+                    type="button"
+                    className="service-card__link"
+                    onClick={() => onSelectService(service.id, localized.title)}
+                  >
+                    {t.services.requestBtn}
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </button>
                 </div>
               </article>
             );

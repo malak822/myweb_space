@@ -116,7 +116,7 @@ export default function DesignGallery({
                     </div>
                   </div>
 
-                  <p className="template-card__desc">
+                  <p className="template-card__desc" style={{ marginBottom: '0.9rem', fontSize: '0.86rem' }}>
                     {localizedMeta?.description || template.description}
                   </p>
 

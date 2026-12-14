@@ -1,8 +1,5 @@
-import { Code2, Palette, Smartphone, MessageCircle } from 'lucide-react';
-import { CONTACT_CONFIG } from '../config/contactConfig';
+import { CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
-
-const PILLAR_ICONS = [Palette, Code2, Smartphone, MessageCircle];
 
 export default function AboutSection() {
   const { t } = useLanguage();
@@ -14,13 +11,9 @@ export default function AboutSection() {
           <div className="about-visual__frame">
             <img
               src="/images/studio-hero-craft.jpg"
-              alt="my.web_space minimalist developer desk showing clean web layout design"
+              alt="my.web_space minimalist developer desk"
               loading="lazy"
             />
-          </div>
-          <div className="about-visual__caption">
-            <code dir="ltr">{CONTACT_CONFIG.brandName}</code>
-            <span>{t.about.studioTag}</span>
           </div>
         </div>
 
@@ -35,25 +28,18 @@ export default function AboutSection() {
             {t.about.titleEnd}
           </h2>
           <p className="section-lead">{t.about.lead}</p>
-          <p style={{ color: 'var(--ink-secondary)', marginTop: '0.9rem' }}>{t.about.body}</p>
 
-          <div className="about-pillars">
-            {t.about.pillars.map((pillar, idx) => {
-              const Icon = PILLAR_ICONS[idx] || Code2;
-              return (
-                <article key={pillar.title} className="pillar-card">
-                  <div className="pillar-card__icon" aria-hidden="true">
-                    <Icon size={18} />
-                  </div>
-                  <h3>{pillar.title}</h3>
-                  <p>{pillar.desc}</p>
-                </article>
-              );
-            })}
-          </div>
+          <ul className="about-checklist">
+            {t.about.pillars.map((pillar) => (
+              <li key={pillar.title}>
+                <CheckCircle2 size={17} aria-hidden="true" />
+                <span>{pillar.title}</span>
+              </li>
+            ))}
+          </ul>
 
-          <a href="#gallery" className="btn btn--primary">
-            {t.about.cta}
+          <a href="#request" className="btn btn--primary btn--sm">
+            {t.nav.startProject}
           </a>
         </div>
       </div>

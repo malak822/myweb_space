@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import AudienceStrip from './components/AudienceStrip';
 import AboutSection from './components/AboutSection';
 import ServicesSection from './components/ServicesSection';
 import DesignGallery from './components/DesignGallery';
@@ -145,10 +144,6 @@ export default function App() {
           onSelectTemplate={handleSelectTemplate}
         />
 
-        <AudienceStrip onSelectCategory={setActiveCategory} />
-
-        <AboutSection />
-
         <ServicesSection onSelectService={handleSelectService} />
 
         <DesignGallery
@@ -160,6 +155,8 @@ export default function App() {
         />
 
         <HowItWorks />
+
+        <AboutSection />
 
         <ProjectRequestForm
           formData={formData}

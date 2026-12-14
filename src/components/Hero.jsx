@@ -17,8 +17,6 @@ export default function Hero({ onPreviewTemplate, onSelectTemplate, selectedTemp
 
   const activeCategoryLabel =
     t.gallery.categories[activeTemplate.category] || activeTemplate.categoryLabel;
-  const activeStyleTag =
-    t.gallery.templates[activeTemplate.id]?.styleTag || activeTemplate.styleTag;
 
   return (
     <section id="top" className="hero">
@@ -53,39 +51,11 @@ export default function Hero({ onPreviewTemplate, onSelectTemplate, selectedTemp
               {t.hero.ctaStart}
             </a>
           </div>
-
-          <div className="hero__highlights">
-            {t.hero.highlights.map((item) => (
-              <div key={item.title} className="hero__highlight-item">
-                <span className="hero__highlight-title">{item.title}</span>
-                <span className="hero__highlight-desc">{item.desc}</span>
-              </div>
-            ))}
-          </div>
         </div>
 
-        {/* Interactive Mini-Showcase of Real Templates */}
+        {/* Clean Frameless Interactive Preview */}
         <div className="hero-showcase" aria-label="Featured website design previews">
           <div className="hero-showcase__browser">
-            <div className="browser-bar" dir="ltr">
-              <div className="browser-dots" aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </div>
-              <div className="browser-url">{activeTemplate.id}.mywebspace.studio</div>
-              <span
-                style={{
-                  fontFamily: isRtl ? 'Cairo, sans-serif' : 'var(--font-mono)',
-                  fontSize: '0.7rem',
-                  color: 'var(--green-deep)',
-                  fontWeight: 700,
-                }}
-              >
-                {t.hero.livePreview}
-              </span>
-            </div>
-
             <div className="hero-showcase__stage">
               <img
                 src={activeTemplate.image}
@@ -97,9 +67,7 @@ export default function Hero({ onPreviewTemplate, onSelectTemplate, selectedTemp
             <div className="hero-showcase__footer">
               <div className="hero-showcase__info">
                 <strong>{activeTemplate.name}</strong>
-                <span>
-                  {activeCategoryLabel} • {activeStyleTag}
-                </span>
+                <span>{activeCategoryLabel}</span>
               </div>
               <div style={{ display: 'flex', gap: '0.45rem' }}>
                 <button
@@ -140,10 +108,7 @@ export default function Hero({ onPreviewTemplate, onSelectTemplate, selectedTemp
                 }`}
                 onClick={() => setActiveIndex(idx)}
               >
-                <span className="hero-showcase__tab-cat">
-                  {(t.gallery.categories[tpl.category] || tpl.categoryLabel).split(' ')[0]}
-                </span>
-                <span className="hero-showcase__tab-name">{tpl.name}</span>
+                {tpl.name}
               </button>
             ))}
           </div>
