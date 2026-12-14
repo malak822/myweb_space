@@ -301,9 +301,9 @@ export const WEBSITE_TEMPLATES = [
       accentButton: '#5B2333',
       accentSoft: '#F6E6E3',
       items: [
-        { name: 'Bouquet Fleurs Pastel', meta: 'Couleurs & parfum au choix (Vanille, Musc, Rose)', price: '3 200 DA' },
-        { name: 'Dragées Bougies (x20)', meta: 'Mariage, BAC & Fêtes • Étiquette prénom incluse', price: '5 800 DA' },
-        { name: 'Coffret Berceau Bébé', meta: 'Naissance / Baby Shower • Bleu, rose ou beige', price: '3 900 DA' },
+        { name: 'Bouquet Sac Fleurs', meta: 'Roses lilas & blanc • Couleurs & parfum au choix', price: '3 200 DA' },
+        { name: 'Ourson Roses & Cœur (Lot)', meta: 'Formes & dragées • Parfum au choix + emballage', price: '4 800 DA' },
+        { name: 'Duo Bubble & Rose', meta: 'Naissance / Baby Shower • Plateaux perles en plâtre', price: '2 900 DA' },
       ],
       highlightLabel: '100% cire parfumée • Choix de la forme, couleur, parfum et ruban',
     },
