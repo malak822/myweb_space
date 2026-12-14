@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="foodBg" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F9F4EC"/>
+    </linearGradient>
+    <linearGradient id="stageWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF7EE"/>
+      <stop offset="100%" stop-color="#F3E9D8"/>
+    </linearGradient>
+    <radialGradient id="crustGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#E7B36A"/>
+      <stop offset="93%" stop-color="#D49445"/>
+      <stop offset="100%" stop-color="#B9752B"/>
+    </radialGradient>
+    <linearGradient id="tacosWrap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6D8A4"/>
+      <stop offset="60%" stop-color="#E3B36C"/>
+      <stop offset="100%" stop-color="#C98E43"/>
+    </linearGradient>
+    <filter id="plateShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#2D1E10" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cardDrop" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1E1812" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#foodBg)"/>
+
+  <!-- Clean Modern Fast-Food Navbar -->
+  <rect width="960" height="62" fill="#FFFFFF"/>
+  <line x1="0" y1="62" x2="960" y2="62" stroke="#EFE6D8" stroke-width="1.5"/>
+  <rect x="40" y="17" width="28" height="28" rx="8" fill="#C83E2B"/>
+  <circle cx="54" cy="31" r="7" fill="#F8C858"/>
+  <text x="78" y="37" font-family="system-ui, sans-serif" font-weight="800" font-size="17.5" fill="#1D1610">Le Four <tspan fill="#C83E2B">&amp; Tacos</tspan></text>
+
+  <text x="352" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#C83E2B">Pizzas</text>
+  <text x="430" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#5A4D41">Tacos</text>
+  <text x="506" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#5A4D41">Burgers</text>
+  <text x="594" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#5A4D41">Boissons</text>
+
+  <rect x="782" y="15" width="138" height="32" rx="16" fill="#1D1610"/>
+  <text x="851" y="35" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Panier • 1 300 DA</text>
+
+  <!-- Compact Visual Ordering Headline -->
+  <text x="40" y="106" font-family="system-ui, sans-serif" font-weight="800" font-size="27" fill="#1D1610">Pizzas au Feu de Bois &amp; Tacos Grillés</text>
+  <text x="40" y="131" font-family="system-ui, sans-serif" font-size="13.5" fill="#6A5C4E">Choisissez directement en image — Commande rapide sur place ou livraison.</text>
+
+  <rect x="708" y="88" width="98" height="30" rx="15" fill="#FCEBE8" stroke="#F4C7BF"/>
+  <text x="757" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#B53220">Chaud 20 min</text>
+  <rect x="816" y="88" width="104" height="30" rx="15" fill="#EAF5EC" stroke="#C0E3C8"/>
+  <text x="868" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5" fill="#1B6436">Halal • Frais</text>
+
+  <!-- =========================================================
+       CARD 1: PIZZA VIANDE HACHÉE & FROMAGE (750 DA)
+       ========================================================= -->
+  <g filter="url(#cardDrop)">
+    <rect x="40" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#EFE6D8" stroke-width="1.5"/>
+  </g>
+  <rect x="54" y="170" width="252" height="206" rx="16" fill="url(#stageWarm)"/>
+
+  <rect x="66" y="182" width="76" height="22" rx="11" fill="#C83E2B"/>
+  <text x="104" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">BEST-SELLER</text>
+
+  <!-- Detailed Pizza Viande Hachée Illustration -->
+  <g filter="url(#plateShadow)">
+    <circle cx="180" cy="278" r="76" fill="url(#crustGrad)"/>
+    <circle cx="180" cy="278" r="64" fill="#C93A24"/>
+    <circle cx="180" cy="278" r="59" fill="#F7D57E"/>
+    <!-- Melted mozzarella patches -->
+    <circle cx="155" cy="256" r="14" fill="#FFF3CA"/>
+    <circle cx="204" cy="260" r="15" fill="#FFF3CA"/>
+    <circle cx="182" cy="306" r="16" fill="#FFF3CA"/>
+    <circle cx="152" cy="294" r="11" fill="#FFF3CA"/>
+    <!-- Seasoned Minced Beef (Viande Hachée) Crumbles -->
+    <circle cx="164" cy="248" r="7" fill="#6D391F"/>
+    <circle cx="196" cy="250" r="8" fill="#5D2F18"/>
+    <circle cx="212" cy="278" r="7.5" fill="#6D391F"/>
+    <circle cx="180" cy="278" r="8.5" fill="#5D2F18"/>
+    <circle cx="148" cy="280" r="7.5" fill="#6D391F"/>
+    <circle cx="166" cy="308" r="7" fill="#5D2F18"/>
+    <circle cx="200" cy="304" r="7.5" fill="#6D391F"/>
+    <circle cx="184" cy="258" r="5.5" fill="#7B4326"/>
+    <!-- Black Olives & Fresh Basil -->
+    <circle cx="156" cy="266" r="4.5" fill="#1F1D1B"/><circle cx="156" cy="266" r="1.8" fill="#F7D57E"/>
+    <circle cx="204" cy="292" r="4.5" fill="#1F1D1B"/><circle cx="204" cy="292" r="1.8" fill="#F7D57E"/>
+    <ellipse cx="180" cy="276" rx="10" ry="5" transform="rotate(-25 180 276)" fill="#2F8A47"/>
+    <ellipse cx="192" cy="268" rx="8" ry="4" transform="rotate(35 192 268)" fill="#3CA256"/>
+    <!-- Subtle slice lines -->
+    <line x1="180" y1="214" x2="180" y2="342" stroke="rgba(160,90,30,0.22)" stroke-width="1.2"/>
+    <line x1="116" y1="278" x2="244" y2="278" stroke="rgba(160,90,30,0.22)" stroke-width="1.2"/>
+  </g>
+
+  <!-- Card 1 Info -->
+  <text x="60" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#C83E2B">PIZZA • TAILLE L (32 CM)</text>
+  <text x="60" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="18.5" fill="#1D1610">Pizza Viande Hachée</text>
+  <text x="60" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5C4F43">Viande hachée épicée • Double fromage</text>
+  <text x="60" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#7D6F61">Sauce tomate maison • Olives &amp; basilic</text>
+
+  <line x1="60" y1="494" x2="300" y2="494" stroke="#F1E9DD" stroke-width="1.5"/>
+  <text x="60" y="528" font-family="system-ui, sans-serif" font-weight="900" font-size="21" fill="#1D1610">750 <tspan font-size="13.5" fill="#C83E2B">DA</tspan></text>
+  <rect x="196" y="505" width="106" height="36" rx="18" fill="#1D1610"/>
+  <text x="249" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander +</text>
+
+  <!-- =========================================================
+       CARD 2: PIZZA THON & FROMAGE (650 DA)
+       ========================================================= -->
+  <g filter="url(#cardDrop)">
+    <rect x="340" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#EFE6D8" stroke-width="1.5"/>
+  </g>
+  <rect x="354" y="170" width="252" height="206" rx="16" fill="url(#stageWarm)"/>
+
+  <rect x="366" y="182" width="68" height="22" rx="11" fill="#1D1610"/>
+  <text x="400" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">CLASSIQUE</text>
+
+  <!-- Detailed Pizza Thon Illustration -->
+  <g filter="url(#plateShadow)">
+    <circle cx="480" cy="278" r="76" fill="url(#crustGrad)"/>
+    <circle cx="480" cy="278" r="64" fill="#D1442B"/>
+    <circle cx="480" cy="278" r="59" fill="#FAE092"/>
+    <!-- Tuna Flakes (Thon) -->
+    <ellipse cx="458" cy="258" rx="12" ry="7" transform="rotate(-18 458 258)" fill="#D9987A"/>
+    <ellipse cx="504" cy="256" rx="13" ry="7" transform="rotate(20 504 256)" fill="#CC886A"/>
+    <ellipse cx="482" cy="284" rx="14" ry="8" transform="rotate(-10 482 284)" fill="#D9987A"/>
+    <ellipse cx="454" cy="296" rx="11" ry="6.5" transform="rotate(15 454 296)" fill="#CC886A"/>
+    <ellipse cx="508" cy="294" rx="12" ry="7" transform="rotate(-25 508 294)" fill="#D9987A"/>
+    <!-- Green Pepper Rings & Olives -->
+    <circle cx="478" cy="252" r="7" stroke="#2F8A47" stroke-width="2.5" fill="none"/>
+    <circle cx="456" cy="278" r="6.5" stroke="#2F8A47" stroke-width="2.5" fill="none"/>
+    <circle cx="496" cy="308" r="7" stroke="#2F8A47" stroke-width="2.5" fill="none"/>
+    <circle cx="470" cy="306" r="4.8" fill="#1F1D1B"/><circle cx="470" cy="306" r="1.9" fill="#FAE092"/>
+    <circle cx="512" cy="274" r="4.8" fill="#1F1D1B"/><circle cx="512" cy="274" r="1.9" fill="#FAE092"/>
+    <circle cx="448" cy="264" r="4.2" fill="#1F1D1B"/>
+    <!-- Subtle slice lines -->
+    <line x1="480" y1="214" x2="480" y2="342" stroke="rgba(160,90,30,0.22)" stroke-width="1.2"/>
+    <line x1="416" y1="278" x2="544" y2="278" stroke="rgba(160,90,30,0.22)" stroke-width="1.2"/>
+  </g>
+
+  <!-- Card 2 Info -->
+  <text x="360" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#C83E2B">PIZZA • TAILLE L (32 CM)</text>
+  <text x="360" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="18.5" fill="#1D1610">Pizza Thon &amp; Fromage</text>
+  <text x="360" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5C4F43">Thon frais • Mozzarella fondante</text>
+  <text x="360" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#7D6F61">Poivrons verts • Olives noires &amp; origan</text>
+
+  <line x1="360" y1="494" x2="600" y2="494" stroke="#F1E9DD" stroke-width="1.5"/>
+  <text x="360" y="528" font-family="system-ui, sans-serif" font-weight="900" font-size="21" fill="#1D1610">650 <tspan font-size="13.5" fill="#C83E2B">DA</tspan></text>
+  <rect x="496" y="505" width="106" height="36" rx="18" fill="#1D1610"/>
+  <text x="549" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander +</text>
+
+  <!-- =========================================================
+       CARD 3: TACOS POULET GRILLÉ (550 DA)
+       ========================================================= -->
+  <g filter="url(#cardDrop)">
+    <rect x="640" y="156" width="280" height="412" rx="22" fill="#FFFFFF" stroke="#EFE6D8" stroke-width="1.5"/>
+  </g>
+  <rect x="654" y="170" width="252" height="206" rx="16" fill="url(#stageWarm)"/>
+
+  <rect x="666" y="182" width="92" height="22" rx="11" fill="#1B6436"/>
+  <text x="712" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">PRIX TOP • 550 DA</text>
+
+  <!-- Detailed Grilled French Tacos + Golden Fries Illustration -->
+  <g filter="url(#plateShadow)">
+    <!-- Crispy Golden Fries behind Tacos -->
+    <rect x="794" y="218" width="11" height="46" rx="4" transform="rotate(14 794 218)" fill="#F3BE46"/>
+    <rect x="810" y="222" width="11" height="48" rx="4" transform="rotate(22 810 222)" fill="#E9AC35"/>
+    <rect x="778" y="216" width="11" height="44" rx="4" transform="rotate(5 778 216)" fill="#F8CD5C"/>
+    <!-- Main Grilled Folded French Tacos -->
+    <rect x="692" y="246" width="174" height="82" rx="24" transform="rotate(-6 779 287)" fill="url(#tacosWrap)" stroke="#B77B34" stroke-width="2"/>
+    <!-- Diagonal Panini Grill Marks -->
+    <line x1="718" y1="252" x2="736" y2="324" stroke="#8F551D" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="748" y1="248" x2="766" y2="320" stroke="#8F551D" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="778" y1="245" x2="796" y2="317" stroke="#8F551D" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="808" y1="242" x2="826" y2="314" stroke="#8F551D" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <!-- Creamy Cheese Sauce & Chicken peek at edge -->
+    <path d="M852 256 C868 264 868 296 854 306 C846 294 846 268 852 256 Z" fill="#FFF2B8"/>
+    <circle cx="856" cy="276" r="6" fill="#C46A28"/>
+    <circle cx="858" cy="290" r="5" fill="#328C48"/>
+    <!-- Small Dipping Sauce Cup -->
+    <ellipse cx="722" cy="336" rx="22" ry="10" fill="#FFFFFF" stroke="#E0D5C5" stroke-width="1.5"/>
+    <ellipse cx="722" cy="335" rx="16" ry="6.5" fill="#F29F3D"/>
+  </g>
+
+  <!-- Card 3 Info -->
+  <text x="660" y="404" font-family="monospace" font-size="10.5" font-weight="700" fill="#1B6436">TACOS • SIMPLE GRILLÉ</text>
+  <text x="660" y="430" font-family="system-ui, sans-serif" font-weight="800" font-size="18.5" fill="#1D1610">Tacos Poulet</text>
+  <text x="660" y="454" font-family="system-ui, sans-serif" font-size="12.5" fill="#5C4F43">Poulet mariné grillé • Frites maison</text>
+  <text x="660" y="474" font-family="system-ui, sans-serif" font-size="12" fill="#7D6F61">Sauce fromagère crémeuse • Algérienne</text>
+
+  <line x1="660" y1="494" x2="900" y2="494" stroke="#F1E9DD" stroke-width="1.5"/>
+  <text x="660" y="528" font-family="system-ui, sans-serif" font-weight="900" font-size="21" fill="#1D1610">550 <tspan font-size="13.5" fill="#1B6436">DA</tspan></text>
+  <rect x="796" y="505" width="106" height="36" rx="18" fill="#1D1610"/>
+  <text x="849" y="527" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">Commander +</text>
+</svg>

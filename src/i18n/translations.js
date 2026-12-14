@@ -152,6 +152,7 @@ export const TRANSLATIONS = {
         fashion: 'Fashion & Clothing',
         beauty: 'Nails & Beauty',
         gifts: 'Chocolates & Gifts',
+        restaurant: 'Pizza & Tacos',
       },
       customCta: 'Have another business (flowers, gold, superette, travel, gym, wedding hall, play park)? I build custom designs for any niche →',
       templates: {
@@ -194,6 +195,11 @@ export const TRANSLATIONS = {
           styleTag: 'Modern Café & Bistro',
           description:
             'Inviting restaurant and specialty café website with categorized interactive menus, dish highlights, opening hours, and direct table reservations.',
+        },
+        'le-four-tacos': {
+          styleTag: 'Pizzeria & Tacos (No Paper Menu)',
+          description:
+            'Visual fast-food ordering site showing Pizza Viande Hachée (750 DA), Pizza Thon (650 DA), and Tacos Poulet (550 DA) with photos and instant order.',
         },
         'cabinet-sante': {
           styleTag: 'Doctor & Medical Clinic',
@@ -585,6 +591,7 @@ export const TRANSLATIONS = {
         fashion: 'Mode & Vêtements',
         beauty: 'Onglerie & Beauté',
         gifts: 'Chocolats & Cadeaux',
+        restaurant: 'Pizza & Tacos',
       },
       customCta: 'Un autre domaine (fleurs, bijouterie or, supérette, voyage, salle de sport, salle des fêtes, parc de jeux) ? Je crée votre site sur mesure →',
       templates: {
@@ -627,6 +634,11 @@ export const TRANSLATIONS = {
           styleTag: 'Café & Bistro Moderne',
           description:
             'Site accueillant pour restaurants et cafés de spécialité avec menu interactif, plats signatures, horaires et réservation de table.',
+        },
+        'le-four-tacos': {
+          styleTag: 'Pizzeria & Tacos (Sans Menu Papier)',
+          description:
+            'Commande visuelle en 1 clic : Pizza Viande Hachée (750 DA), Pizza Thon (650 DA) et Tacos Poulet (550 DA) directement en photos avec prix.',
         },
         'cabinet-sante': {
           styleTag: 'Médecin & Cabinet Médical',
@@ -1018,6 +1030,7 @@ export const TRANSLATIONS = {
         fashion: 'متاجر ملابس',
         beauty: 'أظافر وتجميل',
         gifts: 'توزيعات شوكولاتة وهدايا',
+        restaurant: 'بيتزا وطاكوس',
       },
       customCta: 'لديك مجال آخر (زهور، ذهب، سوبيرات، سياحة، صالة رياضة، قاعة أعراس، حديقة ألعاب)؟ أطلب تصميماً خاصاً لمشروعك ←',
       templates: {
@@ -1060,6 +1073,11 @@ export const TRANSLATIONS = {
           styleTag: 'مقهى ومطعم عصري',
           description:
             'موقع جذاب للمطاعم والمقاهي المختصة مع قائمة طعام تفاعلية، أشهر الأطباق، أوقات العمل وحجز الطاولات.',
+        },
+        'le-four-tacos': {
+          styleTag: 'بيتزا وطاكوس (بدون ورقة Menu)',
+          description:
+            'موقع طلب مرئي بالصور والأسعار: بيتزا باللحم المفروم (750 دج)، بيتزا تونة (650 دج) وطاكوس بالدجاج (550 دج) بضغطة زر.',
         },
         'cabinet-sante': {
           styleTag: 'طبيب وعيادة طبية',

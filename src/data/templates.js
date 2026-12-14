@@ -6,6 +6,7 @@ export const TEMPLATE_CATEGORIES = [
   { id: 'fashion', label: 'Fashion & Clothing' },
   { id: 'beauty', label: 'Beauty & Nails' },
   { id: 'gifts', label: 'Chocolate Favors & Gifts' },
+  { id: 'restaurant', label: 'Pizza & Tacos' },
 ];
 
 export const WEBSITE_TEMPLATES = [
@@ -181,6 +182,35 @@ export const WEBSITE_TEMPLATES = [
         { name: 'Signature Celebration Coffret', meta: 'Personalized chocolates + keepsake box', price: '4 900 DA' },
       ],
       highlightLabel: 'Custom names, themes, Arabic/French printing available',
+    },
+  },
+  {
+    id: 'le-four-tacos',
+    name: 'Le Four & Tacos',
+    category: 'restaurant',
+    categoryLabel: 'Pizza & Tacos',
+    styleTag: 'Pizzeria & Tacos Visual Order',
+    image: '/images/template-pizza-tacos.svg',
+    description:
+      'Visual digital fast-food & pizzeria website—no paper menu needed! Customers browse appetizing photos of Pizza Viande Hachée, Pizza Thon, and Tacos Poulet with clear prices and 1-click ordering.',
+    palette: ['#FFFDF9', '#1D1610', '#C83E2B'],
+    features: ['Visual Photo Menu (No Paper)', 'Clear Dish Prices & Sauces', '1-Click Order Basket', 'Dine-in QR & Delivery'],
+    demo: {
+      brand: 'Le Four & Tacos',
+      tagline: 'Wood-Fired Pizzas & Grilled Tacos — Order Visually',
+      subcopy: 'Browse fresh pizzas and creamy grilled tacos directly by photo with clear prices—no paper menu required.',
+      cta: 'Order Now',
+      secondaryCta: 'Sauces & Extras',
+      accentBg: '#FFFDF9',
+      accentText: '#1D1610',
+      accentButton: '#C83E2B',
+      accentSoft: '#F9EFE1',
+      items: [
+        { name: 'Pizza Viande Hachée & Fromage', meta: 'Seasoned beef, double mozzarella & tomato sauce', price: '750 DA' },
+        { name: 'Pizza Thon & Fromage', meta: 'Fresh tuna, melted mozzarella, peppers & olives', price: '650 DA' },
+        { name: 'Tacos Poulet Grillé', meta: 'Marinated chicken, fries & creamy cheese sauce', price: '550 DA' },
+      ],
+      highlightLabel: 'Hot in 20 min • Digital QR menu + direct delivery ordering',
     },
   },
 ];
