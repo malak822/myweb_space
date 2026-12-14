@@ -76,12 +76,16 @@ button {
 }
 
 .section {
-  padding-block: clamp(4.25rem, 7.5vw, 6.75rem);
+  padding-block: clamp(5rem, 8.5vw, 7.75rem);
 }
 
 .section--subtle {
   background-color: var(--bg-subtle);
   border-block: 1px solid var(--border-light);
+}
+
+.section--light-soft {
+  background-color: #ffffff;
 }
 
 .section--dark {
@@ -425,10 +429,10 @@ button {
 .hero {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(3rem, 6vw, 5.25rem) clamp(3.5rem, 6vw, 5.5rem);
+  padding-block: clamp(3.75rem, 7vw, 6rem) clamp(4.5rem, 7.5vw, 6.5rem);
   background:
-    radial-gradient(circle at 84% 18%, rgba(74, 222, 128, 0.18), transparent 44%),
-    radial-gradient(circle at 12% 82%, rgba(220, 252, 231, 0.85), transparent 46%),
+    radial-gradient(circle at 86% 14%, rgba(74, 222, 128, 0.11), transparent 40%),
+    radial-gradient(circle at 8% 85%, rgba(240, 253, 244, 0.9), transparent 44%),
     #ffffff;
 }
 
@@ -517,10 +521,10 @@ button {
 /* Interactive Hero Showcase */
 .hero-showcase {
   position: relative;
-  background: var(--bg-subtle);
+  background: #ffffff;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 1.15rem;
+  padding: 0.95rem;
   box-shadow: var(--shadow-md);
 }
 
@@ -781,15 +785,14 @@ button {
 .about-pillars {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-block: 1.75rem 2rem;
+  gap: 1.5rem 1.75rem;
+  margin-block: 2rem 2.25rem;
 }
 
 .pillar-card {
-  padding: 1.15rem;
-  border-radius: var(--radius-md);
-  background: var(--bg-subtle);
-  border: 1px solid var(--border-light);
+  padding: 0.25rem 0;
+  background: transparent;
+  border: none;
 }
 
 .pillar-card__icon {
@@ -1034,7 +1037,7 @@ button {
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.75rem;
+  gap: 2.15rem;
 }
 
 @media (max-width: 1080px) {
@@ -1053,16 +1056,16 @@ button {
   display: flex;
   flex-direction: column;
   background: #ffffff;
-  border: 1.5px solid var(--border-light);
+  border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: var(--shadow-xs);
+  box-shadow: var(--shadow-sm);
   transition: border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .template-card--selected {
   border-color: var(--green-mid);
-  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.28), var(--shadow-md);
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.22), var(--shadow-md);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1078,7 +1081,7 @@ button {
 
 .template-card__preview {
   position: relative;
-  background: var(--bg-subtle);
+  background: #f5f7f6;
   border-bottom: 1px solid var(--border-light);
 }
 
@@ -1087,6 +1090,17 @@ button {
   aspect-ratio: 16 / 10;
   overflow: hidden;
   cursor: pointer;
+}
+
+.template-card__cat-inline {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--green-deep);
+  background: var(--green-mist);
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.55rem;
 }
 
 .template-card__image-wrap img {
@@ -1199,12 +1213,12 @@ button {
 }
 
 /* =========================================================
-   HOW IT WORKS
+   HOW IT WORKS — AIRY LIGHT MINIMALIST
    ========================================================= */
 .process-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.35rem;
+  gap: 1.75rem;
 }
 
 @media (max-width: 960px) {
@@ -1220,45 +1234,46 @@ button {
 }
 
 .process-card {
-  padding: 1.6rem;
+  padding: 1.75rem 1.5rem;
   border-radius: var(--radius-lg);
-  background: var(--bg-dark-elevated);
-  border: 1px solid var(--border-dark);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.7rem;
 }
 
 .process-card__num {
   font-family: var(--font-mono);
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--green-soft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--green-vibrant);
 }
 
 .process-card__title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--ink-primary);
 }
 
 .process-card__desc {
   margin: 0;
   font-size: 0.9rem;
-  color: var(--ink-on-dark-muted);
-  line-height: 1.6;
+  color: var(--ink-secondary);
+  line-height: 1.65;
 }
 
-/* Payment & Deposit Policy Banner — Refined Gold Frame */
+/* Payment & Deposit Policy Banner — Airy Warm Ivory + Refined Gold Border */
 .payment-banner {
-  margin-top: 1.5rem;
-  padding: 1.5rem 1.7rem;
+  margin-top: 2.25rem;
+  padding: 1.65rem 1.9rem;
   border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, rgba(212, 175, 95, 0.14), rgba(23, 28, 24, 0.96));
+  background: linear-gradient(135deg, #fffdf7 0%, #fbf6e8 100%);
   border: 1.5px solid #d4af5f;
-  box-shadow: 0 0 0 1px rgba(212, 175, 95, 0.25), 0 12px 32px rgba(212, 175, 95, 0.12);
+  box-shadow: 0 10px 30px rgba(212, 175, 95, 0.12);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1269,17 +1284,17 @@ button {
 .payment-banner__main {
   display: flex;
   align-items: flex-start;
-  gap: 1rem;
+  gap: 1.1rem;
   max-width: 670px;
 }
 
 .payment-banner__icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: rgba(212, 175, 95, 0.16);
-  border: 1px solid rgba(212, 175, 95, 0.55);
-  color: #e6c67c;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #fef8e7;
+  border: 1px solid #e4c67d;
+  color: #a67c24;
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -1289,22 +1304,22 @@ button {
   display: inline-block;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #e6c67c;
+  color: #9e751f;
   margin-bottom: 0.25rem;
 }
 
 .payment-banner__title {
   margin: 0 0 0.35rem;
   font-family: var(--font-display);
-  font-size: 1.14rem;
+  font-size: 1.16rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--ink-primary);
 }
 
 .payment-banner__desc {
   margin: 0;
-  font-size: 0.9rem;
-  color: #d6dcd7;
+  font-size: 0.92rem;
+  color: #544d3e;
   line-height: 1.65;
 }
 
@@ -1319,7 +1334,7 @@ button {
   align-items: center;
   gap: 0.4rem;
   font-size: 0.8rem;
-  color: #e6c67c;
+  color: #8c681c;
   font-weight: 600;
 }
 
@@ -1330,22 +1345,21 @@ button {
 }
 
 .payment-pill {
-  padding: 0.44rem 0.9rem;
+  padding: 0.46rem 0.95rem;
   border-radius: var(--radius-pill);
-  background: rgba(212, 175, 95, 0.14);
-  border: 1px solid rgba(212, 175, 95, 0.5);
-  color: #fff6df;
+  background: #ffffff;
+  border: 1.5px solid #d4af5f;
+  color: #5c4310;
   font-size: 0.82rem;
   font-weight: 700;
 }
 
 .summary-payment-note {
   padding: 0.85rem 0.95rem;
-  border-radius: 12px;
-  background: linear-gradient(135deg, rgba(212, 175, 95, 0.13), rgba(212, 175, 95, 0.04));
+  border-radius: 14px;
+  background: #fffdf6;
   border: 1.5px solid #d4af5f;
-  box-shadow: 0 4px 16px rgba(212, 175, 95, 0.1);
-  margin-bottom: 1rem;
+  margin-bottom: 1.1rem;
 }
 
 .summary-payment-note__title {
@@ -1354,7 +1368,7 @@ button {
   gap: 0.45rem;
   font-size: 0.83rem;
   font-weight: 700;
-  color: #f3d796;
+  color: #7c5c16;
   margin-bottom: 0.45rem;
 }
 
@@ -1367,11 +1381,11 @@ button {
 .summary-payment-note__pills span {
   font-size: 0.74rem;
   font-weight: 700;
-  padding: 0.22rem 0.6rem;
+  padding: 0.22rem 0.62rem;
   border-radius: var(--radius-pill);
-  background: rgba(212, 175, 95, 0.16);
-  border: 1px solid rgba(212, 175, 95, 0.4);
-  color: #fff5db;
+  background: #ffffff;
+  border: 1px solid #dfbe72;
+  color: #634811;
 }
 
 /* =========================================================
@@ -1917,16 +1931,18 @@ dialog::backdrop {
   object-fit: cover;
 }
 
-/* Summary Side Panel */
+/* Summary Side Panel — Bright, Airy Elevated White Card */
 .summary-panel {
   position: sticky;
   top: calc(var(--nav-height) + 1.25rem);
   max-height: calc(100dvh - var(--nav-height) - 2rem);
   overflow-y: auto;
-  background: var(--bg-dark);
-  color: var(--ink-on-dark);
+  background: #ffffff;
+  color: var(--ink-primary);
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--green-mid);
   border-radius: var(--radius-lg);
-  padding: 1.5rem;
+  padding: 1.65rem;
   box-shadow: var(--shadow-md);
 }
 
@@ -1939,18 +1955,19 @@ dialog::backdrop {
 
 .summary-panel__eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.76rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--green-soft);
+  letter-spacing: 0.06em;
+  color: var(--green-deep);
 }
 
 .summary-panel__preview {
   border-radius: 14px;
   overflow: hidden;
-  border: 1px solid var(--border-dark);
+  border: 1px solid var(--border-light);
   margin-bottom: 1.15rem;
-  background: var(--bg-dark-elevated);
+  background: var(--bg-subtle);
 }
 
 .summary-panel__preview img {
@@ -1960,11 +1977,14 @@ dialog::backdrop {
 }
 
 .summary-panel__preview-caption {
-  padding: 0.7rem 0.9rem;
+  padding: 0.7rem 0.95rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  background: #ffffff;
 }
 
 .summary-list {
@@ -1972,8 +1992,8 @@ dialog::backdrop {
   flex-direction: column;
   gap: 0.7rem;
   padding-block: 1rem;
-  border-block: 1px solid var(--border-dark);
-  margin-bottom: 1.25rem;
+  border-block: 1px solid var(--border-light);
+  margin-bottom: 1.15rem;
   font-size: 0.88rem;
 }
 
@@ -1984,12 +2004,12 @@ dialog::backdrop {
 }
 
 .summary-row span:first-child {
-  color: var(--ink-on-dark-muted);
+  color: var(--ink-muted);
 }
 
 .summary-row strong {
   text-align: right;
-  color: #ffffff;
+  color: var(--ink-primary);
   font-weight: 600;
 }
 
@@ -2004,10 +2024,10 @@ dialog::backdrop {
 }
 
 .summary-note {
-  margin: 0.9rem 0 0;
+  margin: 0.95rem 0 0;
   font-size: 0.78rem;
-  color: var(--ink-on-dark-muted);
-  line-height: 1.55;
+  color: var(--ink-muted);
+  line-height: 1.6;
 }
 
 .status-banner {
@@ -2019,15 +2039,15 @@ dialog::backdrop {
 }
 
 .status-banner--success {
-  background: rgba(130, 173, 140, 0.16);
-  border: 1px solid rgba(130, 173, 140, 0.4);
-  color: #e4f4e8;
+  background: var(--success-bg);
+  border: 1px solid var(--green-border);
+  color: var(--success-text);
 }
 
 .status-banner--error {
-  background: rgba(240, 68, 56, 0.16);
-  border: 1px solid rgba(240, 68, 56, 0.45);
-  color: #ffd9d6;
+  background: var(--error-bg);
+  border: 1px solid var(--error-border);
+  color: var(--error-text);
 }
 
 /* =========================================================

@@ -67,15 +67,6 @@ export default function DesignGallery({
                 className={`template-card ${isSelected ? 'template-card--selected' : ''}`}
               >
                 <div className="template-card__preview">
-                  <div className="browser-bar" dir="ltr">
-                    <div className="browser-dots" aria-hidden="true">
-                      <span />
-                      <span />
-                      <span />
-                    </div>
-                    <span className="browser-url">{template.id}.mywebspace.studio</span>
-                  </div>
-
                   <div
                     className="template-card__image-wrap"
                     onClick={() => onPreviewTemplate(template)}
@@ -94,7 +85,6 @@ export default function DesignGallery({
                       alt={`${template.name} — ${localizedCat}`}
                       loading="lazy"
                     />
-                    <span className="template-card__badge">{localizedCat}</span>
                     {isSelected && (
                       <span className="template-card__selected-flag">
                         <Check size={13} aria-hidden="true" />
@@ -105,6 +95,9 @@ export default function DesignGallery({
                 </div>
 
                 <div className="template-card__body">
+                  <div>
+                    <span className="template-card__cat-inline">{localizedCat}</span>
+                  </div>
                   <div className="template-card__top">
                     <div>
                       <h3 className="template-card__title">{template.name}</h3>

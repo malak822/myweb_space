@@ -21,7 +21,7 @@ export default function ContactFooter() {
 
   return (
     <>
-      <section id="contact" className="section">
+      <section id="contact" className="section section--subtle">
         <div className="container">
           <div className="section-header">
             <span className="eyebrow">

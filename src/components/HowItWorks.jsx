@@ -7,7 +7,7 @@ export default function HowItWorks() {
   const payment = t.process.paymentBanner;
 
   return (
-    <section id="process" className="section section--dark">
+    <section id="process" className="section section--subtle">
       <div className="container">
         <div
           style={{
@@ -20,14 +20,7 @@ export default function HowItWorks() {
           }}
         >
           <div className="section-header" style={{ marginBottom: 0 }}>
-            <span
-              className="eyebrow"
-              style={{
-                background: 'rgba(130, 173, 140, 0.14)',
-                borderColor: 'rgba(130, 173, 140, 0.35)',
-                color: '#b7dec0',
-              }}
-            >
+            <span className="eyebrow">
               <span className="eyebrow-dot" aria-hidden="true" />
               {t.process.eyebrow}
             </span>
@@ -39,7 +32,7 @@ export default function HowItWorks() {
             <p className="section-lead">{t.process.lead}</p>
           </div>
 
-          <a href="#request" className="btn btn--ghost-dark">
+          <a href="#request" className="btn btn--outline">
             {t.process.cta}
             <DirectionalArrow size={16} aria-hidden="true" />
           </a>
@@ -57,7 +50,7 @@ export default function HowItWorks() {
           ))}
         </div>
 
-        {/* Transparent Deposit & Payment Methods Banner */}
+        {/* Light, Airy Gold-Bordered Payment & Deposit Banner */}
         <div className="payment-banner">
           <div className="payment-banner__main">
             <div className="payment-banner__icon" aria-hidden="true">

@@ -48,11 +48,8 @@ export default function Hero({ onPreviewTemplate, onSelectTemplate, selectedTemp
               {t.hero.ctaExplore}
               <DirectionalArrow size={17} aria-hidden="true" />
             </a>
-            <a href="#gallery" className="btn btn--soft">
-              <Sparkles size={16} aria-hidden="true" />
-              {t.hero.ctaChoose}
-            </a>
             <a href="#request" className="btn btn--outline">
+              <Sparkles size={16} aria-hidden="true" />
               {t.hero.ctaStart}
             </a>
           </div>

@@ -353,7 +353,7 @@ export default function ProjectRequestForm({
     : '';
 
   return (
-    <section id="request" className="section section--subtle">
+    <section id="request" className="section">
       <div className="container">
         <div className="section-header">
           <span className="eyebrow">
@@ -746,7 +746,7 @@ export default function ProjectRequestForm({
                 style={{
                   fontFamily: 'var(--font-mono)',
                   fontSize: '0.74rem',
-                  color: '#b7dec0',
+                  color: 'var(--ink-muted)',
                 }}
               >
                 {CONTACT_CONFIG.brandName}
@@ -809,7 +809,7 @@ export default function ProjectRequestForm({
               </div>
               <div className="summary-row">
                 <span>{r.summaryImageCard}</span>
-                <strong style={{ color: 'var(--green-soft)' }}>
+                <strong style={{ color: 'var(--green-deep)' }}>
                   {referencePreviewUrl ? r.summaryImageBoth : r.summaryImageTemplate}
                 </strong>
               </div>
@@ -840,7 +840,7 @@ export default function ProjectRequestForm({
 
               <button
                 type="button"
-                className="btn btn--ghost-dark"
+                className="btn btn--primary"
                 onClick={handleSendEmail}
               >
                 <Mail size={16} aria-hidden="true" />
@@ -850,7 +850,7 @@ export default function ProjectRequestForm({
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.55rem' }}>
                 <button
                   type="button"
-                  className="btn btn--ghost-dark btn--sm"
+                  className="btn btn--outline btn--sm"
                   onClick={() => downloadVisualOrderCard(false)}
                 >
                   <Download size={14} aria-hidden="true" />
@@ -858,7 +858,7 @@ export default function ProjectRequestForm({
                 </button>
                 <button
                   type="button"
-                  className="btn btn--ghost-dark btn--sm"
+                  className="btn btn--outline btn--sm"
                   onClick={handleCopyBrief}
                 >
                   {copied ? (
@@ -909,13 +909,13 @@ export default function ProjectRequestForm({
                 href={`https://t.me/${CONTACT_CONFIG.telegramUsername}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ color: '#b7dec0', textDecoration: 'underline', marginInlineEnd: '0.6rem' }}
+                style={{ color: 'var(--green-deep)', textDecoration: 'underline', marginInlineEnd: '0.6rem' }}
               >
                 {r.telegramWeb} <ExternalLink size={11} style={{ display: 'inline' }} />
               </a>
               <a
                 href={`mailto:${CONTACT_CONFIG.email}`}
-                style={{ color: '#b7dec0', textDecoration: 'underline' }}
+                style={{ color: 'var(--green-deep)', textDecoration: 'underline' }}
               >
                 {r.defaultMailApp}
               </a>
