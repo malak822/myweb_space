@@ -25,10 +25,15 @@ const CATEGORY_TO_INDEX = {
   gaming: '8',
   fitness: '9',
   events: '10',
+  jewelry: '11',
   beauty: '12',
   fashion: '13',
+  handmade: '14',
   restaurant: '15',
   candles: '16',
+  cars: '17',
+  realestate: '18',
+  school: '19',
 };
 
 export default function App() {
@@ -41,7 +46,12 @@ export default function App() {
     let savedTemplateId = 'sucre-creme';
     try {
       const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored && (stored === 'custom' || WEBSITE_TEMPLATES.some((tpl) => tpl.id === stored))) {
+      if (
+        stored &&
+        (stored === 'custom' ||
+          stored.startsWith('custom:') ||
+          WEBSITE_TEMPLATES.some((tpl) => tpl.id === stored))
+      ) {
         savedTemplateId = stored;
       }
     } catch {
@@ -113,9 +123,18 @@ export default function App() {
 
   const handleChangeTemplateId = (templateId) => {
     const found = WEBSITE_TEMPLATES.find((tpl) => tpl.id === templateId);
+    const customCategoryKey = templateId.startsWith('custom:')
+      ? templateId.slice('custom:'.length)
+      : null;
+
     setFormData((prev) => ({
       ...prev,
       templateId,
+      categoryIndex: found
+        ? CATEGORY_TO_INDEX[found.category] ?? prev.categoryIndex
+        : customCategoryKey && CATEGORY_TO_INDEX[customCategoryKey] !== undefined
+          ? CATEGORY_TO_INDEX[customCategoryKey]
+          : prev.categoryIndex,
       colors: found
         ? {
             background: found.palette[0],

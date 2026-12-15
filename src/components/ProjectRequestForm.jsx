@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Send,
   Mail,
@@ -13,6 +13,8 @@ import {
   ShieldCheck,
   SlidersHorizontal,
   ChevronDown,
+  ZoomIn,
+  X,
 } from 'lucide-react';
 import { WEBSITE_TEMPLATES } from '../data/templates';
 import { SERVICES } from '../data/services';
@@ -33,10 +35,13 @@ export default function ProjectRequestForm({
   const { t } = useLanguage();
   const formRef = useRef(null);
   const fileInputRef = useRef(null);
+  const lightboxRef = useRef(null);
+  const lightboxDownOnBackdrop = useRef(false);
 
   const [touched, setTouched] = useState({});
   const [submitAttempted, setSubmitAttempted] = useState(false);
   const [showAdvanced, setShowAdvanced] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
   const [referenceFile, setReferenceFile] = useState(null);
   const [referencePreviewUrl, setReferencePreviewUrl] = useState('');
   const [isSending, setIsSending] = useState(false);
@@ -44,6 +49,21 @@ export default function ProjectRequestForm({
   const [copied, setCopied] = useState(false);
 
   const r = t.request;
+
+  const selectedCustomNiche =
+    !selectedTemplate && formData.templateId?.startsWith('custom:')
+      ? r.customNiches?.find((n) => n.id === formData.templateId) || null
+      : null;
+
+  useEffect(() => {
+    const dialog = lightboxRef.current;
+    if (!dialog) return;
+    if (lightboxOpen && selectedTemplate) {
+      if (!dialog.open) dialog.showModal();
+    } else if (dialog.open) {
+      dialog.close();
+    }
+  }, [lightboxOpen, selectedTemplate]);
 
   const localizedServiceTitle =
     t.services.items[formData.serviceId]?.title || formData.serviceId;
@@ -297,7 +317,9 @@ export default function ProjectRequestForm({
     setStatusMessage(null);
 
     const payloadData = buildOrderPayloadData();
-    const templateLabel = selectedTemplate ? selectedTemplate.name : r.customBannerTitle;
+    const templateLabel = selectedTemplate
+      ? selectedTemplate.name
+      : selectedCustomNiche?.label || r.customBannerTitle;
     const subject = `New Website Request: ${formData.businessName} (${templateLabel})`;
     const body = buildFormattedOrderMessage({
       formData: payloadData,
@@ -382,15 +404,26 @@ export default function ProjectRequestForm({
             {r.eyebrow}
           </h3>
 
-          {/* 1. Selected Design Strip + Quick Inline Switcher */}
+          {/* 1. Selected Design Strip + Clickable Image Preview + Expanded Switcher */}
           <div className="request-selected-bar">
             <div className="request-selected-bar__info">
               {selectedTemplate ? (
-                <img
-                  src={selectedTemplate.image}
-                  alt={selectedTemplate.name}
-                  className="request-selected-bar__thumb"
-                />
+                <button
+                  type="button"
+                  className="request-selected-bar__thumb-btn"
+                  aria-label={r.viewImageLabel}
+                  title={r.viewImageLabel}
+                  onClick={() => setLightboxOpen(true)}
+                >
+                  <img
+                    src={selectedTemplate.image}
+                    alt={selectedTemplate.name}
+                    className="request-selected-bar__thumb"
+                  />
+                  <span className="request-selected-bar__zoom" aria-hidden="true">
+                    <ZoomIn size={15} />
+                  </span>
+                </button>
               ) : (
                 <div className="request-selected-bar__thumb request-selected-bar__thumb--custom">
                   <Sparkles size={22} aria-hidden="true" />
@@ -402,7 +435,9 @@ export default function ProjectRequestForm({
                   {selectedTemplate ? r.selectedBannerEyebrow : r.customBannerEyebrow}
                 </span>
                 <p className="request-selected-bar__title">
-                  {selectedTemplate ? selectedTemplate.name : r.customBannerTitle}
+                  {selectedTemplate
+                    ? selectedTemplate.name
+                    : selectedCustomNiche?.label || r.customBannerTitle}
                 </p>
                 {selectedTemplate && (
                   <span className="request-selected-bar__cat">
@@ -423,12 +458,21 @@ export default function ProjectRequestForm({
                 value={formData.templateId}
                 onChange={(e) => onChangeTemplateId(e.target.value)}
               >
-                <option value="custom">{r.templateCustomOpt}</option>
-                {WEBSITE_TEMPLATES.map((tpl) => (
-                  <option key={tpl.id} value={tpl.id}>
-                    {tpl.name} — {t.gallery.categories[tpl.category] || tpl.categoryLabel}
-                  </option>
-                ))}
+                <optgroup label={r.galleryGroupLabel}>
+                  {WEBSITE_TEMPLATES.map((tpl) => (
+                    <option key={tpl.id} value={tpl.id}>
+                      {tpl.name} — {t.gallery.categories[tpl.category] || tpl.categoryLabel}
+                    </option>
+                  ))}
+                </optgroup>
+                <optgroup label={r.customGroupLabel}>
+                  {(r.customNiches || []).map((niche) => (
+                    <option key={niche.id} value={niche.id}>
+                      {niche.label}
+                    </option>
+                  ))}
+                  <option value="custom">{r.templateCustomOpt}</option>
+                </optgroup>
               </select>
             </div>
           </div>
@@ -861,6 +905,42 @@ export default function ProjectRequestForm({
           </div>
         </form>
       </div>
+
+      {/* Pure Image-Only Lightbox Dialog */}
+      <dialog
+        ref={lightboxRef}
+        className="image-lightbox"
+        closedby="any"
+        aria-label={selectedTemplate?.name || r.selectedBannerEyebrow}
+        onClose={() => setLightboxOpen(false)}
+        onPointerDown={(e) => {
+          lightboxDownOnBackdrop.current = e.target === lightboxRef.current;
+        }}
+        onPointerUp={(e) => {
+          if (lightboxDownOnBackdrop.current && e.target === lightboxRef.current) {
+            setLightboxOpen(false);
+          }
+          lightboxDownOnBackdrop.current = false;
+        }}
+      >
+        {selectedTemplate && (
+          <div className="image-lightbox__inner">
+            <button
+              type="button"
+              className="image-lightbox__close"
+              aria-label={t.demo.closeLabel}
+              onClick={() => setLightboxOpen(false)}
+            >
+              <X size={20} aria-hidden="true" />
+            </button>
+            <img
+              src={selectedTemplate.image}
+              alt={selectedTemplate.name}
+              className="image-lightbox__img"
+            />
+          </div>
+        )}
+      </dialog>
     </section>
   );
 }
