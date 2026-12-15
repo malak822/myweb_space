@@ -604,9 +604,12 @@ export default function ProjectRequestForm({
           </div>
 
           {isOtherCategorySelected && (
-            <div className="field">
-              <label htmlFor="req-custom-category">
-                {r.customCategoryLabel} <span aria-hidden="true">*</span>
+            <div className="field custom-category-highlight">
+              <label htmlFor="req-custom-category" className="custom-category-highlight__label">
+                <Sparkles size={15} aria-hidden="true" />
+                <span>
+                  {r.customCategoryLabel} <span aria-hidden="true">*</span>
+                </span>
               </label>
               <input
                 id="req-custom-category"

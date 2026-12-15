@@ -1997,6 +1997,33 @@ dialog::backdrop {
   margin-bottom: 1rem;
 }
 
+/* Highlighted Golden-Yellow Box for Custom "Other Project" Category */
+.custom-category-highlight {
+  padding: 0.95rem 1.05rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 2px solid #f59e0b;
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.16);
+}
+
+.custom-category-highlight__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: #92400e !important;
+  font-weight: 700 !important;
+}
+
+.custom-category-highlight input[type='text'] {
+  background: #ffffff;
+  border-color: #f59e0b;
+}
+
+.custom-category-highlight input[type='text']:focus {
+  border-color: #d97706;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+}
+
 .request-note-field textarea {
   min-height: 82px;
 }

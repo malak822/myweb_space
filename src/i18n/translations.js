@@ -426,7 +426,7 @@ export const TRANSLATIONS = {
         'Car Sales & Rental',
         'Real Estate Agency',
         'School / Training Center',
-        'Personal Brand / Other Business',
+        '✦ Other Business (Write my project)',
       ],
       featuresList: [
         { id: 'ecommerce', label: 'Online Store & Cart' },
@@ -903,7 +903,7 @@ export const TRANSLATIONS = {
         'Vente & Location de Voitures',
         'Agence Immobilière',
         'École / Centre de Formation',
-        'Marque Personnelle / Autre activité',
+        '✦ Autre activité (écrire mon projet)',
       ],
       featuresList: [
         { id: 'ecommerce', label: 'Boutique en ligne & Panier' },
@@ -1380,7 +1380,7 @@ export const TRANSLATIONS = {
         'بيع وكراء السيارات',
         'وكالة عقارية',
         'مدرسة / مركز تدريب',
-        'علامة شخصية / مشروع آخر',
+        '✦ مشروع آخر (اكتب مجال مشروعك)',
       ],
       featuresList: [
         { id: 'ecommerce', label: 'متجر إلكتروني وسلة شراء' },
