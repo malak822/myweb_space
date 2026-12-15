@@ -26,16 +26,28 @@ export default function Navbar({ selectedTemplate }) {
     <>
       <header className="navbar">
         <div className="container navbar__inner">
-          <a href="#top" className="brand-mark" aria-label="my.web_space Home" dir="ltr">
-            <img
-              src="/images/brand-logo.jpg"
-              alt="my.web_space logo"
-              className="brand-mark__logo"
-            />
-            <span>
-              my.web_<span className="brand-mark__accent">space</span>
-            </span>
-          </a>
+          <div className="navbar__brand-group">
+            <button
+              type="button"
+              className="navbar__toggle"
+              aria-label={mobileOpen ? t.nav.closeMenu : t.nav.openMenu}
+              aria-expanded={mobileOpen}
+              onClick={() => setMobileOpen((prev) => !prev)}
+            >
+              {mobileOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
+
+            <a href="#top" className="brand-mark" aria-label="my.web_space Home" dir="ltr">
+              <img
+                src="/images/brand-logo.jpg"
+                alt="my.web_space logo"
+                className="brand-mark__logo"
+              />
+              <span>
+                my.web_<span className="brand-mark__accent">space</span>
+              </span>
+            </a>
+          </div>
 
           <nav aria-label="Primary navigation">
             <ul className="navbar__links">
@@ -79,16 +91,6 @@ export default function Navbar({ selectedTemplate }) {
               {t.nav.startProject}
               <DirectionalArrow size={15} aria-hidden="true" />
             </a>
-
-            <button
-              type="button"
-              className="navbar__toggle"
-              aria-label={mobileOpen ? t.nav.closeMenu : t.nav.openMenu}
-              aria-expanded={mobileOpen}
-              onClick={() => setMobileOpen((prev) => !prev)}
-            >
-              {mobileOpen ? <X size={20} /> : <Menu size={20} />}
-            </button>
           </div>
         </div>
       </header>
