@@ -11,6 +11,8 @@ import {
   Sparkles,
   ExternalLink,
   ShieldCheck,
+  SlidersHorizontal,
+  ChevronDown,
 } from 'lucide-react';
 import { WEBSITE_TEMPLATES } from '../data/templates';
 import { SERVICES } from '../data/services';
@@ -34,6 +36,7 @@ export default function ProjectRequestForm({
 
   const [touched, setTouched] = useState({});
   const [submitAttempted, setSubmitAttempted] = useState(false);
+  const [showAdvanced, setShowAdvanced] = useState(false);
   const [referenceFile, setReferenceFile] = useState(null);
   const [referencePreviewUrl, setReferencePreviewUrl] = useState('');
   const [isSending, setIsSending] = useState(false);
@@ -264,19 +267,17 @@ export default function ProjectRequestForm({
       return;
     }
 
-    // Open Telegram App SYNCHRONOUSLY inside the user click gesture (prevents Chrome blocking)
+    // Open Telegram App SYNCHRONOUSLY inside user click gesture
     const telegramAppUrl = `tg://resolve?domain=${
       CONTACT_CONFIG.telegramUsername
     }&text=${encodeURIComponent(formattedText)}`;
 
-    // Copy text to clipboard in parallel as a handy backup
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(formattedText).catch(() => {});
     }
 
     window.location.href = telegramAppUrl;
 
-    // Generate & download visual PNG card slightly after launching Telegram protocol
     setTimeout(() => {
       downloadVisualOrderCard(true);
     }, 350);
@@ -312,14 +313,13 @@ export default function ProjectRequestForm({
       CONTACT_CONFIG.email
     )}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-    // Open Email compose SYNCHRONOUSLY inside the click handler so popup blockers never block it
+    // Open Email compose SYNCHRONOUSLY inside click gesture
     if (isMobile) {
       window.location.href = mailtoHref;
     } else {
       window.open(gmailComposeUrl, '_blank', 'noopener,noreferrer');
     }
 
-    // Download the Visual Order Card PNG right after opening compose
     downloadVisualOrderCard(true);
 
     setStatusMessage({
@@ -353,9 +353,9 @@ export default function ProjectRequestForm({
     : '';
 
   return (
-    <section id="request" className="section">
+    <section id="request" className="section section--tinted">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header section-header--center">
           <span className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
             {r.eyebrow}
@@ -368,560 +368,498 @@ export default function ProjectRequestForm({
           <p className="section-lead">{r.lead}</p>
         </div>
 
-        <div className="request-layout">
-          <form
-            ref={formRef}
-            className="form-panel"
-            aria-labelledby="request-form-heading"
-            noValidate
-            onSubmit={(e) => {
-              e.preventDefault();
-              handleSendTelegram();
-            }}
-          >
-            <h3 id="request-form-heading" className="visually-hidden">
-              {r.eyebrow}
-            </h3>
+        <form
+          ref={formRef}
+          className="request-card"
+          aria-labelledby="request-form-heading"
+          noValidate
+          onSubmit={(e) => {
+            e.preventDefault();
+            handleSendTelegram();
+          }}
+        >
+          <h3 id="request-form-heading" className="visually-hidden">
+            {r.eyebrow}
+          </h3>
 
-            {/* Live Selected Template Banner */}
-            <div className="selected-template-banner">
+          {/* 1. Selected Design Strip + Quick Inline Switcher */}
+          <div className="request-selected-bar">
+            <div className="request-selected-bar__info">
               {selectedTemplate ? (
                 <img
                   src={selectedTemplate.image}
                   alt={selectedTemplate.name}
-                  className="selected-template-banner__thumb"
+                  className="request-selected-bar__thumb"
                 />
               ) : (
-                <div
-                  className="selected-template-banner__thumb"
-                  style={{
-                    display: 'grid',
-                    placeItems: 'center',
-                    background: '#ffffff',
-                    color: 'var(--green-deep)',
-                  }}
-                >
-                  <Sparkles size={26} aria-hidden="true" />
+                <div className="request-selected-bar__thumb request-selected-bar__thumb--custom">
+                  <Sparkles size={22} aria-hidden="true" />
                 </div>
               )}
 
-              <div className="selected-template-banner__meta">
-                <span className="selected-template-banner__eyebrow">
+              <div className="request-selected-bar__meta">
+                <span className="request-selected-bar__eyebrow">
                   {selectedTemplate ? r.selectedBannerEyebrow : r.customBannerEyebrow}
                 </span>
-                <p className="selected-template-banner__title">
-                  {selectedTemplate
-                    ? `${selectedTemplate.name} — ${selectedTemplateCategoryLabel}`
-                    : r.customBannerTitle}
+                <p className="request-selected-bar__title">
+                  {selectedTemplate ? selectedTemplate.name : r.customBannerTitle}
                 </p>
-                <p className="selected-template-banner__sub">
-                  {selectedTemplate ? r.selectedBannerSub : r.customBannerSub}
-                </p>
-              </div>
-
-              <a href="#gallery" className="btn btn--outline btn--sm">
-                {r.changeBtn}
-              </a>
-            </div>
-
-            <div className="form-grid-2">
-              <div className="field">
-                <label htmlFor="req-name">
-                  {r.nameLabel} <span aria-hidden="true">*</span>
-                </label>
-                <input
-                  id="req-name"
-                  name="name"
-                  type="text"
-                  required
-                  minLength={2}
-                  autoComplete="name"
-                  enterKeyHint="next"
-                  placeholder={r.namePlaceholder}
-                  value={formData.name}
-                  className={showError('name') ? 'is-invalid' : ''}
-                  aria-invalid={showError('name') ? 'true' : 'false'}
-                  aria-describedby={showError('name') ? 'err-name' : undefined}
-                  onChange={(e) => updateField('name', e.target.value)}
-                  onBlur={() => setTouched((prev) => ({ ...prev, name: true }))}
-                />
-                {showError('name') && (
-                  <span id="err-name" className="field-error">
-                    <AlertCircle size={14} aria-hidden="true" />
-                    {errors.name}
-                  </span>
-                )}
-              </div>
-
-              <div className="field">
-                <label htmlFor="req-business">
-                  {r.businessLabel} <span aria-hidden="true">*</span>
-                </label>
-                <input
-                  id="req-business"
-                  name="businessName"
-                  type="text"
-                  required
-                  autoComplete="organization"
-                  enterKeyHint="next"
-                  placeholder={r.businessPlaceholder}
-                  value={formData.businessName}
-                  className={showError('businessName') ? 'is-invalid' : ''}
-                  aria-invalid={showError('businessName') ? 'true' : 'false'}
-                  aria-describedby={showError('businessName') ? 'err-business' : undefined}
-                  onChange={(e) => updateField('businessName', e.target.value)}
-                  onBlur={() => setTouched((prev) => ({ ...prev, businessName: true }))}
-                />
-                {showError('businessName') && (
-                  <span id="err-business" className="field-error">
-                    <AlertCircle size={14} aria-hidden="true" />
-                    {errors.businessName}
+                {selectedTemplate && (
+                  <span className="request-selected-bar__cat">
+                    {selectedTemplateCategoryLabel}
                   </span>
                 )}
               </div>
             </div>
 
-            <div className="form-grid-2">
-              <div className="field">
-                <label htmlFor="req-contact">
-                  {r.contactLabel} <span aria-hidden="true">*</span>
-                </label>
-                <input
-                  id="req-contact"
-                  name="contact"
-                  type="text"
-                  required
-                  autoComplete="email"
-                  autoCorrect="off"
-                  autoCapitalize="none"
-                  spellCheck={false}
-                  enterKeyHint="next"
-                  placeholder={r.contactPlaceholder}
-                  value={formData.contact}
-                  className={showError('contact') ? 'is-invalid' : ''}
-                  aria-invalid={showError('contact') ? 'true' : 'false'}
-                  aria-describedby={showError('contact') ? 'err-contact' : 'hint-contact'}
-                  onChange={(e) => updateField('contact', e.target.value)}
-                  onBlur={() => setTouched((prev) => ({ ...prev, contact: true }))}
-                />
-                <span id="hint-contact" className="field-hint">
-                  {r.contactHint}
-                </span>
-                {showError('contact') && (
-                  <span id="err-contact" className="field-error">
-                    <AlertCircle size={14} aria-hidden="true" />
-                    {errors.contact}
-                  </span>
-                )}
-              </div>
-
-              <div className="field">
-                <label htmlFor="req-category">
-                  {r.categoryLabel} <span aria-hidden="true">*</span>
-                </label>
-                <select
-                  id="req-category"
-                  name="categoryIndex"
-                  required
-                  value={formData.categoryIndex}
-                  className={showError('categoryIndex') ? 'is-invalid' : ''}
-                  aria-invalid={showError('categoryIndex') ? 'true' : 'false'}
-                  aria-describedby={showError('categoryIndex') ? 'err-category' : undefined}
-                  onChange={(e) => updateField('categoryIndex', e.target.value)}
-                  onBlur={() => setTouched((prev) => ({ ...prev, categoryIndex: true }))}
-                >
-                  <option value="">{r.categoryPlaceholder}</option>
-                  {r.businessCategories.map((cat, index) => (
-                    <option key={index} value={String(index)}>
-                      {cat}
-                    </option>
-                  ))}
-                </select>
-                {showError('categoryIndex') && (
-                  <span id="err-category" className="field-error">
-                    <AlertCircle size={14} aria-hidden="true" />
-                    {errors.categoryIndex}
-                  </span>
-                )}
-              </div>
-            </div>
-
-            <div className="form-grid-2">
-              <div className="field">
-                <label htmlFor="req-template">{r.templateLabel}</label>
-                <select
-                  id="req-template"
-                  name="templateId"
-                  value={formData.templateId}
-                  onChange={(e) => onChangeTemplateId(e.target.value)}
-                >
-                  <option value="custom">{r.templateCustomOpt}</option>
-                  {WEBSITE_TEMPLATES.map((tpl) => (
-                    <option key={tpl.id} value={tpl.id}>
-                      {tpl.name} ({t.gallery.categories[tpl.category] || tpl.categoryLabel})
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div className="field">
-                <label htmlFor="req-service">{r.serviceLabel}</label>
-                <select
-                  id="req-service"
-                  name="serviceId"
-                  value={formData.serviceId}
-                  onChange={(e) => updateField('serviceId', e.target.value)}
-                >
-                  {SERVICES.map((svc) => (
-                    <option key={svc.id} value={svc.id}>
-                      {t.services.items[svc.id]?.title || svc.title}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            </div>
-
-            <fieldset className="form-fieldset">
-              <legend>{r.colorsLegend}</legend>
-              <div className="preset-list" role="group" aria-label={r.colorsLegend}>
-                {r.colorPresets.map((preset) => (
-                  <button
-                    key={preset.id}
-                    type="button"
-                    className="preset-chip"
-                    onClick={() => applyColorPreset(preset)}
-                  >
-                    <span className="preset-chip__dots" aria-hidden="true">
-                      {preset.colors.map((c) => (
-                        <span key={c} style={{ backgroundColor: c }} />
-                      ))}
-                    </span>
-                    <span>{preset.name}</span>
-                  </button>
+            <div className="request-selected-bar__picker">
+              <label htmlFor="req-template" className="visually-hidden">
+                {r.templateLabel}
+              </label>
+              <select
+                id="req-template"
+                name="templateId"
+                className="request-template-select"
+                value={formData.templateId}
+                onChange={(e) => onChangeTemplateId(e.target.value)}
+              >
+                <option value="custom">{r.templateCustomOpt}</option>
+                {WEBSITE_TEMPLATES.map((tpl) => (
+                  <option key={tpl.id} value={tpl.id}>
+                    {tpl.name} — {t.gallery.categories[tpl.category] || tpl.categoryLabel}
+                  </option>
                 ))}
-              </div>
+              </select>
+            </div>
+          </div>
 
-              <div className="color-pickers-row">
-                <label className="color-picker-card">
-                  <input
-                    type="color"
-                    name="colorBackground"
-                    value={formData.colors.background}
-                    onChange={(e) => updateColor('background', e.target.value)}
-                  />
-                  <div>
-                    <span>{r.colorBg}</span>
-                    <code dir="ltr">{formData.colors.background.toUpperCase()}</code>
-                  </div>
-                </label>
-
-                <label className="color-picker-card">
-                  <input
-                    type="color"
-                    name="colorPrimary"
-                    value={formData.colors.primary}
-                    onChange={(e) => updateColor('primary', e.target.value)}
-                  />
-                  <div>
-                    <span>{r.colorPrimary}</span>
-                    <code dir="ltr">{formData.colors.primary.toUpperCase()}</code>
-                  </div>
-                </label>
-
-                <label className="color-picker-card">
-                  <input
-                    type="color"
-                    name="colorAccent"
-                    value={formData.colors.accent}
-                    onChange={(e) => updateColor('accent', e.target.value)}
-                  />
-                  <div>
-                    <span>{r.colorAccent}</span>
-                    <code dir="ltr">{formData.colors.accent.toUpperCase()}</code>
-                  </div>
-                </label>
-              </div>
-            </fieldset>
-
-            <fieldset className="form-fieldset">
-              <legend>{r.featuresLegend}</legend>
-              <div className="features-grid">
-                {r.featuresList.map((feat) => {
-                  const checked = formData.featureIds.includes(feat.id);
-                  return (
-                    <label key={feat.id} className="feature-check">
-                      <input
-                        type="checkbox"
-                        name="features"
-                        value={feat.id}
-                        checked={checked}
-                        onChange={() => toggleFeature(feat.id)}
-                      />
-                      <span>{feat.label}</span>
-                    </label>
-                  );
-                })}
-              </div>
-            </fieldset>
+          {/* 2. Only 4 Quick Essential Fields */}
+          <div className="form-grid-2">
+            <div className="field">
+              <label htmlFor="req-name">
+                {r.nameLabel} <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="req-name"
+                name="name"
+                type="text"
+                required
+                minLength={2}
+                autoComplete="name"
+                enterKeyHint="next"
+                placeholder={r.namePlaceholder}
+                value={formData.name}
+                className={showError('name') ? 'is-invalid' : ''}
+                aria-invalid={showError('name') ? 'true' : 'false'}
+                aria-describedby={showError('name') ? 'err-name' : undefined}
+                onChange={(e) => updateField('name', e.target.value)}
+                onBlur={() => setTouched((prev) => ({ ...prev, name: true }))}
+              />
+              {showError('name') && (
+                <span id="err-name" className="field-error">
+                  <AlertCircle size={14} aria-hidden="true" />
+                  {errors.name}
+                </span>
+              )}
+            </div>
 
             <div className="field">
-              <label htmlFor="req-image">{r.uploadLabel}</label>
-              <span className="field-hint">{r.uploadHint}</span>
-
-              <div className="upload-zone">
-                <div className="upload-zone__trigger">
-                  <input
-                    ref={fileInputRef}
-                    id="req-image"
-                    type="file"
-                    accept="image/*"
-                    className="visually-hidden"
-                    onChange={handleImageUpload}
-                  />
-                  <button
-                    type="button"
-                    className="btn btn--outline btn--sm"
-                    onClick={() => fileInputRef.current?.click()}
-                  >
-                    <ImagePlus size={16} aria-hidden="true" />
-                    {referencePreviewUrl ? r.changeImageBtn : r.uploadBtn}
-                  </button>
-                  <span style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>
-                    {r.uploadSpecs}
-                  </span>
-                </div>
-
-                {referencePreviewUrl && (
-                  <div className="upload-preview">
-                    <img src={referencePreviewUrl} alt="Uploaded inspiration preview" />
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <strong
-                        style={{
-                          display: 'block',
-                          fontSize: '0.86rem',
-                          overflow: 'hidden',
-                          textOverflow: 'ellipsis',
-                          whiteSpace: 'nowrap',
-                        }}
-                      >
-                        {referenceFile?.name || 'Image'}
-                      </strong>
-                      <span style={{ fontSize: '0.78rem', color: 'var(--green-deep)' }}>
-                        {r.uploadReady}
-                      </span>
-                    </div>
-                    <button
-                      type="button"
-                      className="btn btn--outline btn--sm"
-                      aria-label="Remove uploaded image"
-                      onClick={removeReferenceImage}
-                    >
-                      <Trash2 size={15} aria-hidden="true" />
-                    </button>
-                  </div>
-                )}
-              </div>
-            </div>
-
-            <div className="field" style={{ marginBottom: 0 }}>
-              <label htmlFor="req-description">{r.descLabel}</label>
-              <span className="field-hint">{r.descHint}</span>
-              <textarea
-                id="req-description"
-                name="description"
-                rows={4}
-                placeholder={r.descPlaceholder}
-                value={formData.description}
-                onChange={(e) => updateField('description', e.target.value)}
+              <label htmlFor="req-business">
+                {r.businessLabel} <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="req-business"
+                name="businessName"
+                type="text"
+                required
+                autoComplete="organization"
+                enterKeyHint="next"
+                placeholder={r.businessPlaceholder}
+                value={formData.businessName}
+                className={showError('businessName') ? 'is-invalid' : ''}
+                aria-invalid={showError('businessName') ? 'true' : 'false'}
+                aria-describedby={showError('businessName') ? 'err-business' : undefined}
+                onChange={(e) => updateField('businessName', e.target.value)}
+                onBlur={() => setTouched((prev) => ({ ...prev, businessName: true }))}
               />
-            </div>
-          </form>
-
-          {/* Live Order Summary & Send Actions */}
-          <aside className="summary-panel" aria-label={r.summaryEyebrow}>
-            <div className="summary-panel__header">
-              <span className="summary-panel__eyebrow">{r.summaryEyebrow}</span>
-              <span
-                dir="ltr"
-                style={{
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '0.74rem',
-                  color: 'var(--ink-muted)',
-                }}
-              >
-                {CONTACT_CONFIG.brandName}
-              </span>
-            </div>
-
-            <div className="summary-panel__preview">
-              {selectedTemplate ? (
-                <img src={selectedTemplate.image} alt={selectedTemplate.name} />
-              ) : (
-                <div
-                  style={{
-                    aspectRatio: '16 / 9',
-                    display: 'grid',
-                    placeItems: 'center',
-                    padding: '1.5rem',
-                    textAlign: 'center',
-                    color: '#a6b2a9',
-                  }}
-                >
-                  <div>
-                    <Sparkles size={26} style={{ color: 'var(--green-soft)', marginBottom: 8 }} />
-                    <div style={{ fontWeight: 600, color: '#ffffff' }}>
-                      {r.customBannerTitle}
-                    </div>
-                  </div>
-                </div>
+              {showError('businessName') && (
+                <span id="err-business" className="field-error">
+                  <AlertCircle size={14} aria-hidden="true" />
+                  {errors.businessName}
+                </span>
               )}
+            </div>
 
-              <div className="summary-panel__preview-caption">
-                <span>{selectedTemplate ? selectedTemplate.name : r.customBannerTitle}</span>
-                <div className="palette-dots" aria-label="Selected colors">
+            <div className="field">
+              <label htmlFor="req-contact">
+                {r.contactLabel} <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="req-contact"
+                name="contact"
+                type="text"
+                required
+                autoComplete="email"
+                autoCorrect="off"
+                autoCapitalize="none"
+                spellCheck={false}
+                enterKeyHint="next"
+                placeholder={r.contactPlaceholder}
+                value={formData.contact}
+                className={showError('contact') ? 'is-invalid' : ''}
+                aria-invalid={showError('contact') ? 'true' : 'false'}
+                aria-describedby={showError('contact') ? 'err-contact' : undefined}
+                onChange={(e) => updateField('contact', e.target.value)}
+                onBlur={() => setTouched((prev) => ({ ...prev, contact: true }))}
+              />
+              {showError('contact') && (
+                <span id="err-contact" className="field-error">
+                  <AlertCircle size={14} aria-hidden="true" />
+                  {errors.contact}
+                </span>
+              )}
+            </div>
+
+            <div className="field">
+              <label htmlFor="req-category">
+                {r.categoryLabel} <span aria-hidden="true">*</span>
+              </label>
+              <select
+                id="req-category"
+                name="categoryIndex"
+                required
+                value={formData.categoryIndex}
+                className={showError('categoryIndex') ? 'is-invalid' : ''}
+                aria-invalid={showError('categoryIndex') ? 'true' : 'false'}
+                aria-describedby={showError('categoryIndex') ? 'err-category' : undefined}
+                onChange={(e) => updateField('categoryIndex', e.target.value)}
+                onBlur={() => setTouched((prev) => ({ ...prev, categoryIndex: true }))}
+              >
+                <option value="">{r.categoryPlaceholder}</option>
+                {r.businessCategories.map((cat, index) => (
+                  <option key={index} value={String(index)}>
+                    {cat}
+                  </option>
+                ))}
+              </select>
+              {showError('categoryIndex') && (
+                <span id="err-category" className="field-error">
+                  <AlertCircle size={14} aria-hidden="true" />
+                  {errors.categoryIndex}
+                </span>
+              )}
+            </div>
+          </div>
+
+          {/* 3. Short Optional Note */}
+          <div className="field request-note-field">
+            <label htmlFor="req-description">
+              {r.descLabel}{' '}
+              <span className="field-optional-tag">({r.optionalTag})</span>
+            </label>
+            <textarea
+              id="req-description"
+              name="description"
+              rows={2}
+              placeholder={r.descPlaceholder}
+              value={formData.description}
+              onChange={(e) => updateField('description', e.target.value)}
+            />
+          </div>
+
+          {/* 4. Optional Collapsible Customization Drawer (Closed by default for simplicity!) */}
+          <div className="request-advanced">
+            <button
+              type="button"
+              className={`request-advanced__toggle ${
+                showAdvanced ? 'request-advanced__toggle--open' : ''
+              }`}
+              aria-expanded={showAdvanced}
+              onClick={() => setShowAdvanced((prev) => !prev)}
+            >
+              <span className="request-advanced__toggle-left">
+                <SlidersHorizontal size={16} aria-hidden="true" />
+                <span>{showAdvanced ? r.lessOptionsBtn : r.moreOptionsBtn}</span>
+              </span>
+              <span className="request-advanced__toggle-right">
+                <span className="palette-dots" aria-hidden="true" style={{ paddingTop: 0 }}>
                   <span style={{ backgroundColor: formData.colors.background }} />
                   <span style={{ backgroundColor: formData.colors.primary }} />
                   <span style={{ backgroundColor: formData.colors.accent }} />
+                </span>
+                <ChevronDown
+                  size={17}
+                  aria-hidden="true"
+                  className="request-advanced__chevron"
+                />
+              </span>
+            </button>
+
+            {showAdvanced && (
+              <div className="request-advanced__body">
+                <div className="field">
+                  <label htmlFor="req-service">{r.serviceLabel}</label>
+                  <select
+                    id="req-service"
+                    name="serviceId"
+                    value={formData.serviceId}
+                    onChange={(e) => updateField('serviceId', e.target.value)}
+                  >
+                    {SERVICES.map((svc) => (
+                      <option key={svc.id} value={svc.id}>
+                        {t.services.items[svc.id]?.title || svc.title}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <fieldset className="form-fieldset">
+                  <legend>{r.colorsLegend}</legend>
+                  <div className="preset-list" role="group" aria-label={r.colorsLegend}>
+                    {r.colorPresets.map((preset) => (
+                      <button
+                        key={preset.id}
+                        type="button"
+                        className="preset-chip"
+                        onClick={() => applyColorPreset(preset)}
+                      >
+                        <span className="preset-chip__dots" aria-hidden="true">
+                          {preset.colors.map((c) => (
+                            <span key={c} style={{ backgroundColor: c }} />
+                          ))}
+                        </span>
+                        <span>{preset.name}</span>
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="color-pickers-row">
+                    <label className="color-picker-card">
+                      <input
+                        type="color"
+                        name="colorBackground"
+                        value={formData.colors.background}
+                        onChange={(e) => updateColor('background', e.target.value)}
+                      />
+                      <div>
+                        <span>{r.colorBg}</span>
+                        <code dir="ltr">{formData.colors.background.toUpperCase()}</code>
+                      </div>
+                    </label>
+
+                    <label className="color-picker-card">
+                      <input
+                        type="color"
+                        name="colorPrimary"
+                        value={formData.colors.primary}
+                        onChange={(e) => updateColor('primary', e.target.value)}
+                      />
+                      <div>
+                        <span>{r.colorPrimary}</span>
+                        <code dir="ltr">{formData.colors.primary.toUpperCase()}</code>
+                      </div>
+                    </label>
+
+                    <label className="color-picker-card">
+                      <input
+                        type="color"
+                        name="colorAccent"
+                        value={formData.colors.accent}
+                        onChange={(e) => updateColor('accent', e.target.value)}
+                      />
+                      <div>
+                        <span>{r.colorAccent}</span>
+                        <code dir="ltr">{formData.colors.accent.toUpperCase()}</code>
+                      </div>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <fieldset className="form-fieldset">
+                  <legend>{r.featuresLegend}</legend>
+                  <div className="features-grid">
+                    {r.featuresList.map((feat) => {
+                      const checked = formData.featureIds.includes(feat.id);
+                      return (
+                        <label key={feat.id} className="feature-check">
+                          <input
+                            type="checkbox"
+                            name="features"
+                            value={feat.id}
+                            checked={checked}
+                            onChange={() => toggleFeature(feat.id)}
+                          />
+                          <span>{feat.label}</span>
+                        </label>
+                      );
+                    })}
+                  </div>
+                </fieldset>
+
+                <div className="field" style={{ marginBottom: 0 }}>
+                  <label htmlFor="req-image">{r.uploadLabel}</label>
+                  <div className="upload-zone">
+                    <div className="upload-zone__trigger">
+                      <input
+                        ref={fileInputRef}
+                        id="req-image"
+                        type="file"
+                        accept="image/*"
+                        className="visually-hidden"
+                        onChange={handleImageUpload}
+                      />
+                      <button
+                        type="button"
+                        className="btn btn--outline btn--sm"
+                        onClick={() => fileInputRef.current?.click()}
+                      >
+                        <ImagePlus size={16} aria-hidden="true" />
+                        {referencePreviewUrl ? r.changeImageBtn : r.uploadBtn}
+                      </button>
+                      <span style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>
+                        {r.uploadSpecs}
+                      </span>
+                    </div>
+
+                    {referencePreviewUrl && (
+                      <div className="upload-preview">
+                        <img src={referencePreviewUrl} alt="Uploaded inspiration preview" />
+                        <div style={{ flex: 1, minWidth: 0 }}>
+                          <strong
+                            style={{
+                              display: 'block',
+                              fontSize: '0.86rem',
+                              overflow: 'hidden',
+                              textOverflow: 'ellipsis',
+                              whiteSpace: 'nowrap',
+                            }}
+                          >
+                            {referenceFile?.name || 'Image'}
+                          </strong>
+                          <span style={{ fontSize: '0.78rem', color: 'var(--green-deep)' }}>
+                            {r.uploadReady}
+                          </span>
+                        </div>
+                        <button
+                          type="button"
+                          className="btn btn--outline btn--sm"
+                          aria-label="Remove uploaded image"
+                          onClick={removeReferenceImage}
+                        >
+                          <Trash2 size={15} aria-hidden="true" />
+                        </button>
+                      </div>
+                    )}
+                  </div>
                 </div>
               </div>
-            </div>
-
-            <div className="summary-list">
-              <div className="summary-row">
-                <span>{r.summaryBusiness}</span>
-                <strong>{formData.businessName.trim() || r.summaryBusinessFallback}</strong>
-              </div>
-              <div className="summary-row">
-                <span>{r.summaryCategory}</span>
-                <strong>{localizedCategoryLabel || r.summaryCategoryFallback}</strong>
-              </div>
-              <div className="summary-row">
-                <span>{r.summaryService}</span>
-                <strong>{localizedServiceTitle}</strong>
-              </div>
-              <div className="summary-row">
-                <span>{r.summaryFeatures}</span>
-                <strong>
-                  {formData.featureIds.length > 0
-                    ? r.summaryFeaturesCount(formData.featureIds.length)
-                    : r.summaryFeaturesFallback}
-                </strong>
-              </div>
-              <div className="summary-row">
-                <span>{r.summaryImageCard}</span>
-                <strong style={{ color: 'var(--green-deep)' }}>
-                  {referencePreviewUrl ? r.summaryImageBoth : r.summaryImageTemplate}
-                </strong>
-              </div>
-            </div>
-
-            <div className="summary-payment-note">
-              <div className="summary-payment-note__title">
-                <ShieldCheck size={15} aria-hidden="true" />
-                <span>{t.process.paymentBanner.title}</span>
-              </div>
-              <div className="summary-payment-note__pills">
-                {t.process.paymentBanner.methods.map((method) => (
-                  <span key={method}>{method}</span>
-                ))}
-              </div>
-            </div>
-
-            <div className="summary-actions">
-              <button
-                type="button"
-                className="btn btn--green"
-                disabled={isSending}
-                onClick={handleSendTelegram}
-              >
-                <Send size={16} aria-hidden="true" />
-                {isSending ? r.sendingTelegram : r.sendTelegram}
-              </button>
-
-              <button
-                type="button"
-                className="btn btn--primary"
-                onClick={handleSendEmail}
-              >
-                <Mail size={16} aria-hidden="true" />
-                {r.sendEmail}
-              </button>
-
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.55rem' }}>
-                <button
-                  type="button"
-                  className="btn btn--outline btn--sm"
-                  onClick={() => downloadVisualOrderCard(false)}
-                >
-                  <Download size={14} aria-hidden="true" />
-                  {r.saveCardPng}
-                </button>
-                <button
-                  type="button"
-                  className="btn btn--outline btn--sm"
-                  onClick={handleCopyBrief}
-                >
-                  {copied ? (
-                    <>
-                      <Check size={14} aria-hidden="true" />
-                      {r.copied}
-                    </>
-                  ) : (
-                    <>
-                      <Copy size={14} aria-hidden="true" />
-                      {r.copyText}
-                    </>
-                  )}
-                </button>
-              </div>
-            </div>
-
-            {statusMessage && (
-              <div
-                role="status"
-                aria-live="polite"
-                className={`status-banner ${
-                  statusMessage.type === 'error'
-                    ? 'status-banner--error'
-                    : 'status-banner--success'
-                }`}
-              >
-                <div>{statusMessage.text}</div>
-                {statusMessage.actionUrl && (
-                  <a
-                    href={statusMessage.actionUrl}
-                    target={statusMessage.external ? '_blank' : undefined}
-                    rel={statusMessage.external ? 'noopener noreferrer' : undefined}
-                    className="btn btn--soft btn--sm"
-                    style={{ marginTop: '0.65rem', width: '100%' }}
-                    dir="ltr"
-                  >
-                    {statusMessage.actionLabel}
-                    <ExternalLink size={14} aria-hidden="true" />
-                  </a>
-                )}
-              </div>
             )}
+          </div>
 
-            <p className="summary-note">
-              {r.summaryNote}{' '}
-              <a
-                href={`https://t.me/${CONTACT_CONFIG.telegramUsername}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: 'var(--green-deep)', textDecoration: 'underline', marginInlineEnd: '0.6rem' }}
-              >
-                {r.telegramWeb} <ExternalLink size={11} style={{ display: 'inline' }} />
-              </a>
-              <a
-                href={`mailto:${CONTACT_CONFIG.email}`}
-                style={{ color: 'var(--green-deep)', textDecoration: 'underline' }}
-              >
-                {r.defaultMailApp}
-              </a>
-            </p>
-          </aside>
-        </div>
+          {/* 5. Compact Gold Payment Policy Bar */}
+          <div className="request-payment-strip">
+            <div className="request-payment-strip__title">
+              <ShieldCheck size={17} aria-hidden="true" />
+              <span>{t.process.paymentBanner.title}</span>
+            </div>
+            <div className="summary-payment-note__pills">
+              {t.process.paymentBanner.methods.map((method) => (
+                <span key={method}>{method}</span>
+              ))}
+            </div>
+          </div>
+
+          {/* 6. Two Bold Side-by-Side Action Buttons */}
+          <div className="request-cta-row">
+            <button
+              type="button"
+              className="btn btn--green btn--lg"
+              disabled={isSending}
+              onClick={handleSendTelegram}
+            >
+              <Send size={17} aria-hidden="true" />
+              {isSending ? r.sendingTelegram : r.sendTelegram}
+            </button>
+
+            <button
+              type="button"
+              className="btn btn--primary btn--lg"
+              onClick={handleSendEmail}
+            >
+              <Mail size={17} aria-hidden="true" />
+              {r.sendEmail}
+            </button>
+          </div>
+
+          {statusMessage && (
+            <div
+              role="status"
+              aria-live="polite"
+              className={`status-banner ${
+                statusMessage.type === 'error'
+                  ? 'status-banner--error'
+                  : 'status-banner--success'
+              }`}
+              style={{ marginTop: '1rem' }}
+            >
+              <div>{statusMessage.text}</div>
+              {statusMessage.actionUrl && (
+                <a
+                  href={statusMessage.actionUrl}
+                  target={statusMessage.external ? '_blank' : undefined}
+                  rel={statusMessage.external ? 'noopener noreferrer' : undefined}
+                  className="btn btn--soft btn--sm"
+                  style={{ marginTop: '0.65rem' }}
+                  dir="ltr"
+                >
+                  {statusMessage.actionLabel}
+                  <ExternalLink size={14} aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          )}
+
+          {/* 7. Subtle Secondary Utility Links */}
+          <div className="request-utils-row">
+            <button
+              type="button"
+              className="request-util-link"
+              onClick={() => downloadVisualOrderCard(false)}
+            >
+              <Download size={14} aria-hidden="true" />
+              {r.saveCardPng}
+            </button>
+
+            <span className="request-util-sep" aria-hidden="true">•</span>
+
+            <button
+              type="button"
+              className="request-util-link"
+              onClick={handleCopyBrief}
+            >
+              {copied ? (
+                <>
+                  <Check size={14} aria-hidden="true" />
+                  {r.copied}
+                </>
+              ) : (
+                <>
+                  <Copy size={14} aria-hidden="true" />
+                  {r.copyText}
+                </>
+              )}
+            </button>
+
+            <span className="request-util-sep" aria-hidden="true">•</span>
+
+            <a
+              href={`mailto:${CONTACT_CONFIG.email}`}
+              className="request-util-link"
+            >
+              {r.defaultMailApp}
+            </a>
+          </div>
+        </form>
       </div>
     </section>
   );
