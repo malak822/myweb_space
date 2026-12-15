@@ -66,6 +66,7 @@ export default function App() {
       categoryIndex: initialTemplate
         ? CATEGORY_TO_INDEX[initialTemplate.category] || ''
         : '',
+      customCategory: '',
       templateId: savedTemplateId,
       serviceId: 'ecommerce',
       colors: {

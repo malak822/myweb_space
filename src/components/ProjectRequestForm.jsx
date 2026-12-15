@@ -72,8 +72,13 @@ export default function ProjectRequestForm({
     .map((id) => r.featuresList.find((f) => f.id === id)?.label)
     .filter(Boolean);
 
-  const localizedCategoryLabel =
-    formData.categoryIndex !== '' && r.businessCategories[Number(formData.categoryIndex)]
+  const isOtherCategorySelected =
+    formData.categoryIndex !== '' &&
+    Number(formData.categoryIndex) === r.businessCategories.length - 1;
+
+  const localizedCategoryLabel = isOtherCategorySelected
+    ? formData.customCategory?.trim() || r.businessCategories[Number(formData.categoryIndex)] || ''
+    : formData.categoryIndex !== '' && r.businessCategories[Number(formData.categoryIndex)]
       ? r.businessCategories[Number(formData.categoryIndex)]
       : '';
 
@@ -162,6 +167,9 @@ export default function ProjectRequestForm({
     }
     if (formData.categoryIndex === '') {
       errs.categoryIndex = r.errors.category;
+    }
+    if (isOtherCategorySelected && !(formData.customCategory || '').trim()) {
+      errs.customCategory = r.customCategoryError;
     }
     return errs;
   };
@@ -594,6 +602,34 @@ export default function ProjectRequestForm({
               )}
             </div>
           </div>
+
+          {isOtherCategorySelected && (
+            <div className="field">
+              <label htmlFor="req-custom-category">
+                {r.customCategoryLabel} <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="req-custom-category"
+                name="customCategory"
+                type="text"
+                required
+                autoFocus
+                placeholder={r.customCategoryPlaceholder}
+                value={formData.customCategory || ''}
+                className={showError('customCategory') ? 'is-invalid' : ''}
+                aria-invalid={showError('customCategory') ? 'true' : 'false'}
+                aria-describedby={showError('customCategory') ? 'err-custom-category' : undefined}
+                onChange={(e) => updateField('customCategory', e.target.value)}
+                onBlur={() => setTouched((prev) => ({ ...prev, customCategory: true }))}
+              />
+              {showError('customCategory') && (
+                <span id="err-custom-category" className="field-error">
+                  <AlertCircle size={14} aria-hidden="true" />
+                  {errors.customCategory}
+                </span>
+              )}
+            </div>
+          )}
 
           {/* 3. Short Optional Note */}
           <div className="field request-note-field">
