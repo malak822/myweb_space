@@ -472,7 +472,7 @@ export const TRANSLATIONS = {
       availabilityTitle: 'Availability',
       availabilityDesc: 'Working Worldwide • Remote — collaborating with small & growing businesses.',
       responseTime: 'Usually replies within a few hours',
-      footerRights: 'Hand-crafted with clean code.',
+      footerRights: 'All rights reserved • Your Idea, My Code.',
     },
   },
 
@@ -949,7 +949,7 @@ export const TRANSLATIONS = {
       availabilityTitle: 'Disponibilité',
       availabilityDesc: 'À distance partout — collaboration avec petites et grandes entreprises.',
       responseTime: 'Réponse rapide en quelques heures',
-      footerRights: 'Codé avec soin et élégance.',
+      footerRights: 'Tous droits réservés • Votre Idée, Mon Code.',
     },
   },
 
@@ -1426,7 +1426,7 @@ export const TRANSLATIONS = {
       availabilityTitle: 'التوفّر وسرعة الرد',
       availabilityDesc: 'عمل عن بُعد مع جميع العملاء — مشاريع صغيرة ومتاجر وعلامات متنامية.',
       responseTime: 'الرد عادة خلال بضع ساعات',
-      footerRights: 'صُنع بعناية وكود نظيف.',
+      footerRights: 'جميع الحقوق محفوظة • فكرتك، برمجتي.',
     },
   },
 };

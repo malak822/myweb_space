@@ -123,7 +123,7 @@ export default function ContactFooter() {
 
           <div className="footer__bottom">
             <span>
-              © {new Date().getFullYear()} {CONTACT_CONFIG.brandName}. {t.contact.footerRights}
+              © {new Date().getFullYear()} <bdi dir="ltr">{CONTACT_CONFIG.brandName}</bdi> — {t.contact.footerRights}
             </span>
             <span style={{ fontSize: '0.82rem' }}>{t.tagline}</span>
           </div>
