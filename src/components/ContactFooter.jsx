@@ -3,7 +3,7 @@ import { CONTACT_CONFIG } from '../config/contactConfig';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export default function ContactFooter() {
-  const { t } = useLanguage();
+  const { isRtl, t } = useLanguage();
 
   const defaultHello = `Hello ${CONTACT_CONFIG.brandName}! I would like to discuss creating a website for my business.`;
   const defaultSubject = `Website Inquiry — ${CONTACT_CONFIG.brandName}`;
@@ -123,7 +123,20 @@ export default function ContactFooter() {
 
           <div className="footer__bottom">
             <span>
-              © {new Date().getFullYear()} <bdi dir="ltr">{CONTACT_CONFIG.brandName}</bdi> — {t.contact.footerRights}
+              {isRtl ? (
+                <>
+                  جميع الحقوق محفوظة{' '}
+                  <bdi dir="ltr">
+                    © {new Date().getFullYear()} {CONTACT_CONFIG.brandName}
+                  </bdi>{' '}
+                  • {t.slogan}
+                </>
+              ) : (
+                <>
+                  © {new Date().getFullYear()} <bdi dir="ltr">{CONTACT_CONFIG.brandName}</bdi> —{' '}
+                  {t.contact.footerRights}
+                </>
+              )}
             </span>
             <span style={{ fontSize: '0.82rem' }}>{t.tagline}</span>
           </div>
