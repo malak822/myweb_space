@@ -8,9 +8,7 @@ export default function ContactFooter() {
   const defaultHello = `Hello ${CONTACT_CONFIG.brandName}! I would like to discuss creating a website for my business.`;
   const defaultSubject = `Website Inquiry — ${CONTACT_CONFIG.brandName}`;
 
-  const telegramAppHref = `tg://resolve?domain=${
-    CONTACT_CONFIG.telegramUsername
-  }&text=${encodeURIComponent(defaultHello)}`;
+  const telegramChannelHref = `tg://resolve?domain=${CONTACT_CONFIG.telegramUsername}`;
 
   const gmailComposeHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
     CONTACT_CONFIG.email
@@ -57,18 +55,6 @@ export default function ContactFooter() {
 
             <article className="contact-card">
               <div className="contact-card__icon" aria-hidden="true">
-                <Send size={20} />
-              </div>
-              <h3>{t.contact.telegramTitle}</h3>
-              <p>{t.contact.telegramDesc}</p>
-              <a href={telegramAppHref} dir="ltr" style={{ width: 'fit-content' }}>
-                @{CONTACT_CONFIG.telegramUsername}
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </a>
-            </article>
-
-            <article className="contact-card">
-              <div className="contact-card__icon" aria-hidden="true">
                 <Mail size={20} />
               </div>
               <h3>{t.contact.emailTitle}</h3>
@@ -82,6 +68,18 @@ export default function ContactFooter() {
                   {t.contact.mailApp}
                 </a>
               </div>
+            </article>
+
+            <article className="contact-card">
+              <div className="contact-card__icon" aria-hidden="true">
+                <Send size={20} />
+              </div>
+              <h3>{t.contact.telegramTitle}</h3>
+              <p>{t.contact.telegramDesc}</p>
+              <a href={telegramChannelHref} dir="ltr" style={{ width: 'fit-content' }}>
+                @{CONTACT_CONFIG.telegramUsername}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
             </article>
 
             <article className="contact-card">
@@ -145,6 +143,14 @@ export default function ContactFooter() {
               >
                 <Instagram size={15} aria-hidden="true" />
                 {CONTACT_CONFIG.instagramHandle}
+              </a>
+              <a
+                href={telegramChannelHref}
+                dir="ltr"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: 'var(--green-soft)' }}
+              >
+                <Send size={14} aria-hidden="true" />
+                @{CONTACT_CONFIG.telegramUsername}
               </a>
             </nav>
           </div>

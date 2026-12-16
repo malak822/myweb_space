@@ -19,10 +19,11 @@ export const CONTACT_CONFIG = {
   tagline: 'Code • Create • Innovate',
 
   // --- Replace these placeholders with your real contact details ---
-  telegramUsername: 'my_webspace', // https://t.me/my_webspace
+  telegramUsername: 'my_webspace', // https://t.me/my_webspace (Telegram Channel)
   email: 'myweb.space.2623@gmail.com',
   instagramHandle: '@my.web_space',
   instagramUrl: 'https://www.instagram.com/my.web_space',
+  instagramDmUrl: 'https://ig.me/m/my.web_space',
   location: 'Working Worldwide • Remote',
   responseTime: 'Usually replies within a few hours',
 

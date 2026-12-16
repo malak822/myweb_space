@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
-  Send,
+  Instagram,
   Mail,
   Download,
   Copy,
@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { WEBSITE_TEMPLATES } from '../data/templates';
 import { SERVICES } from '../data/services';
-import { CONTACT_CONFIG, isTelegramBotConfigured } from '../config/contactConfig';
+import { CONTACT_CONFIG } from '../config/contactConfig';
 import {
   generateOrderSummaryCardBlob,
   buildFormattedOrderMessage,
@@ -44,7 +44,6 @@ export default function ProjectRequestForm({
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [referenceFile, setReferenceFile] = useState(null);
   const [referencePreviewUrl, setReferencePreviewUrl] = useState('');
-  const [isSending, setIsSending] = useState(false);
   const [statusMessage, setStatusMessage] = useState(null);
   const [copied, setCopied] = useState(false);
 
@@ -224,7 +223,7 @@ export default function ProjectRequestForm({
     }
   };
 
-  const handleSendTelegram = () => {
+  const handleSendInstagram = () => {
     if (!validateAndFocus()) return;
     setStatusMessage(null);
 
@@ -235,87 +234,26 @@ export default function ProjectRequestForm({
       hasReferenceImage: Boolean(referencePreviewUrl),
     });
 
-    if (isTelegramBotConfigured()) {
-      setIsSending(true);
-      (async () => {
-        try {
-          const cardBlob = await generateOrderSummaryCardBlob({
-            formData: payloadData,
-            selectedTemplate,
-            referenceImageUrl: referencePreviewUrl,
-          });
-
-          const payload = new FormData();
-          payload.append('chat_id', CONTACT_CONFIG.telegramChatId);
-          payload.append('caption', formattedText.slice(0, 1020));
-          if (cardBlob) {
-            payload.append('photo', cardBlob, 'my-web-space-order-card.png');
-          }
-
-          const endpoint = cardBlob
-            ? `https://api.telegram.org/bot${CONTACT_CONFIG.telegramBotToken}/sendPhoto`
-            : `https://api.telegram.org/bot${CONTACT_CONFIG.telegramBotToken}/sendMessage`;
-
-          if (!cardBlob) {
-            payload.delete('caption');
-            payload.append('text', formattedText);
-          }
-
-          const res = await fetch(endpoint, { method: 'POST', body: payload });
-          if (!res.ok) throw new Error('Telegram API rejected the request');
-
-          if (referenceFile) {
-            const refPayload = new FormData();
-            refPayload.append('chat_id', CONTACT_CONFIG.telegramChatId);
-            refPayload.append('photo', referenceFile, referenceFile.name);
-            refPayload.append(
-              'caption',
-              `Inspiration image from ${formData.name} (${formData.businessName})`
-            );
-            await fetch(
-              `https://api.telegram.org/bot${CONTACT_CONFIG.telegramBotToken}/sendPhoto`,
-              { method: 'POST', body: refPayload }
-            );
-          }
-
-          setStatusMessage({
-            type: 'success',
-            text: r.toasts.telegramOpened(CONTACT_CONFIG.telegramUsername),
-          });
-          onNotify(r.toasts.cardDownloaded);
-        } catch {
-          const fallbackUrl = `tg://resolve?domain=${
-            CONTACT_CONFIG.telegramUsername
-          }&text=${encodeURIComponent(formattedText)}`;
-          window.location.href = fallbackUrl;
-        } finally {
-          setIsSending(false);
-        }
-      })();
-      return;
-    }
-
-    // Open Telegram App SYNCHRONOUSLY inside user click gesture
-    const telegramAppUrl = `tg://resolve?domain=${
-      CONTACT_CONFIG.telegramUsername
-    }&text=${encodeURIComponent(formattedText)}`;
-
+    // Copy full project brief to clipboard so client can paste directly into Instagram DM
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(formattedText).catch(() => {});
     }
 
-    window.location.href = telegramAppUrl;
+    // Open Instagram DM SYNCHRONOUSLY inside user click gesture
+    const dmUrl = CONTACT_CONFIG.instagramDmUrl || CONTACT_CONFIG.instagramUrl;
+    window.open(dmUrl, '_blank', 'noopener,noreferrer');
 
+    // Download the visual order PNG card right after opening Instagram
     setTimeout(() => {
       downloadVisualOrderCard(true);
-    }, 350);
+    }, 300);
 
     setStatusMessage({
       type: 'success',
-      text: r.toasts.telegramOpened(CONTACT_CONFIG.telegramUsername),
-      actionUrl: telegramAppUrl,
-      actionLabel: `@${CONTACT_CONFIG.telegramUsername}`,
-      external: false,
+      text: r.toasts.instagramOpened(CONTACT_CONFIG.instagramHandle),
+      actionUrl: CONTACT_CONFIG.instagramUrl,
+      actionLabel: CONTACT_CONFIG.instagramHandle,
+      external: true,
     });
     onNotify(r.toasts.cardDownloaded);
   };
@@ -405,7 +343,7 @@ export default function ProjectRequestForm({
           noValidate
           onSubmit={(e) => {
             e.preventDefault();
-            handleSendTelegram();
+            handleSendInstagram();
           }}
         >
           <h3 id="request-form-heading" className="visually-hidden">
@@ -852,16 +790,15 @@ export default function ProjectRequestForm({
             </div>
           </div>
 
-          {/* 6. Two Bold Side-by-Side Action Buttons */}
+          {/* 6. Two Bold Side-by-Side Action Buttons (Instagram & Email) */}
           <div className="request-cta-row">
             <button
               type="button"
               className="btn btn--green btn--lg"
-              disabled={isSending}
-              onClick={handleSendTelegram}
+              onClick={handleSendInstagram}
             >
-              <Send size={17} aria-hidden="true" />
-              {isSending ? r.sendingTelegram : r.sendTelegram}
+              <Instagram size={17} aria-hidden="true" />
+              {r.sendInstagram}
             </button>
 
             <button

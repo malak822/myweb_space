@@ -281,7 +281,7 @@ export const TRANSLATIONS = {
       paymentBanner: {
         badge: 'Simple & Transparent Payment',
         title: 'Deposit to Start, Balance on Completion',
-        desc: 'To confirm your project and begin designing & coding your website, an initial deposit is required upfront—the remaining balance is paid once your website is completed. Once you send your request and we confirm the details, I will send you my CCP / BaridiMob RIP details directly via Telegram or Email.',
+        desc: 'To confirm your project and begin designing & coding your website, an initial deposit is required upfront—the remaining balance is paid once your website is completed. Once you send your request and we confirm the details, I will send you my CCP / BaridiMob RIP details directly via Instagram or Email.',
         methodsLabel: 'Accepted payment methods:',
         methods: ['BaridiMob (RIP)', 'CCP'],
       },
@@ -296,7 +296,7 @@ export const TRANSLATIONS = {
           number: '02',
           title: 'Customize & Send Request',
           description:
-            'Pick your favorite colors, check the features you need, optionally attach an inspiration image, and send your brief directly via Telegram or Email.',
+            'Pick your favorite colors, check the features you need, optionally attach an inspiration image, and send your brief directly via Instagram or Email.',
         },
         {
           number: '03',
@@ -318,7 +318,7 @@ export const TRANSLATIONS = {
       titleEm: '30 seconds',
       titleEnd: '.',
       lead:
-        'Your chosen design is ready below — fill 4 quick fields and send your request directly via Telegram or Email.',
+        'Your chosen design is ready below — fill 4 quick fields and send your request directly via Instagram or Email.',
       moreOptionsBtn: 'Customize colors, options & logo (optional)',
       lessOptionsBtn: 'Hide extra options',
       optionalTag: 'Optional',
@@ -346,8 +346,8 @@ export const TRANSLATIONS = {
       namePlaceholder: 'e.g. Sarah Benali',
       businessLabel: 'Business / Brand Name',
       businessPlaceholder: 'e.g. Maison Douce Cakes',
-      contactLabel: 'Email, Telegram, or Phone',
-      contactPlaceholder: 'you@example.com or @username',
+      contactLabel: 'Email, Instagram, or Phone',
+      contactPlaceholder: 'you@example.com or @instagram',
       contactHint: 'Where I should send your mockup and reply.',
       categoryLabel: 'Business Category',
       categoryPlaceholder: 'Select your business type...',
@@ -386,6 +386,7 @@ export const TRANSLATIONS = {
       summaryImageCard: 'Visual Image Card',
       summaryImageBoth: 'Template + Your Photo',
       summaryImageTemplate: 'Template Preview PNG',
+      sendInstagram: 'Send via Instagram (Copy & DM)',
       sendTelegram: 'Send via Telegram (With Image)',
       sendingTelegram: 'Sending to Telegram...',
       sendEmail: 'Send via Email',
@@ -451,6 +452,8 @@ export const TRANSLATIONS = {
         serviceSelected: (name) => `Selected "${name}" — customize your brief below.`,
         cardDownloaded: 'Visual Order Card (PNG) downloaded — ready to drop into Telegram or Email!',
         copied: 'Project brief copied to clipboard.',
+        instagramOpened: (handle) =>
+          `Your full project brief was copied & your Visual Order Card (PNG) downloaded! Paste your brief and attach the card in Instagram DM (${handle}).`,
         telegramOpened: (handle) =>
           `Opening Telegram app for @${handle} with your full brief! Your Visual Order Card (PNG) was also downloaded so you can attach the design image right in the chat.`,
         emailOpened: (email) =>
@@ -463,11 +466,11 @@ export const TRANSLATIONS = {
       titleEm: 'directly',
       titleEnd: '.',
       lead:
-        'Prefer chatting first before filling out a brief? Message me on Telegram or send an email—I’m always happy to help you pick the right website direction for your business.',
-      telegramTitle: 'Telegram',
-      telegramDesc: 'Fastest way to share design ideas, screenshots, or voice notes about your site.',
-      instagramTitle: 'Instagram',
-      instagramDesc: 'Explore my latest website designs, reels, or send me a quick DM anytime.',
+        'Prefer chatting first before filling out a brief? Message me on Instagram, send an email, or explore our Telegram channel for designs and updates.',
+      telegramTitle: 'Telegram Channel',
+      telegramDesc: 'Browse our latest website designs, small-business tips, and updates inside our Telegram channel.',
+      instagramTitle: 'Instagram (Direct Orders)',
+      instagramDesc: 'Fastest way to send your website request, share ideas, or DM me anytime.',
       emailTitle: 'Email',
       emailDesc: 'Ideal for sending brand logos, product catalogs, or detailed project briefs.',
       mailApp: 'Mail App',
@@ -760,7 +763,7 @@ export const TRANSLATIONS = {
       paymentBanner: {
         badge: 'Paiement clair et sécurisé',
         title: 'Acompte au démarrage, solde à la livraison',
-        desc: 'Pour confirmer la commande et démarrer la création de votre site, un acompte initial est requis, et le solde est réglé à la livraison. Dès réception de votre demande et validation des détails, je vous envoie directement mes coordonnées CCP / RIP BaridiMob par Telegram ou Email.',
+        desc: 'Pour confirmer la commande et démarrer la création de votre site, un acompte initial est requis, et le solde est réglé à la livraison. Dès réception de votre demande et validation des détails, je vous envoie directement mes coordonnées CCP / RIP BaridiMob par Instagram ou Email.',
         methodsLabel: 'Moyens de paiement acceptés :',
         methods: ['BaridiMob (RIP)', 'CCP'],
       },
@@ -775,7 +778,7 @@ export const TRANSLATIONS = {
           number: '02',
           title: 'Personnaliser & Envoyer',
           description:
-            'Choisissez vos couleurs, cochez les options souhaitées, ajoutez une photo d’inspiration si vous voulez et envoyez via Telegram ou Email.',
+            'Choisissez vos couleurs, cochez les options souhaitées, ajoutez une photo d’inspiration si vous voulez et envoyez via Instagram ou Email.',
         },
         {
           number: '03',
@@ -797,7 +800,7 @@ export const TRANSLATIONS = {
       titleEm: 'quelques clics',
       titleEnd: '.',
       lead:
-        'Votre design est prêt ci-dessous — complétez 4 infos rapides et envoyez votre demande sur Telegram ou Email.',
+        'Votre design est prêt ci-dessous — complétez 4 infos rapides et envoyez votre demande sur Instagram ou Email.',
       moreOptionsBtn: 'Personnaliser couleurs, options & image (facultatif)',
       lessOptionsBtn: 'Masquer les options supplémentaires',
       optionalTag: 'Facultatif',
@@ -825,8 +828,8 @@ export const TRANSLATIONS = {
       namePlaceholder: 'ex. Sarah Benali',
       businessLabel: 'Nom de votre entreprise / marque',
       businessPlaceholder: 'ex. Maison Douce Gâteaux',
-      contactLabel: 'Email, Telegram ou Téléphone',
-      contactPlaceholder: 'vous@exemple.com ou @pseudo',
+      contactLabel: 'Email, Instagram ou Téléphone',
+      contactPlaceholder: 'vous@exemple.com ou @instagram',
       contactHint: 'Pour vous répondre et vous envoyer vos aperçus.',
       categoryLabel: 'Catégorie d’activité',
       categoryPlaceholder: 'Choisissez votre activité...',
@@ -865,6 +868,7 @@ export const TRANSLATIONS = {
       summaryImageCard: 'Carte Visuelle PNG',
       summaryImageBoth: 'Modèle + Votre photo',
       summaryImageTemplate: 'Aperçu du modèle PNG',
+      sendInstagram: 'Envoyer sur Instagram',
       sendTelegram: 'Envoyer par Telegram (Avec Image)',
       sendingTelegram: 'Envoi vers Telegram...',
       sendEmail: 'Envoyer par Email',
@@ -930,6 +934,8 @@ export const TRANSLATIONS = {
         serviceSelected: (name) => `Service « ${name} » sélectionné — complétez ci-dessous.`,
         cardDownloaded: 'Carte visuelle PNG téléchargée — prête à joindre sur Telegram ou Email !',
         copied: 'Résumé du projet copié dans le presse-papiers.',
+        instagramOpened: (handle) =>
+          `Votre demande complète a été copiée automatiquement et la carte visuelle PNG téléchargée ! Collez le message et joignez l’image sur Instagram (${handle}).`,
         telegramOpened: (handle) =>
           `Ouverture de l’application Telegram (@${handle}) avec votre demande ! Votre carte visuelle PNG a aussi été téléchargée pour la joindre facilement.`,
         emailOpened: (email) =>
@@ -942,11 +948,11 @@ export const TRANSLATIONS = {
       titleEm: 'directement',
       titleEnd: '.',
       lead:
-        'Vous préférez discuter avant de remplir le formulaire ? Envoyez-moi un message sur Telegram ou un email — je vous aide avec plaisir à choisir le meilleur site pour votre projet.',
-      telegramTitle: 'Telegram',
-      telegramDesc: 'Le plus rapide pour partager vos idées, captures d’écran ou messages vocaux.',
-      instagramTitle: 'Instagram',
-      instagramDesc: 'Découvrez mes dernières créations, aperçus et envoyez-moi un message privé à tout moment.',
+        'Envoyez-moi un message sur Instagram ou par Email, et rejoignez notre chaîne Telegram pour découvrir nos modèles, idées et actualités.',
+      telegramTitle: 'Chaîne Telegram',
+      telegramDesc: 'Découvrez dans notre chaîne tous nos designs, conseils pour votre activité et nouveautés.',
+      instagramTitle: 'Instagram (Messages & Commandes)',
+      instagramDesc: 'Le plus rapide pour discuter de votre projet, partager vos idées ou commander en DM.',
       emailTitle: 'Email',
       emailDesc: 'Idéal pour envoyer votre logo, catalogue produits ou détails du projet.',
       mailApp: 'App Mail',
@@ -1239,7 +1245,7 @@ export const TRANSLATIONS = {
       paymentBanner: {
         badge: 'طريقة دفع واضحة ومضمونة',
         title: 'دفعة أولى للبدء، والباقي عند إتمام الموقع',
-        desc: 'لتأكيد الطلب والبدء في تصميم وبرمجة موقعك، يتطلب دفع دفعة أولى مسبقة والباقي عند إتمام الموقع. بعد إرسال طلبك والاتفاق على التفاصيل، سأرسل لك مباشرة بيانات الدفع (رقم CCP و RIP بريدي موب) عبر تيليغرام أو الإيميل.',
+        desc: 'لتأكيد الطلب والبدء في تصميم وبرمجة موقعك، يتطلب دفع دفعة أولى مسبقة والباقي عند إتمام الموقع. بعد إرسال طلبك والاتفاق على التفاصيل، سأرسل لك مباشرة بيانات الدفع (رقم CCP و RIP بريدي موب) عبر إنستغرام أو الإيميل.',
         methodsLabel: 'طرق الدفع المتاحة:',
         methods: ['BaridiMob (RIP)', 'CCP'],
       },
@@ -1254,7 +1260,7 @@ export const TRANSLATIONS = {
           number: '02',
           title: 'خصّص وأرسل طلبك',
           description:
-            'اختر ألوانك المفضلة، حدّد المميزات التي تحتاجها، أرفق صورة إلهام إن أحببت، وأرسل طلبك عبر تيليغرام أو الإيميل.',
+            'اختر ألوانك المفضلة، حدّد المميزات التي تحتاجها، أرفق صورة إلهام إن أحببت، وأرسل طلبك عبر إنستغرام أو الإيميل.',
         },
         {
           number: '03',
@@ -1276,7 +1282,7 @@ export const TRANSLATIONS = {
       titleEm: 'ثوانٍ بسيطة',
       titleEnd: '.',
       lead:
-        'التصميم المختار جاهز أدناه — املأ 4 خانات سريعة فقط وأرسل طلبك مباشرة عبر تيليغرام أو الإيميل.',
+        'التصميم المختار جاهز أدناه — املأ 4 خانات سريعة فقط وأرسل طلبك مباشرة عبر إنستغرام أو الإيميل.',
       moreOptionsBtn: 'تخصيص الألوان، المميزات وإرفاق صورة (اختياري)',
       lessOptionsBtn: 'إخفاء الخيارات الإضافية',
       optionalTag: 'اختياري',
@@ -1304,8 +1310,8 @@ export const TRANSLATIONS = {
       namePlaceholder: 'مثال: سارة بن علي',
       businessLabel: 'اسم المشروع أو العلامة التجارية',
       businessPlaceholder: 'مثال: حلويات سارة المنزلية',
-      contactLabel: 'الإيميل، حساب تيليغرام أو رقم الهاتف',
-      contactPlaceholder: 'you@example.com أو @username',
+      contactLabel: 'الإيميل، حساب إنستغرام أو رقم الهاتف',
+      contactPlaceholder: 'you@example.com أو @instagram',
       contactHint: 'الوسيلة التي سأتواصل معك عبرها لإرسال المعاينة والرد.',
       categoryLabel: 'مجال المشروع',
       categoryPlaceholder: 'اختر مجال مشروعك...',
@@ -1344,6 +1350,7 @@ export const TRANSLATIONS = {
       summaryImageCard: 'بطاقة الطلب المصوّرة',
       summaryImageBoth: 'صورة التصميم + صورتك',
       summaryImageTemplate: 'صورة التصميم المختار PNG',
+      sendInstagram: 'إرسال عبر إنستغرام',
       sendTelegram: 'إرسال عبر تيليغرام (مع الصورة)',
       sendingTelegram: 'جارٍ الإرسال إلى تيليغرام...',
       sendEmail: 'إرسال عبر الإيميل',
@@ -1409,6 +1416,8 @@ export const TRANSLATIONS = {
         serviceSelected: (name) => `تم اختيار «${name}» — أكمل تفاصيل مشروعك أدناه.`,
         cardDownloaded: 'تم تحميل بطاقة الطلب المصوّرة (PNG) — جاهزة للإرسال في تيليغرام أو الإيميل!',
         copied: 'تم نسخ تفاصيل الطلب بنجاح.',
+        instagramOpened: (handle) =>
+          `تم نسخ تفاصيل طلبك تلقائيًا وتحميل بطاقة التصميم المصوّرة (PNG)! الصق الرسالة وأرفق الصورة في رسائل إنستغرام (${handle}).`,
         telegramOpened: (handle) =>
           `تم فتح تطبيق تيليغرام (@${handle}) مع تفاصيل طلبك! وتم تحميل بطاقة التصميم المصوّرة (PNG) لإرفاقها مباشرة في المحادثة.`,
         emailOpened: (email) =>
@@ -1421,11 +1430,11 @@ export const TRANSLATIONS = {
       titleEm: 'مباشرة',
       titleEnd: '.',
       lead:
-        'تفضّل الدردشة أولاً قبل ملء النموذج؟ راسلني على تيليغرام أو أرسل إيميل — يسعدني مساعدتك في اختيار أفضل فكرة لموقعك.',
-      telegramTitle: 'تيليغرام',
-      telegramDesc: 'أسرع طريقة لمشاركة أفكار التصميم، الصور أو الرسائل الصوتية حول موقعك.',
-      instagramTitle: 'إنستغرام',
-      instagramDesc: 'شاهد أحدث تصاميمي وأعمالي أو راسلني مباشرة عبر الرسائل الخاصة في أي وقت.',
+        'راسلني مباشرة عبر إنستغرام أو الإيميل لطلب موقعك، وتصفّح قناتنا على تيليغرام لمشاهدة أحدث الأعمال والعروض.',
+      telegramTitle: 'قناة تيليغرام (المجموعة)',
+      telegramDesc: 'انضم لقناتنا على تيليغرام لمشاهدة نماذج المواقع، الأفكار، الشروحات وأحدث العروض.',
+      instagramTitle: 'إنستغرام (للتواصل والطلبات)',
+      instagramDesc: 'أسرع طريقة لإرسال تفاصيل مشروعك، الصور والأفكار عبر الرسائل الخاصة في أي وقت.',
       emailTitle: 'البريد الإلكتروني',
       emailDesc: 'مثالي لإرسال شعار علامتك التجارية، صور المنتجات أو تفاصيل المشروع.',
       mailApp: 'تطبيق البريد',
