@@ -1,4 +1,4 @@
-import { Send, Mail, Clock, ArrowUpRight } from 'lucide-react';
+import { Send, Mail, Clock, ArrowUpRight, Instagram } from 'lucide-react';
 import { CONTACT_CONFIG } from '../config/contactConfig';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -37,6 +37,24 @@ export default function ContactFooter() {
           </div>
 
           <div className="contact-cards">
+            <article className="contact-card">
+              <div className="contact-card__icon" aria-hidden="true">
+                <Instagram size={20} />
+              </div>
+              <h3>{t.contact.instagramTitle}</h3>
+              <p>{t.contact.instagramDesc}</p>
+              <a
+                href={CONTACT_CONFIG.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                dir="ltr"
+                style={{ width: 'fit-content' }}
+              >
+                {CONTACT_CONFIG.instagramHandle}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </article>
+
             <article className="contact-card">
               <div className="contact-card__icon" aria-hidden="true">
                 <Send size={20} />
@@ -118,6 +136,16 @@ export default function ContactFooter() {
               <a href="#process">{t.nav.process}</a>
               <a href="#request">{t.nav.startProject}</a>
               <a href="#contact">{t.nav.contact}</a>
+              <a
+                href={CONTACT_CONFIG.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                dir="ltr"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: 'var(--green-neon)' }}
+              >
+                <Instagram size={15} aria-hidden="true" />
+                {CONTACT_CONFIG.instagramHandle}
+              </a>
             </nav>
           </div>
 
